@@ -1,14 +1,23 @@
 {
-  "updated_at": "2026-12-02 16:26:57",
+  "updated_at": "2026-12-03 02:00:26",
   "window_days": 7,
   "repos": [
+    {
+      "repo": "QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "desc": "",
+      "lang": "Rust",
+      "stars": 5365,
+      "forks": 701,
+      "created": "2026-11-27"
+    },
     {
       "repo": "nexu-io/opengame",
       "url": "https://github.com/nexu-io/opengame",
       "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat",
       "lang": "TypeScript",
-      "stars": 4727,
-      "forks": 715,
+      "stars": 4885,
+      "forks": 731,
       "created": "2026-11-25"
     },
     {
@@ -16,26 +25,17 @@
       "url": "https://github.com/alesha-pro/llm.asm",
       "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "lang": "Assembly",
-      "stars": 4651,
-      "forks": 721,
+      "stars": 4779,
+      "forks": 741,
       "created": "2026-11-25"
-    },
-    {
-      "repo": "QuixiAI/nvdriver",
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "desc": "",
-      "lang": "Rust",
-      "stars": 4638,
-      "forks": 602,
-      "created": "2026-11-27"
     },
     {
       "repo": "Reukix/Reloc",
       "url": "https://github.com/Reukix/Reloc",
       "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "lang": "Swift",
-      "stars": 4555,
-      "forks": 1277,
+      "stars": 4611,
+      "forks": 1298,
       "created": "2026-11-25"
     },
     {
@@ -43,8 +43,8 @@
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "lang": "Python",
-      "stars": 3825,
-      "forks": 369,
+      "stars": 3982,
+      "forks": 385,
       "created": "2026-11-26"
     },
     {
@@ -52,17 +52,8 @@
       "url": "https://github.com/readmet3xt-lab/foxhound",
       "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. ",
       "lang": "Rust",
-      "stars": 2956,
-      "forks": 444,
-      "created": "2026-11-26"
-    },
-    {
-      "repo": "sol1560/Captae",
-      "url": "https://github.com/sol1560/Captae",
-      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "lang": "Rust",
-      "stars": 1721,
-      "forks": 220,
+      "stars": 3193,
+      "forks": 483,
       "created": "2026-11-26"
     },
     {
@@ -70,17 +61,26 @@
       "url": "https://github.com/baidu/Unlimited-SVG",
       "desc": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
       "lang": "Python",
-      "stars": 1662,
-      "forks": 119,
+      "stars": 1949,
+      "forks": 141,
       "created": "2026-11-25"
+    },
+    {
+      "repo": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "lang": "Rust",
+      "stars": 1767,
+      "forks": 224,
+      "created": "2026-11-26"
     },
     {
       "repo": "Nwflower/Reims-Go",
       "url": "https://github.com/Nwflower/Reims-Go",
       "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "lang": "Go",
-      "stars": 1632,
-      "forks": 150,
+      "stars": 1744,
+      "forks": 160,
       "created": "2026-11-28"
     },
     {
@@ -88,17 +88,26 @@
       "url": "https://github.com/beautifulrem/tdl-next",
       "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
       "lang": "Rust",
-      "stars": 1595,
-      "forks": 33,
+      "stars": 1722,
+      "forks": 34,
       "created": "2026-11-26"
+    },
+    {
+      "repo": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "desc": "",
+      "lang": "Rust",
+      "stars": 1424,
+      "forks": 310,
+      "created": "2026-11-28"
     },
     {
       "repo": "lsernau/grh-lean",
       "url": "https://github.com/lsernau/grh-lean",
       "desc": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
       "lang": "Lean",
-      "stars": 1267,
-      "forks": 153,
+      "stars": 1272,
+      "forks": 154,
       "created": "2026-11-25"
     },
     {
@@ -106,8 +115,8 @@
       "url": "https://github.com/DoubleGhosty/cool_fox",
       "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
       "lang": "Rust",
-      "stars": 1250,
-      "forks": 526,
+      "stars": 1270,
+      "forks": 525,
       "created": "2026-11-26"
     },
     {
@@ -120,21 +129,12 @@
       "created": "2026-11-30"
     },
     {
-      "repo": "lobomfz/VIctory-xmem",
-      "url": "https://github.com/lobomfz/VIctory-xmem",
-      "desc": "",
-      "lang": "Rust",
-      "stars": 1116,
-      "forks": 250,
-      "created": "2026-11-28"
-    },
-    {
       "repo": "gokayfem/glsl-studies",
       "url": "https://github.com/gokayfem/glsl-studies",
       "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
       "lang": "GLSL",
-      "stars": 1084,
-      "forks": 106,
+      "stars": 1108,
+      "forks": 109,
       "created": "2026-11-27"
     },
     {
@@ -142,8 +142,8 @@
       "url": "https://github.com/ZiZc3/VI-Patch",
       "desc": "VI patches for PS5",
       "lang": "C",
-      "stars": 1059,
-      "forks": 39,
+      "stars": 1091,
+      "forks": 40,
       "created": "2026-11-27"
     },
     {
@@ -151,17 +151,8 @@
       "url": "https://github.com/eikkapine/jaxe",
       "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
       "lang": "Rust",
-      "stars": 926,
-      "forks": 143,
-      "created": "2026-11-27"
-    },
-    {
-      "repo": "dazacode/vilauncher",
-      "url": "https://github.com/dazacode/vilauncher",
-      "desc": "VILauncher: install, update and play community game projects. You bring your own game build.",
-      "lang": "Rust",
-      "stars": 919,
-      "forks": 94,
+      "stars": 969,
+      "forks": 150,
       "created": "2026-11-27"
     },
     {
@@ -169,52 +160,97 @@
       "url": "https://github.com/EchoStretch/kstuff-ng",
       "desc": "",
       "lang": "C",
-      "stars": 894,
-      "forks": 35,
+      "stars": 950,
+      "forks": 37,
       "created": "2026-11-30"
+    },
+    {
+      "repo": "dazacode/vilauncher",
+      "url": "https://github.com/dazacode/vilauncher",
+      "desc": "VILauncher: install, update and play community game projects. You bring your own game build.",
+      "lang": "Rust",
+      "stars": 924,
+      "forks": 95,
+      "created": "2026-11-27"
     },
     {
       "repo": "Moh4696/inkworks-skill",
       "url": "https://github.com/Moh4696/inkworks-skill",
       "desc": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
       "lang": "JavaScript",
-      "stars": 764,
+      "stars": 793,
       "forks": 94,
       "created": "2026-11-25"
+    },
+    {
+      "repo": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "lang": "HTML",
+      "stars": 772,
+      "forks": 172,
+      "created": "2026-12-01"
     },
     {
       "repo": "wespreadjam/openaeo",
       "url": "https://github.com/wespreadjam/openaeo",
       "desc": "",
       "lang": "Python",
-      "stars": 690,
-      "forks": 68,
+      "stars": 753,
+      "forks": 79,
       "created": "2026-11-29"
-    },
-    {
-      "repo": "HSgod/ps5-fpsunlocker-gta6",
-      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
-      "desc": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
-      "lang": "C",
-      "stars": 666,
-      "forks": 35,
-      "created": "2026-11-26"
     },
     {
       "repo": "antfu/img-auto-parallax",
       "url": "https://github.com/antfu/img-auto-parallax",
       "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
       "lang": "TypeScript",
-      "stars": 664,
-      "forks": 22,
+      "stars": 727,
+      "forks": 23,
       "created": "2026-11-30"
+    },
+    {
+      "repo": "sherwinvishesh/clara",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "lang": "TypeScript",
+      "stars": 720,
+      "forks": 149,
+      "created": "2026-11-26"
+    },
+    {
+      "repo": "Dgkncn/g1-acq-plus",
+      "url": "https://github.com/Dgkncn/g1-acq-plus",
+      "desc": "🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub",
+      "lang": "Python",
+      "stars": 694,
+      "forks": 267,
+      "created": "2026-11-25"
+    },
+    {
+      "repo": "HSgod/ps5-fpsunlocker-gta6",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "desc": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "lang": "C",
+      "stars": 689,
+      "forks": 36,
+      "created": "2026-11-26"
+    },
+    {
+      "repo": "rokartur/vsrustium",
+      "url": "https://github.com/rokartur/vsrustium",
+      "desc": "VS Code, rebuilt in Rust.",
+      "lang": "Rust",
+      "stars": 664,
+      "forks": 34,
+      "created": "2026-11-25"
     },
     {
       "repo": "stonemillkeystone33/nsp-box-emulator-x64",
       "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
       "desc": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
       "lang": "Python",
-      "stars": 662,
+      "stars": 658,
       "forks": 12,
       "created": "2026-11-30"
     },
@@ -223,54 +259,18 @@
       "url": "https://github.com/oatraven/pro-tools-audio-x64",
       "desc": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
       "lang": "Python",
-      "stars": 655,
+      "stars": 653,
       "forks": 17,
       "created": "2026-11-30"
-    },
-    {
-      "repo": "Dgkncn/g1-acq-plus",
-      "url": "https://github.com/Dgkncn/g1-acq-plus",
-      "desc": "🚨【今日更新：目前貌似只有土区 Ultra 5x 还可以开，20x 等口子都已经封堵，还在发掘中，等待新的方案出来】Google One 隐藏优惠模块 — @zixunclub",
-      "lang": "Python",
-      "stars": 643,
-      "forks": 259,
-      "created": "2026-11-25"
-    },
-    {
-      "repo": "eelbaz/Recursive-Self-Improving-Loopers",
-      "url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
-      "desc": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
-      "lang": "Python",
-      "stars": 642,
-      "forks": 89,
-      "created": "2026-11-25"
-    },
-    {
-      "repo": "sherwinvishesh/clara",
-      "url": "https://github.com/sherwinvishesh/clara",
-      "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "lang": "TypeScript",
-      "stars": 641,
-      "forks": 149,
-      "created": "2026-11-26"
     },
     {
       "repo": "erkamyaman/rea-games",
       "url": "https://github.com/erkamyaman/rea-games",
       "desc": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
       "lang": "JavaScript",
-      "stars": 639,
-      "forks": 134,
+      "stars": 644,
+      "forks": 135,
       "created": "2026-11-25"
-    },
-    {
-      "repo": "AttilaHuff/roblox-executor-x64",
-      "url": "https://github.com/AttilaHuff/roblox-executor-x64",
-      "desc": "Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
-      "lang": "Lua",
-      "stars": 624,
-      "forks": 12,
-      "created": "2026-11-30"
     }
   ],
   "note": ""

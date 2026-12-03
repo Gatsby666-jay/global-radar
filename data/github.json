@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 11:21:47",
+  "updated_at": "2026-12-03 21:05:08",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/QuixiAI/nvdriver",
       "desc": "",
       "lang": "Rust",
-      "stars": 5738,
-      "forks": 738,
+      "stars": 6035,
+      "forks": 787,
       "created": "2026-11-27"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/gary23w/f-ck_data_brokers",
       "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "lang": "Python",
-      "stars": 4135,
-      "forks": 399,
+      "stars": 4243,
+      "forks": 409,
       "created": "2026-11-26"
     },
     {
@@ -25,53 +25,8 @@
       "url": "https://github.com/readmet3xt-lab/foxhound",
       "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. ",
       "lang": "Rust",
-      "stars": 3279,
-      "forks": 500,
-      "created": "2026-11-26"
-    },
-    {
-      "repo": "Nwflower/Reims-Go",
-      "url": "https://github.com/Nwflower/Reims-Go",
-      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
-      "lang": "Go",
-      "stars": 1818,
-      "forks": 166,
-      "created": "2026-11-28"
-    },
-    {
-      "repo": "beautifulrem/tdl-next",
-      "url": "https://github.com/beautifulrem/tdl-next",
-      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "lang": "Rust",
-      "stars": 1784,
-      "forks": 37,
-      "created": "2026-11-26"
-    },
-    {
-      "repo": "sol1560/Captae",
-      "url": "https://github.com/sol1560/Captae",
-      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-      "lang": "Rust",
-      "stars": 1780,
-      "forks": 225,
-      "created": "2026-11-26"
-    },
-    {
-      "repo": "lobomfz/VIctory-xmem",
-      "url": "https://github.com/lobomfz/VIctory-xmem",
-      "desc": "",
-      "lang": "Rust",
-      "stars": 1571,
-      "forks": 351,
-      "created": "2026-11-28"
-    },
-    {
-      "repo": "DoubleGhosty/cool_fox",
-      "url": "https://github.com/DoubleGhosty/cool_fox",
-      "desc": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-      "lang": "Rust",
-      "stars": 1283,
-      "forks": 524,
+      "stars": 3345,
+      "forks": 510,
       "created": "2026-11-26"
     },
     {
@@ -79,9 +34,54 @@
       "url": "https://github.com/wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "lang": "Rust",
-      "stars": 1226,
-      "forks": 92,
+      "stars": 3005,
+      "forks": 243,
       "created": "2026-12-02"
+    },
+    {
+      "repo": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "lang": "Go",
+      "stars": 1955,
+      "forks": 178,
+      "created": "2026-11-28"
+    },
+    {
+      "repo": "beautifulrem/tdl-next",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "lang": "Rust",
+      "stars": 1849,
+      "forks": 40,
+      "created": "2026-11-26"
+    },
+    {
+      "repo": "sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae",
+      "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "lang": "Rust",
+      "stars": 1812,
+      "forks": 227,
+      "created": "2026-11-26"
+    },
+    {
+      "repo": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "lang": "C++",
+      "stars": 1725,
+      "forks": 110,
+      "created": "2026-12-02"
+    },
+    {
+      "repo": "lobomfz/VIctory-xmem",
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "desc": "",
+      "lang": "Rust",
+      "stars": 1695,
+      "forks": 378,
+      "created": "2026-11-28"
     },
     {
       "repo": "Wangdev0/ebti",
@@ -97,8 +97,8 @@
       "url": "https://github.com/gokayfem/glsl-studies",
       "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
       "lang": "GLSL",
-      "stars": 1125,
-      "forks": 111,
+      "stars": 1144,
+      "forks": 113,
       "created": "2026-11-27"
     },
     {
@@ -106,8 +106,8 @@
       "url": "https://github.com/ZiZc3/VI-Patch",
       "desc": "VI patches for PS5",
       "lang": "C",
-      "stars": 1115,
-      "forks": 43,
+      "stars": 1129,
+      "forks": 42,
       "created": "2026-11-27"
     },
     {
@@ -115,16 +115,25 @@
       "url": "https://github.com/eikkapine/jaxe",
       "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
       "lang": "Rust",
-      "stars": 1023,
-      "forks": 156,
+      "stars": 1055,
+      "forks": 158,
       "created": "2026-11-27"
+    },
+    {
+      "repo": "paipiange/uncensored-nsfw-ai-zh",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "lang": "HTML",
+      "stars": 1035,
+      "forks": 220,
+      "created": "2026-12-01"
     },
     {
       "repo": "EchoStretch/kstuff-ng",
       "url": "https://github.com/EchoStretch/kstuff-ng",
       "desc": "",
       "lang": "C",
-      "stars": 987,
+      "stars": 1012,
       "forks": 40,
       "created": "2026-11-30"
     },
@@ -133,89 +142,44 @@
       "url": "https://github.com/dazacode/vilauncher",
       "desc": "VILauncher: install, update and play community game projects. You bring your own game build.",
       "lang": "Rust",
-      "stars": 929,
+      "stars": 939,
       "forks": 96,
       "created": "2026-11-27"
-    },
-    {
-      "repo": "mxhm11cr/WSM",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "lang": "C++",
-      "stars": 911,
-      "forks": 66,
-      "created": "2026-12-02"
-    },
-    {
-      "repo": "paipiange/uncensored-nsfw-ai-zh",
-      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-      "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-      "lang": "HTML",
-      "stars": 890,
-      "forks": 192,
-      "created": "2026-12-01"
     },
     {
       "repo": "antfu/img-auto-parallax",
       "url": "https://github.com/antfu/img-auto-parallax",
       "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
       "lang": "TypeScript",
-      "stars": 767,
-      "forks": 27,
+      "stars": 806,
+      "forks": 29,
       "created": "2026-11-30"
-    },
-    {
-      "repo": "wespreadjam/openaeo",
-      "url": "https://github.com/wespreadjam/openaeo",
-      "desc": "",
-      "lang": "Python",
-      "stars": 765,
-      "forks": 82,
-      "created": "2026-11-29"
     },
     {
       "repo": "sherwinvishesh/clara",
       "url": "https://github.com/sherwinvishesh/clara",
       "desc": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
       "lang": "TypeScript",
-      "stars": 760,
-      "forks": 150,
+      "stars": 792,
+      "forks": 151,
       "created": "2026-11-26"
+    },
+    {
+      "repo": "wespreadjam/openaeo",
+      "url": "https://github.com/wespreadjam/openaeo",
+      "desc": "",
+      "lang": "Python",
+      "stars": 774,
+      "forks": 85,
+      "created": "2026-11-29"
     },
     {
       "repo": "HSgod/ps5-fpsunlocker-gta6",
       "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
       "desc": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
       "lang": "C",
-      "stars": 695,
-      "forks": 39,
-      "created": "2026-11-26"
-    },
-    {
-      "repo": "Robbyant/lingbot-map-v2",
-      "url": "https://github.com/Robbyant/lingbot-map-v2",
-      "desc": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
-      "lang": "Python",
-      "stars": 637,
-      "forks": 25,
-      "created": "2026-11-26"
-    },
-    {
-      "repo": "Root0ne/gguf-radar",
-      "url": "https://github.com/Root0ne/gguf-radar",
-      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "lang": "Python",
-      "stars": 626,
-      "forks": 64,
-      "created": "2026-11-27"
-    },
-    {
-      "repo": "Fanch-hui/agy-lab",
-      "url": "https://github.com/Fanch-hui/agy-lab",
-      "desc": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscr",
-      "lang": "JavaScript",
-      "stars": 612,
-      "forks": 42,
+      "stars": 699,
+      "forks": 38,
       "created": "2026-11-26"
     },
     {
@@ -223,17 +187,53 @@
       "url": "https://github.com/finiteloop/truss",
       "desc": "Truss is a programming language designed for agent-written software",
       "lang": "Rust",
-      "stars": 608,
-      "forks": 41,
+      "stars": 691,
+      "forks": 44,
       "created": "2026-11-30"
+    },
+    {
+      "repo": "Futureppo/fuck_baidunetdisk",
+      "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "desc": "去你妈的限速，百度网盘不限速下载！",
+      "lang": "Go",
+      "stars": 668,
+      "forks": 180,
+      "created": "2026-11-30"
+    },
+    {
+      "repo": "Robbyant/lingbot-map-v2",
+      "url": "https://github.com/Robbyant/lingbot-map-v2",
+      "desc": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+      "lang": "Python",
+      "stars": 659,
+      "forks": 26,
+      "created": "2026-11-26"
     },
     {
       "repo": "ReTerryDavis/ReVIctory",
       "url": "https://github.com/ReTerryDavis/ReVIctory",
       "desc": "",
       "lang": "Rust",
-      "stars": 599,
-      "forks": 125,
+      "stars": 650,
+      "forks": 144,
+      "created": "2026-11-27"
+    },
+    {
+      "repo": "Fanch-hui/agy-lab",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "desc": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscr",
+      "lang": "JavaScript",
+      "stars": 638,
+      "forks": 43,
+      "created": "2026-11-26"
+    },
+    {
+      "repo": "Root0ne/gguf-radar",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "lang": "Python",
+      "stars": 638,
+      "forks": 65,
       "created": "2026-11-27"
     },
     {
@@ -250,26 +250,26 @@
       "url": "https://github.com/DimitriFourny/fast-decomp",
       "desc": "Ultrafast x86-64 decompiler",
       "lang": "Rust",
-      "stars": 547,
+      "stars": 552,
       "forks": 48,
       "created": "2026-11-26"
     },
     {
-      "repo": "forguse/ref-to-pptx-skill",
-      "url": "https://github.com/forguse/ref-to-pptx-skill",
-      "desc": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
-      "lang": "Python",
-      "stars": 542,
-      "forks": 70,
-      "created": "2026-11-28"
+      "repo": "Danil0v3s/ui-catalogue",
+      "url": "https://github.com/Danil0v3s/ui-catalogue",
+      "desc": "",
+      "lang": "HTML",
+      "stars": 546,
+      "forks": 287,
+      "created": "2026-11-29"
     },
     {
       "repo": "mocasus/unprompted",
       "url": "https://github.com/mocasus/unprompted",
       "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
       "lang": "JavaScript",
-      "stars": 528,
-      "forks": 7,
+      "stars": 545,
+      "forks": 9,
       "created": "2026-11-29"
     }
   ],

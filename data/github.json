@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 19:26:42",
+  "updated_at": "2026-12-05 03:34:33",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/wrong-nebula/forma",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "lang": "Rust",
-      "stars": 6530,
-      "forks": 528,
+      "stars": 7400,
+      "forks": 603,
       "created": "2026-12-02"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/nvdriver/nvdriver",
       "desc": "",
       "lang": "Rust",
-      "stars": 6483,
-      "forks": 840,
+      "stars": 6611,
+      "forks": 857,
       "created": "2026-11-27"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "lang": "C++",
-      "stars": 2710,
-      "forks": 170,
+      "stars": 3060,
+      "forks": 187,
       "created": "2026-12-02"
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/Nwflower/Reims-Go",
       "desc": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "lang": "Go",
-      "stars": 2184,
-      "forks": 191,
+      "stars": 2275,
+      "forks": 199,
       "created": "2026-11-28"
     },
     {
@@ -43,35 +43,44 @@
       "url": "https://github.com/lobomfz/VIctory-xmem",
       "desc": "",
       "lang": "Rust",
-      "stars": 1961,
-      "forks": 439,
+      "stars": 2052,
+      "forks": 477,
       "created": "2026-11-28"
+    },
+    {
+      "repo": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "lang": "Python",
+      "stars": 1320,
+      "forks": 134,
+      "created": "2026-12-02"
     },
     {
       "repo": "paipiange/uncensored-nsfw-ai-zh",
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "lang": "HTML",
-      "stars": 1172,
-      "forks": 244,
+      "stars": 1209,
+      "forks": 248,
       "created": "2026-12-01"
-    },
-    {
-      "repo": "gokayfem/glsl-studies",
-      "url": "https://github.com/gokayfem/glsl-studies",
-      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-      "lang": "GLSL",
-      "stars": 1171,
-      "forks": 115,
-      "created": "2026-11-27"
     },
     {
       "repo": "ZiZc3/VI-Patch",
       "url": "https://github.com/ZiZc3/VI-Patch",
       "desc": "VI patches for PS5",
       "lang": "C",
-      "stars": 1161,
-      "forks": 44,
+      "stars": 1176,
+      "forks": 45,
+      "created": "2026-11-27"
+    },
+    {
+      "repo": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "desc": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "lang": "GLSL",
+      "stars": 1175,
+      "forks": 116,
       "created": "2026-11-27"
     },
     {
@@ -79,44 +88,26 @@
       "url": "https://github.com/Wangdev0/ebti",
       "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
       "lang": "TypeScript",
-      "stars": 1159,
+      "stars": 1160,
       "forks": 132,
       "created": "2026-11-30"
-    },
-    {
-      "repo": "eikkapine/jaxe",
-      "url": "https://github.com/eikkapine/jaxe",
-      "desc": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
-      "lang": "Rust",
-      "stars": 1117,
-      "forks": 163,
-      "created": "2026-11-27"
     },
     {
       "repo": "EchoStretch/kstuff-ng",
       "url": "https://github.com/EchoStretch/kstuff-ng",
       "desc": "",
       "lang": "C",
-      "stars": 1074,
+      "stars": 1094,
       "forks": 42,
       "created": "2026-11-30"
-    },
-    {
-      "repo": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "lang": "Python",
-      "stars": 1055,
-      "forks": 110,
-      "created": "2026-12-02"
     },
     {
       "repo": "dazacode/vilauncher",
       "url": "https://github.com/dazacode/vilauncher",
       "desc": "VILauncher: install, update and play community game projects. You bring your own game build.",
       "lang": "Rust",
-      "stars": 944,
-      "forks": 96,
+      "stars": 957,
+      "forks": 97,
       "created": "2026-11-27"
     },
     {
@@ -124,17 +115,26 @@
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
       "desc": "去你妈的限速，百度网盘不限速下载！",
       "lang": "Go",
-      "stars": 894,
-      "forks": 254,
+      "stars": 936,
+      "forks": 259,
       "created": "2026-11-30"
+    },
+    {
+      "repo": "DEEIX-AI/cpui",
+      "url": "https://github.com/DEEIX-AI/cpui",
+      "desc": "Native desktop apps in Rust, rendered on the CPU.",
+      "lang": "Rust",
+      "stars": 935,
+      "forks": 48,
+      "created": "2026-11-28"
     },
     {
       "repo": "wespreadjam/openaeo",
       "url": "https://github.com/wespreadjam/openaeo",
       "desc": "",
       "lang": "Python",
-      "stars": 884,
-      "forks": 94,
+      "stars": 900,
+      "forks": 98,
       "created": "2026-11-29"
     },
     {
@@ -142,62 +142,71 @@
       "url": "https://github.com/antfu/img-auto-parallax",
       "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
       "lang": "TypeScript",
-      "stars": 868,
-      "forks": 33,
+      "stars": 886,
+      "forks": 36,
       "created": "2026-11-30"
-    },
-    {
-      "repo": "finiteloop/truss",
-      "url": "https://github.com/finiteloop/truss",
-      "desc": "Truss is a programming language designed for agent-written software",
-      "lang": "Rust",
-      "stars": 797,
-      "forks": 48,
-      "created": "2026-11-30"
-    },
-    {
-      "repo": "ReTerryDavis/ReVIctory",
-      "url": "https://github.com/ReTerryDavis/ReVIctory",
-      "desc": "",
-      "lang": "Rust",
-      "stars": 779,
-      "forks": 173,
-      "created": "2026-11-27"
     },
     {
       "repo": "MiniMax-AI/MiniMax-M4",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "desc": "",
       "lang": "—",
-      "stars": 767,
-      "forks": 28,
+      "stars": 865,
+      "forks": 31,
       "created": "2026-12-03"
     },
     {
-      "repo": "DEEIX-AI/cpui",
-      "url": "https://github.com/DEEIX-AI/cpui",
-      "desc": "Native desktop apps in Rust, rendered on the CPU.",
+      "repo": "ReTerryDavis/ReVIctory",
+      "url": "https://github.com/ReTerryDavis/ReVIctory",
+      "desc": "",
       "lang": "Rust",
-      "stars": 737,
-      "forks": 38,
-      "created": "2026-11-28"
+      "stars": 858,
+      "forks": 186,
+      "created": "2026-11-27"
+    },
+    {
+      "repo": "finiteloop/truss",
+      "url": "https://github.com/finiteloop/truss",
+      "desc": "Truss is a programming language designed for agent-written software",
+      "lang": "Rust",
+      "stars": 817,
+      "forks": 52,
+      "created": "2026-11-30"
     },
     {
       "repo": "NebuSec/ArtexPot",
       "url": "https://github.com/NebuSec/ArtexPot",
       "desc": "Honeypots that hack the hacking agent back",
       "lang": "Python",
-      "stars": 691,
-      "forks": 223,
+      "stars": 766,
+      "forks": 239,
       "created": "2026-11-30"
+    },
+    {
+      "repo": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "lang": "Python",
+      "stars": 750,
+      "forks": 3,
+      "created": "2026-12-03"
+    },
+    {
+      "repo": "RX-003/g1-multiline-research",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "lang": "Python",
+      "stars": 720,
+      "forks": 360,
+      "created": "2026-12-03"
     },
     {
       "repo": "Root0ne/gguf-radar",
       "url": "https://github.com/Root0ne/gguf-radar",
       "desc": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
       "lang": "Python",
-      "stars": 666,
-      "forks": 68,
+      "stars": 675,
+      "forks": 69,
       "created": "2026-11-27"
     },
     {
@@ -205,8 +214,8 @@
       "url": "https://github.com/mocasus/unprompted",
       "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
       "lang": "JavaScript",
-      "stars": 628,
-      "forks": 18,
+      "stars": 642,
+      "forks": 19,
       "created": "2026-11-29"
     },
     {
@@ -214,25 +223,16 @@
       "url": "https://github.com/Danil0v3s/ui-catalogue",
       "desc": "",
       "lang": "HTML",
-      "stars": 609,
-      "forks": 306,
+      "stars": 621,
+      "forks": 310,
       "created": "2026-11-29"
-    },
-    {
-      "repo": "RX-003/g1-multiline-research",
-      "url": "https://github.com/RX-003/g1-multiline-research",
-      "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-      "lang": "Python",
-      "stars": 607,
-      "forks": 324,
-      "created": "2026-12-03"
     },
     {
       "repo": "firecrawl/yoji",
       "url": "https://github.com/firecrawl/yoji",
       "desc": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
       "lang": "TypeScript",
-      "stars": 602,
+      "stars": 609,
       "forks": 55,
       "created": "2026-11-27"
     },
@@ -241,8 +241,8 @@
       "url": "https://github.com/LumineResearch/Lumine2",
       "desc": "",
       "lang": "Python",
-      "stars": 580,
-      "forks": 63,
+      "stars": 602,
+      "forks": 66,
       "created": "2026-11-30"
     },
     {
@@ -250,7 +250,7 @@
       "url": "https://github.com/forguse/ref-to-pptx-skill",
       "desc": "Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill",
       "lang": "Python",
-      "stars": 554,
+      "stars": 556,
       "forks": 74,
       "created": "2026-11-28"
     },
@@ -259,7 +259,7 @@
       "url": "https://github.com/nullmoth/daisy",
       "desc": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
       "lang": "C",
-      "stars": 545,
+      "stars": 551,
       "forks": 31,
       "created": "2026-11-28"
     },
@@ -268,8 +268,8 @@
       "url": "https://github.com/tshadofr/Leila",
       "desc": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
       "lang": "TypeScript",
-      "stars": 533,
-      "forks": 59,
+      "stars": 546,
+      "forks": 60,
       "created": "2026-11-28"
     }
   ],

@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-07 12:00:40",
+  "updated_at": "2026-12-07 22:32:45",
   "window_days": 7,
   "repos": [
     {
-      "repo": "wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma",
+      "repo": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
       "lang": "Rust",
-      "stars": 11474,
-      "forks": 935,
+      "stars": 12292,
+      "forks": 989,
       "created": "2026-12-02"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/larpcity/larp",
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "lang": "HLSL",
-      "stars": 6326,
-      "forks": 1158,
+      "stars": 8053,
+      "forks": 1422,
       "created": "2026-12-05"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/mxhm11cr/WSM",
       "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "lang": "C++",
-      "stars": 4550,
-      "forks": 287,
+      "stars": 4840,
+      "forks": 312,
       "created": "2026-12-02"
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/openai/mcpfs",
       "desc": "MCP Filesystem Tools",
       "lang": "Rust",
-      "stars": 2620,
-      "forks": 145,
+      "stars": 2845,
+      "forks": 157,
       "created": "2026-12-01"
     },
     {
@@ -43,17 +43,26 @@
       "url": "https://github.com/ibelick/skills",
       "desc": "Making things with agents.",
       "lang": "Markdown",
-      "stars": 1891,
-      "forks": 75,
+      "stars": 2273,
+      "forks": 88,
       "created": "2026-11-30"
+    },
+    {
+      "repo": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "desc": "Game-Anything: Play Games. Learn Anything",
+      "lang": "JavaScript",
+      "stars": 1825,
+      "forks": 178,
+      "created": "2026-12-06"
     },
     {
       "repo": "luka0x12/Lyra",
       "url": "https://github.com/luka0x12/Lyra",
       "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "lang": "Python",
-      "stars": 1739,
-      "forks": 194,
+      "stars": 1784,
+      "forks": 207,
       "created": "2026-12-02"
     },
     {
@@ -61,7 +70,7 @@
       "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
       "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripti",
       "lang": "—",
-      "stars": 1579,
+      "stars": 1581,
       "forks": 5,
       "created": "2026-12-04"
     },
@@ -70,8 +79,8 @@
       "url": "https://github.com/Futureppo/fuck_baidunetdisk",
       "desc": "去你妈的限速，百度网盘不限速下载！",
       "lang": "Go",
-      "stars": 1306,
-      "forks": 333,
+      "stars": 1359,
+      "forks": 343,
       "created": "2026-11-30"
     },
     {
@@ -79,17 +88,26 @@
       "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
       "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
       "lang": "HTML",
-      "stars": 1295,
-      "forks": 264,
+      "stars": 1348,
+      "forks": 274,
       "created": "2026-12-01"
     },
     {
-      "repo": "EchoStretch/kstuff-ng",
-      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "repo": "xikhar/pixelcore",
+      "url": "https://github.com/xikhar/pixelcore",
+      "desc": "An Agent Skill for making pixel art games and animations",
+      "lang": "JavaScript",
+      "stars": 1324,
+      "forks": 123,
+      "created": "2026-12-04"
+    },
+    {
+      "repo": "LumineResearch/Lumine2",
+      "url": "https://github.com/LumineResearch/Lumine2",
       "desc": "",
-      "lang": "C",
-      "stars": 1216,
-      "forks": 45,
+      "lang": "Python",
+      "stars": 1290,
+      "forks": 160,
       "created": "2026-11-30"
     },
     {
@@ -97,17 +115,35 @@
       "url": "https://github.com/seeARMS/keystone",
       "desc": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
       "lang": "Python",
-      "stars": 1213,
-      "forks": 138,
+      "stars": 1260,
+      "forks": 139,
       "created": "2026-12-01"
     },
     {
-      "repo": "Wangdev0/ebti",
-      "url": "https://github.com/Wangdev0/ebti",
-      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "lang": "TypeScript",
-      "stars": 1150,
-      "forks": 129,
+      "repo": "EchoStretch/kstuff-ng",
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "desc": "",
+      "lang": "C",
+      "stars": 1241,
+      "forks": 46,
+      "created": "2026-11-30"
+    },
+    {
+      "repo": "google-deepmind/formal-papers",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "lang": "Lean",
+      "stars": 1177,
+      "forks": 137,
+      "created": "2026-12-04"
+    },
+    {
+      "repo": "NebuSec/ArtexPot",
+      "url": "https://github.com/NebuSec/ArtexPot",
+      "desc": "Honeypots that hack the hacking agent back",
+      "lang": "Python",
+      "stars": 1169,
+      "forks": 341,
       "created": "2026-11-30"
     },
     {
@@ -115,26 +151,17 @@
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "desc": "",
       "lang": "—",
-      "stars": 1124,
-      "forks": 50,
+      "stars": 1165,
+      "forks": 52,
       "created": "2026-12-03"
     },
     {
-      "repo": "NebuSec/ArtexPot",
-      "url": "https://github.com/NebuSec/ArtexPot",
-      "desc": "Honeypots that hack the hacking agent back",
-      "lang": "Python",
-      "stars": 1081,
-      "forks": 309,
-      "created": "2026-11-30"
-    },
-    {
-      "repo": "LumineResearch/Lumine2",
-      "url": "https://github.com/LumineResearch/Lumine2",
-      "desc": "",
-      "lang": "Python",
-      "stars": 1033,
-      "forks": 121,
+      "repo": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "lang": "TypeScript",
+      "stars": 1151,
+      "forks": 129,
       "created": "2026-11-30"
     },
     {
@@ -142,52 +169,34 @@
       "url": "https://github.com/RX-003/g1-multiline-research",
       "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
       "lang": "Python",
-      "stars": 981,
-      "forks": 434,
+      "stars": 1055,
+      "forks": 448,
       "created": "2026-12-03"
-    },
-    {
-      "repo": "xikhar/pixelcore",
-      "url": "https://github.com/xikhar/pixelcore",
-      "desc": "An Agent Skill for making pixel art games and animations",
-      "lang": "JavaScript",
-      "stars": 958,
-      "forks": 95,
-      "created": "2026-12-04"
-    },
-    {
-      "repo": "google-deepmind/formal-papers",
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "lang": "Lean",
-      "stars": 955,
-      "forks": 112,
-      "created": "2026-12-04"
-    },
-    {
-      "repo": "HKUDS/Game-Anything",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "desc": "Game-Anything: Play Games. Learn Anything",
-      "lang": "JavaScript",
-      "stars": 944,
-      "forks": 97,
-      "created": "2026-12-06"
     },
     {
       "repo": "antfu/img-auto-parallax",
       "url": "https://github.com/antfu/img-auto-parallax",
       "desc": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
       "lang": "TypeScript",
-      "stars": 932,
-      "forks": 40,
+      "stars": 944,
+      "forks": 42,
       "created": "2026-11-30"
+    },
+    {
+      "repo": "MiniMax-AI/MFlashKV",
+      "url": "https://github.com/MiniMax-AI/MFlashKV",
+      "desc": "",
+      "lang": "C++",
+      "stars": 918,
+      "forks": 82,
+      "created": "2026-12-05"
     },
     {
       "repo": "finiteloop/truss",
       "url": "https://github.com/finiteloop/truss",
       "desc": "Truss is a programming language designed for agent-written software",
       "lang": "Rust",
-      "stars": 859,
+      "stars": 865,
       "forks": 59,
       "created": "2026-11-30"
     },
@@ -196,26 +205,44 @@
       "url": "https://github.com/DimitriFourny/vibeOS",
       "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
       "lang": "Rust",
-      "stars": 779,
-      "forks": 89,
+      "stars": 833,
+      "forks": 94,
       "created": "2026-12-04"
     },
     {
       "repo": "sarvarbekabdupattoyev/dictator-win",
       "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "desc": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
       "lang": "Python",
-      "stars": 757,
+      "stars": 814,
       "forks": 5,
       "created": "2026-12-03"
+    },
+    {
+      "repo": "atomsprout/vphone-windows",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "lang": "PowerShell",
+      "stars": 805,
+      "forks": 77,
+      "created": "2026-12-06"
+    },
+    {
+      "repo": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "desc": "📚 《从零开始设计智能体》",
+      "lang": "Python",
+      "stars": 741,
+      "forks": 58,
+      "created": "2026-12-04"
     },
     {
       "repo": "3kh0/portal-2",
       "url": "https://github.com/3kh0/portal-2",
       "desc": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
       "lang": "C++",
-      "stars": 668,
-      "forks": 304,
+      "stars": 677,
+      "forks": 306,
       "created": "2026-11-30"
     },
     {
@@ -223,54 +250,27 @@
       "url": "https://github.com/VRonGitHub/RustCord",
       "desc": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
       "lang": "Rust",
-      "stars": 642,
-      "forks": 78,
+      "stars": 662,
+      "forks": 81,
       "created": "2026-12-02"
-    },
-    {
-      "repo": "atomsprout/vphone-windows",
-      "url": "https://github.com/atomsprout/vphone-windows",
-      "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "lang": "PowerShell",
-      "stars": 636,
-      "forks": 56,
-      "created": "2026-12-06"
     },
     {
       "repo": "huladabang/luci-theme-maofan",
       "url": "https://github.com/huladabang/luci-theme-maofan",
       "desc": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
       "lang": "JavaScript",
-      "stars": 550,
-      "forks": 54,
+      "stars": 614,
+      "forks": 58,
       "created": "2026-12-02"
     },
     {
-      "repo": "vercel-labs/tui",
-      "url": "https://github.com/vercel-labs/tui",
-      "desc": "Fast terminal apps in TypeScript, compiled to native",
-      "lang": "TypeScript",
-      "stars": 520,
-      "forks": 23,
-      "created": "2026-12-05"
-    },
-    {
-      "repo": "Kenzamn/lily",
-      "url": "https://github.com/Kenzamn/lily",
-      "desc": "",
-      "lang": "HTML",
-      "stars": 515,
-      "forks": 115,
-      "created": "2026-12-02"
-    },
-    {
-      "repo": "l0K1ngg/how-to-train-your-gpt-zh",
-      "url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
-      "desc": "How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释",
-      "lang": "Jupyter Notebook",
-      "stars": 494,
-      "forks": 43,
-      "created": "2026-12-01"
+      "repo": "nvdriver/nvdriver-windows",
+      "url": "https://github.com/nvdriver/nvdriver-windows",
+      "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "lang": "Rust",
+      "stars": 590,
+      "forks": 32,
+      "created": "2026-12-03"
     }
   ],
   "note": ""

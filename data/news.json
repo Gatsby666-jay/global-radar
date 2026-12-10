@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 01:34:10",
+  "updated_at": "2026-12-10 09:15:11",
   "categories": [
     "tech",
     "finance",
@@ -7,204 +7,354 @@
   ],
   "items": [
     {
-      "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-      "url": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Southwest is planning a 70,000-square-foot airport lounge in Denver, which would be the biggest in the Americas.",
-      "published": 1796836965.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 17:22"
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "url": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "source": "The Verge",
+      "category": "tech",
+      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Mi",
+      "published": 1796863502.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-10 00:45"
     },
     {
-      "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+      "published": 1796863094.0,
+      "fetched_at": "2026-12-10 09:15:09",
+      "published_cn": "12-10 00:38"
+    },
+    {
+      "title": "花23萬元能買一份國企工作？BBC調查中國「鐵飯碗」背後的招聘陷阱",
+      "url": "https://www.bbc.com/zhongwen/articles/cw808928xgxjo/trad?at_medium=RSS&at_campaign=rss",
+      "source": "BBC中文",
+      "category": "world",
+      "summary": "BBC調查發現，中國的大學畢業生因招聘騙局損失上億元。",
+      "published": 1796862054.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-10 00:20"
+    },
+    {
+      "title": "早报｜黄仁勋年薪降至1美元，英伟达补交财报/三星官宣史上最大收购/甄子丹将担任TGA颁奖嘉宾",
+      "url": "https://www.ifanr.com/1700019?utm_source=rss&utm_medium=rss&utm_campaign",
+      "source": "爱范儿",
+      "category": "tech",
+      "summary": "· 苹果 App Store 等五项服务崩了，现已全部恢复\n· 中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token\n· 华为否认余承东不再负责 AI 大模型业务传闻<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
+      "published": 1796861372.0,
+      "fetched_at": "2026-12-10 09:15:08",
+      "published_cn": "12-10 00:09"
+    },
+    {
+      "title": "Senate stumbles on funding proposal, as shutdown looms",
+      "url": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Government funding is due to lapse at the end of the day Friday, as Congress races to pass an extension to avert a shutdown.",
+      "published": 1796861323.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-10 00:08"
+    },
+    {
+      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "The Nvidia finance team was working overnight to meet the filing deadline, according to a person familiar with the matter.",
+      "published": 1796860393.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-09 23:53"
+    },
+    {
+      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Congressional Republicans are racing to advance legislation to curb members of Congress and other government officials from profiting off the stock market.",
+      "published": 1796858669.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-09 23:24"
+    },
+    {
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "source": "The Verge",
+      "category": "tech",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account a",
+      "published": 1796858344.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 23:19"
+    },
+    {
+      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
       "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
       "source": "CNBC",
       "category": "finance",
-      "summary": "Broadcom's earnings report comes as AI buildout concerns continue to spark an extended selloff.",
-      "published": 1796836211.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 17:10"
+      "summary": "Broadcom's earnings report lands as AI buildout concerns continue to spark an extended selloff.",
+      "published": 1796857932.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-09 23:12"
     },
     {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "source": "TechCrunch",
+      "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+      "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/",
+      "source": "Ars Technica",
       "category": "tech",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "published": 1796835600.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 17:00"
+      "summary": "\"There is a time for many words, and there is also a time for sleep.\"",
+      "published": 1796857443.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 23:04"
     },
     {
-      "title": "The 6G hype cycle has just begun",
-      "url": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
-      "source": "The Verge",
-      "category": "tech",
-      "summary": "The Federal Communications Commission and all the major cellular carriers have started to drum up support for the next big upgrade to our airwaves: 6G. On Wednesday, FCC Commissioner Olivia Trusty announced a new \"6G Now",
-      "published": 1796835564.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 16:59"
-    },
-    {
-      "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-      "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+      "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+      "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
       "source": "CNBC",
       "category": "finance",
-      "summary": "Google researchers published a report that appears to have tempered concerns about Bitcoin's vulnerability to quantum computing.",
-      "published": 1796835163.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 16:52"
+      "summary": "The Federal Reserve chairman defended another interest rate increase despite stock market wobbles and President Donald Trump's demands for lower rates.",
+      "published": 1796857152.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-09 22:59"
     },
     {
-      "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-      "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
       "source": "TechCrunch",
       "category": "tech",
-      "summary": "The funding round was led by Norwest, with participation from Galaxy Ventures, Illuminate, Canary, F-Prime and VanEck.",
-      "published": 1796834668.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 16:44"
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "published": 1796855199.0,
+      "fetched_at": "2026-12-10 09:15:09",
+      "published_cn": "12-09 22:26"
     },
     {
-      "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-      "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "published": 1796854772.0,
+      "fetched_at": "2026-12-10 09:15:09",
+      "published_cn": "12-09 22:19"
+    },
+    {
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "url": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "source": "Ars Technica",
+      "category": "tech",
+      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.",
+      "published": 1796854703.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 22:18"
+    },
+    {
+      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
       "source": "CNBC",
       "category": "finance",
-      "summary": "Nvidia CEO Jensen Huang is due to appear before the House Intelligence Committee on Thursday for a closed-door, classified hearing.",
-      "published": 1796834063.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 16:34"
+      "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
+      "published": 1796854257.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-09 22:10"
     },
     {
-      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
-      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
-      "source": "TechCrunch",
-      "category": "tech",
-      "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games",
-      "published": 1796834025.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 16:33"
+      "title": "Principal outage: What to know as some customers can't access funds",
+      "url": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
+      "source": "CNBC",
+      "category": "finance",
+      "summary": "Principal Financial Group took systems offline after it found \"suspicious activity\" on Dec. 2. Here's what consumers need to know.",
+      "published": 1796853990.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-09 22:06"
     },
     {
-      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "source": "TechCrunch",
-      "category": "tech",
-      "summary": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the ",
-      "published": 1796833800.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 16:30"
-    },
-    {
-      "title": "The Verge’s guide to the best gifts under $100",
-      "url": "https://www.theverge.com/gadgets/1028004/best-gifts-under-100-2026",
+      "title": "Dune: Part Three ends the trilogy in breathtaking form",
+      "url": "https://www.theverge.com/entertainment/1052942/dune-part-three-review",
       "source": "The Verge",
       "category": "tech",
-      "summary": "Even in an era of inflation like the one we're living through now, $100 can still buy a lot… if you know where to look. In fact, it's enough to get something useful and well-made, but not so pricey that it's likely to le",
-      "published": 1796832034.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 16:00"
+      "summary": "With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part On",
+      "published": 1796853600.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 22:00"
     },
     {
-      "title": "Microsoft is on a mission to improve PC gaming with Windows",
-      "url": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+      "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+      "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/",
+      "source": "Ars Technica",
+      "category": "tech",
+      "summary": "A \"dose zero\" is recommended for babies 6–11 months old in certain circumstances.",
+      "published": 1796852968.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 21:49"
+    },
+    {
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+      "published": 1796852936.0,
+      "fetched_at": "2026-12-10 09:15:09",
+      "published_cn": "12-09 21:48"
+    },
+    {
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+      "published": 1796852638.0,
+      "fetched_at": "2026-12-10 09:15:09",
+      "published_cn": "12-09 21:43"
+    },
+    {
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "url": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "source": "Ars Technica",
+      "category": "tech",
+      "summary": "Also: New teaser for Apple TV's <em>Neuromancer</em>, an adaptation of William Gibson's seminal novel.",
+      "published": 1796851770.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 21:29"
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "published": 1796851042.0,
+      "fetched_at": "2026-12-10 09:15:09",
+      "published_cn": "12-09 21:17"
+    },
+    {
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "source": "Ars Technica",
+      "category": "tech",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.",
+      "published": 1796850928.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 21:15"
+    },
+    {
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
       "source": "The Verge",
       "category": "tech",
-      "summary": "2026 hasn't quite been the year of the Linux desktop, but it's certainly been one where the frustrations of PC gamers have boiled over enough for people to consider alternatives. Microsoft responded to those frustrations",
+      "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses fro",
+      "published": 1796850000.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 21:00"
+    },
+    {
+      "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "summary": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+      "published": 1796849593.0,
+      "fetched_at": "2026-12-10 09:15:09",
+      "published_cn": "12-09 20:53"
+    },
+    {
+      "title": "Google will spin up quantum computer at MIT in 2028",
+      "url": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "source": "Ars Technica",
+      "category": "tech",
+      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT.",
+      "published": 1796848572.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 20:36"
+    },
+    {
+      "title": "The Verge’s 2026 gift guide for dads",
+      "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+      "source": "The Verge",
+      "category": "tech",
+      "summary": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find somethi",
+      "published": 1796848200.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 20:30"
+    },
+    {
+      "title": "Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations",
+      "url": "https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/",
+      "source": "Ars Technica",
+      "category": "tech",
+      "summary": "Court says 1988 video privacy law applies even when consumers don't buy a video.",
+      "published": 1796847904.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 20:25"
+    },
+    {
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "source": "TechCrunch",
+      "category": "tech",
+      "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+      "published": 1796847686.0,
+      "fetched_at": "2026-12-10 09:15:09",
+      "published_cn": "12-09 20:21"
+    },
+    {
+      "title": "Here are the shipping deadlines to send your holiday gifts on time",
+      "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+      "source": "The Verge",
+      "category": "tech",
+      "summary": "Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS l",
+      "published": 1796846400.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 20:00"
+    },
+    {
+      "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin",
+      "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/",
+      "source": "Ars Technica",
+      "category": "tech",
+      "summary": "Has the sleeping giant of the US space industry finally awoken?",
+      "published": 1796845820.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 19:50"
+    },
+    {
+      "title": "YouTube now shows different thumbnails to different people",
+      "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "source": "The Verge",
+      "category": "tech",
+      "summary": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"Yo",
+      "published": 1796845671.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 19:47"
+    },
+    {
+      "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+      "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+      "source": "The Verge",
+      "category": "tech",
+      "summary": "If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from An",
+      "published": 1796844600.0,
+      "fetched_at": "2026-12-10 09:15:10",
+      "published_cn": "12-09 19:30"
+    },
+    {
+      "title": "AI会怎样改变商学院？",
+      "url": "https://www.ftchinese.com/story/88eeac3b-5d18-4aad-be58-eea33deed3b4",
+      "source": "FT中文网",
+      "category": "finance",
+      "summary": "刘劲：决定商学院前途的，不是它能开设多少AI课程、发表多少论文，而是它能否把研究、人才和企业实践结合起来，创造竞争者难以替代的价值。",
       "published": 1796832000.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 16:00"
     },
     {
-      "title": "November home sales plunge nearly 15%, even as prices finally fall",
-      "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
-      "source": "CNBC",
+      "title": "如何使董事会运行更有效？",
+      "url": "https://www.ftchinese.com/story/f0083473-8078-4858-aea2-743f0805c4eb",
+      "source": "FT中文网",
       "category": "finance",
-      "summary": "Existing home sales dropped sharply in November, as mortgage rates remained elevated and supply stayed lower. Prices, however, finally started to drop.",
-      "published": 1796831924.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 15:58"
-    },
-    {
-      "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "url": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "Natalie Harp’s email to Fed governors conveying Trump’s views on interest rates shows the president escalating efforts to influence the central bank.",
-      "published": 1796830167.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 15:29"
-    },
-    {
-      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
-      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
-      "source": "TechCrunch",
-      "category": "tech",
-      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
-      "published": 1796829926.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 15:25"
-    },
-    {
-      "title": "Chiding EPA, scientists say it’s clear climate change impacts health",
-      "url": "https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/",
-      "source": "Ars Technica",
-      "category": "tech",
-      "summary": "Review calls emissions an “indisputable danger to human health.”",
-      "published": 1796829180.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 15:13"
-    },
-    {
-      "title": "Ferrari’s CEO blames the Luce’s paint job for design backlash",
-      "url": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
-      "source": "The Verge",
-      "category": "tech",
-      "summary": "Ferrari CEO Benedetto Vigna said the Luce EV's launch colors were to blame for its polarizing debut earlier this year, especially the pale blue colorway. \"We got that wrong. Full stop,\" Vigna said, speaking to Italian ou",
-      "published": 1796828452.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 15:00"
-    },
-    {
-      "title": "What we predict will happen in 2027",
-      "url": "https://www.theverge.com/video/1052441/2027-predictions-tech-car-buttons-ai-home-robots-auracast",
-      "source": "The Verge",
-      "category": "tech",
-      "summary": "We've reached that time of year when we ask the newsroom for their hottest takes for tech trends in 2027. While much of 2026 was unpredictable, we were still able to foresee a few things coming in our future last year. F",
-      "published": 1796828400.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 15:00"
-    },
-    {
-      "title": "A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.",
-      "url": "https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/",
-      "source": "Ars Technica",
-      "category": "tech",
-      "summary": "Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.",
-      "published": 1796828329.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 14:58"
-    },
-    {
-      "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
-      "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
-      "source": "TechCrunch",
-      "category": "tech",
-      "summary": "Google has launched its own breed of cute little AI helpers.",
-      "published": 1796826600.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 14:30"
-    },
-    {
-      "title": "Google is rolling out its Gemini AI agent for work",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "source": "The Verge",
-      "category": "tech",
-      "summary": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will b",
-      "published": 1796826600.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 14:30"
+      "summary": "郑志刚：英伟达的董事会在此次黄仁勋事件中表现如何？英伟达董事会运行是有效的吗？",
+      "published": 1796832000.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-09 16:00"
     },
     {
       "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
@@ -213,58 +363,8 @@
       "category": "finance",
       "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
       "published": 1796826242.0,
-      "fetched_at": "2026-12-10 01:34:09",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 14:24"
-    },
-    {
-      "title": "Vevo is shutting down",
-      "url": "https://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027",
-      "source": "The Verge",
-      "category": "tech",
-      "summary": "Vevo, the music video distribution platform whose name was once ubiquitous across YouTube, is shutting down after 17 years, as reported earlier by Billboard. In a press release viewed by the outlet, Vevo says the company",
-      "published": 1796825753.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 14:15"
-    },
-    {
-      "title": "Spotify added a new catalog of unlimited audiobooks",
-      "url": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
-      "source": "The Verge",
-      "category": "tech",
-      "summary": "Spotify subscribers who also pay for the Audiobooks Plus add-on to expand the number of hours they can listen to audiobooks each month now have access to a new Unlimited Listening Catalog featuring over 10,000 titles tha",
-      "published": 1796825356.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 14:09"
-    },
-    {
-      "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "source": "TechCrunch",
-      "category": "tech",
-      "summary": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
-      "published": 1796824800.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 14:00"
-    },
-    {
-      "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
-      "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
-      "source": "TechCrunch",
-      "category": "tech",
-      "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their hands off the wheel as their vehicle nav",
-      "published": 1796824800.0,
-      "fetched_at": "2026-12-10 01:34:08",
-      "published_cn": "12-09 14:00"
-    },
-    {
-      "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
-      "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
-      "source": "CNBC",
-      "category": "finance",
-      "summary": "In the 10 weeks since President Trump hosted a lunch for leaders in AI, the regulatory outlook for those in attendance has dramatically stiffened.",
-      "published": 1796824388.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 13:53"
     },
     {
       "title": "航空旅客管理軟件 Amadeus 故障波及香港日本 影響上萬旅客",
@@ -273,18 +373,8 @@
       "category": "world",
       "summary": "日本多地與香港機場一度無法自動辦理旅客報到（值機），其中單是日本航空公司（JAL）已有過百航班取消，超過1.4萬旅客受影響。",
       "published": 1796818207.0,
-      "fetched_at": "2026-12-10 01:34:10",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 12:10"
-    },
-    {
-      "title": "Vinyl in 2026: The state of an unlikely music-industry survivor",
-      "url": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/",
-      "source": "Ars Technica",
-      "category": "tech",
-      "summary": "And what do you need if you want to join in on the fun?",
-      "published": 1796817604.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-09 12:00"
     },
     {
       "title": "苹果的「台灯」机器人明年想进你家，但眼下 Siri AI 还听不懂人话",
@@ -293,7 +383,7 @@
       "category": "tech",
       "summary": "卡住苹果的，又是 AI<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
       "published": 1796810403.0,
-      "fetched_at": "2026-12-10 01:34:07",
+      "fetched_at": "2026-12-10 09:15:08",
       "published_cn": "12-09 10:00"
     },
     {
@@ -303,7 +393,7 @@
       "category": "tech",
       "summary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回收上来的咖啡空罐。不过，三顿半的咖啡空罐 ...<a href=\"https://sspai.com/post/120244\" target=\"_blank\">查看全文</a>",
       "published": 1796808600.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:09",
       "published_cn": "12-09 09:30"
     },
     {
@@ -313,7 +403,7 @@
       "category": "world",
       "summary": "資深醫師警告民眾，勿用AI當醫生或心理師。兩名青少年家屬指控ChatGPT鼓勵危險用藥與自殺念頭，導致兒子死亡，並已對OpenAI提告。",
       "published": 1796806394.0,
-      "fetched_at": "2026-12-10 01:34:10",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 08:53"
     },
     {
@@ -323,7 +413,7 @@
       "category": "world",
       "summary": "專家判斷，這次任命等於為張國清蓋上了乾淨的「政治印章」：除非他將在「二十一大」進入政治局常委會，否則不會有這樣的安排。他的下一站，可能是常務副總理。",
       "published": 1796803388.0,
-      "fetched_at": "2026-12-10 01:34:10",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 08:03"
     },
     {
@@ -333,7 +423,7 @@
       "category": "world",
       "summary": "德國薩克森—安哈特州選出極右翼另類選擇黨（AfD）州長，主流政黨防火牆破裂，總理默茨（梅爾茨）警告該國面臨深刻的轉折。",
       "published": 1796803047.0,
-      "fetched_at": "2026-12-10 01:34:10",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 07:57"
     },
     {
@@ -343,7 +433,7 @@
       "category": "tech",
       "summary": "你的 AI 吃醋了<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
       "published": 1796799638.0,
-      "fetched_at": "2026-12-10 01:34:07",
+      "fetched_at": "2026-12-10 09:15:08",
       "published_cn": "12-09 07:00"
     },
     {
@@ -353,7 +443,7 @@
       "category": "tech",
       "summary": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样一件事连续两年搬上大众文艺晚会的舞台，本 ...<a href=\"https://sspai.com/post/120224\" target=\"_blank\">查看全文</a>",
       "published": 1796799600.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:09",
       "published_cn": "12-09 07:00"
     },
     {
@@ -363,7 +453,7 @@
       "category": "tech",
       "summary": "3130 万亿 Token 揭开 AI 市场的另一面<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
       "published": 1796795635.0,
-      "fetched_at": "2026-12-10 01:34:07",
+      "fetched_at": "2026-12-10 09:15:08",
       "published_cn": "12-09 05:53"
     },
     {
@@ -373,7 +463,7 @@
       "category": "tech",
       "summary": "比卖出 100 万辆车更难的，是守住价格。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
       "published": 1796793309.0,
-      "fetched_at": "2026-12-10 01:34:07",
+      "fetched_at": "2026-12-10 09:15:08",
       "published_cn": "12-09 05:15"
     },
     {
@@ -383,7 +473,7 @@
       "category": "world",
       "summary": "被控猛踩死者頸部的男童，可能會比與他同案被告提早許多重獲自由。",
       "published": 1796790315.0,
-      "fetched_at": "2026-12-10 01:34:10",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 04:25"
     },
     {
@@ -393,7 +483,7 @@
       "category": "world",
       "summary": "新加坡公司超速國際（Megaspeed）因 Nvidia 與黃仁勳的持續醜聞而被推到風口浪尖上。",
       "published": 1796787619.0,
-      "fetched_at": "2026-12-10 01:34:10",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 03:40"
     },
     {
@@ -403,7 +493,7 @@
       "category": "tech",
       "summary": "最近，开源项目 DroidDeck 在 GitHub 上火了。它基于 Valve 的兼容层，让安卓手机和平板在本地直接运行 Steam 游戏。我们用 iQOO Neo12 和 iQOO Pad Pro 8.8\"，试了试 PC 游戏，在安卓设备上，到底体验如何。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
       "published": 1796785596.0,
-      "fetched_at": "2026-12-10 01:34:07",
+      "fetched_at": "2026-12-10 09:15:08",
       "published_cn": "12-09 03:06"
     },
     {
@@ -413,7 +503,7 @@
       "category": "tech",
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120073\" target=\"_blank\">查看全文</a>",
       "published": 1796784061.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:09",
       "published_cn": "12-09 02:41"
     },
     {
@@ -423,7 +513,7 @@
       "category": "tech",
       "summary": "改图比生图更重要<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
       "published": 1796781918.0,
-      "fetched_at": "2026-12-10 01:34:07",
+      "fetched_at": "2026-12-10 09:15:08",
       "published_cn": "12-09 02:05"
     },
     {
@@ -433,18 +523,8 @@
       "category": "tech",
       "summary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。<a href=\"https://sspai.com/post/120249\" target=\"_blank\">查看全文</a>",
       "published": 1796776259.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:09",
       "published_cn": "12-09 00:30"
-    },
-    {
-      "title": "美國 NASA 新太空望遠鏡首批圖像曝光",
-      "url": "https://www.bbc.com/zhongwen/articles/cwp80p18g210o/trad?at_medium=RSS&at_campaign=rss",
-      "source": "BBC中文",
-      "category": "world",
-      "summary": "來看NASA超強大的南希·格雷斯·羅曼太空望遠鏡拍攝的首批宇宙影像。",
-      "published": 1796775618.0,
-      "fetched_at": "2026-12-10 01:34:10",
-      "published_cn": "12-09 00:20"
     },
     {
       "title": "AI告訴BBC如何製造並引爆炸彈",
@@ -453,7 +533,7 @@
       "category": "world",
       "summary": "BBC 的一項調查發現，利用人工智慧（AI）可以取得製作及引爆管狀炸彈的詳細步驟說明。",
       "published": 1796775613.0,
-      "fetched_at": "2026-12-10 01:34:10",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-09 00:20"
     },
     {
@@ -463,58 +543,18 @@
       "category": "tech",
       "summary": "· 马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元\n· 消息称英伟达部分董事希望再次推迟提交季报\n· 比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
       "published": 1796775185.0,
-      "fetched_at": "2026-12-10 01:34:07",
+      "fetched_at": "2026-12-10 09:15:08",
       "published_cn": "12-09 00:13"
     },
     {
-      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
-      "url": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-      "source": "Ars Technica",
-      "category": "tech",
-      "summary": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
-      "published": 1796772448.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-08 23:27"
-    },
-    {
-      "title": "Outlook classic users will dodge a 2027 forced migration bullet",
-      "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
-      "source": "Ars Technica",
-      "category": "tech",
-      "summary": "Microsoft hands migration control to IT administrators.",
-      "published": 1796771340.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-08 23:09"
-    },
-    {
-      "title": "US government loosens block on wind power approvals",
-      "url": "https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/",
-      "source": "Ars Technica",
-      "category": "tech",
-      "summary": "The recent infrastructure law may be driving the approvals.",
-      "published": 1796760883.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-08 20:14"
-    },
-    {
-      "title": "Trump admin can't block Utah gambling laws, US judge rules in Kalshi case",
-      "url": "https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/",
-      "source": "Ars Technica",
-      "category": "tech",
-      "summary": "Utah gambling ban survives despite lawsuits filed by Kalshi and US government.",
-      "published": 1796760278.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-08 20:04"
-    },
-    {
-      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-      "source": "Ars Technica",
-      "category": "tech",
-      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
-      "published": 1796759630.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-08 19:53"
+      "title": "第一代农民工已经老去，他们该如何退休？",
+      "url": "https://www.ftchinese.com/story/c01448e7-26b3-44dd-8184-fb22569fd8d5",
+      "source": "FT中文网",
+      "category": "finance",
+      "summary": "刘远举：第一代打工农民，这些低收入群体、低社会阶层老人，实际上充当了当下老龄化问题的缓冲垫，使得中国的老龄化问题，看起来没有那么严重。",
+      "published": 1796745600.0,
+      "fetched_at": "2026-12-10 09:15:11",
+      "published_cn": "12-08 16:00"
     },
     {
       "title": "地缘政治日趋严峻 招商局海外布局接连受挫",
@@ -523,7 +563,7 @@
       "category": "finance",
       "summary": "招商局港口原拟收购巴西原油码头运营商Vast七成股权，双方一再延期、降价后仍未能交割，最终以失败告吹。",
       "published": 1796745600.0,
-      "fetched_at": "2026-12-10 01:34:09",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-08 16:00"
     },
     {
@@ -533,7 +573,7 @@
       "category": "finance",
       "summary": "常红晓：目前公职人员的养老金标准远高于企业职工，更远高于包括农民在内的缺乏稳定就业的城乡居民。这不仅造成了巨大的财政负担，而且加剧了社保体系的阶层分割。",
       "published": 1796745600.0,
-      "fetched_at": "2026-12-10 01:34:09",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-08 16:00"
     },
     {
@@ -543,7 +583,7 @@
       "category": "finance",
       "summary": "林原：国民党此次在经受“洋流”冲击后仍能保住北台湾的台北、新北与基隆，自有其策略成功之处。而其策略最不成功之处，则发生在新竹县。",
       "published": 1796745600.0,
-      "fetched_at": "2026-12-10 01:34:09",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-08 16:00"
     },
     {
@@ -553,7 +593,7 @@
       "category": "finance",
       "summary": "2027年真正待解的问题不是流量能否反弹，而是一家不被允许控股的企业，在美国可以本地化到什么程度",
       "published": 1796745600.0,
-      "fetched_at": "2026-12-10 01:34:09",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-08 16:00"
     },
     {
@@ -563,48 +603,8 @@
       "category": "finance",
       "summary": "陆媛：马斯克已经证明了自己拥有集中权力、创造商业奇迹的能力。现在，他需要证明自己也拥有主动约束权力的智慧。",
       "published": 1796745600.0,
-      "fetched_at": "2026-12-10 01:34:09",
+      "fetched_at": "2026-12-10 09:15:11",
       "published_cn": "12-08 16:00"
-    },
-    {
-      "title": "零元面馆争议：慈善、市场与公共治理的边界",
-      "url": "https://www.ftchinese.com/story/598eafae-29ae-4482-a768-d00f0ae3b0fd",
-      "source": "FT中文网",
-      "category": "finance",
-      "summary": "周健：当一项公益活动可能影响周边商户的商业利益时，公共部门应当如何介入？慈善服务的对象又应当由谁来界定？",
-      "published": 1796745600.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-08 16:00"
-    },
-    {
-      "title": "2027年中央经济工作会议和政策展望",
-      "url": "https://www.ftchinese.com/story/fd44ed37-6c44-46de-8dbc-0c4e1b5ae7a3",
-      "source": "FT中文网",
-      "category": "finance",
-      "summary": "沈建光：展望2027年，需要特别关注的是外部形势更加严峻，出口能否持续增长的风险不容忽视，这也要求政策支持内需的措施更加迫切。",
-      "published": 1796745600.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-08 16:00"
-    },
-    {
-      "title": "从Minimax说起：不存在的AGI梦想",
-      "url": "https://www.ftchinese.com/story/80e4d32a-f5bb-4aab-b004-181e54818348",
-      "source": "FT中文网",
-      "category": "finance",
-      "summary": "陈白：行业对于人工智能的技术讨论已经极为丰富，但人工智能究竟应该实现什么，还是一个非常模糊的命题。",
-      "published": 1796745600.0,
-      "fetched_at": "2026-12-10 01:34:09",
-      "published_cn": "12-08 16:00"
-    },
-    {
-      "title": "影石终于想明白了，自拍屏该怎么做",
-      "url": "https://www.ifanr.com/1699662?utm_source=rss&utm_medium=rss&utm_campaign",
-      "source": "爱范儿",
-      "category": "tech",
-      "summary": "影石巧妙地把自拍屏、自拍杆、补光灯、手机支架和遥控器折叠在了一起。即便不拍照，它也能充当手机支架和磁吸卡包。既然用户愿意为自拍多带一件装备出门，那就尽可能用这一件装备，满足她们一整天的拍摄需求。<p>#欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。</p>",
-      "published": 1796732697.0,
-      "fetched_at": "2026-12-10 01:34:07",
-      "published_cn": "12-08 12:24"
     },
     {
       "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
@@ -613,7 +613,7 @@
       "category": "tech",
       "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...<a href=\"https://sspai.com/post/120201\" target=\"_blank\">查看全文</a>",
       "published": 1796720400.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:09",
       "published_cn": "12-08 09:00"
     },
     {
@@ -623,7 +623,7 @@
       "category": "tech",
       "summary": "完美的商品并不存在。<a href=\"https://sspai.com/post/120162\" target=\"_blank\">查看全文</a>",
       "published": 1796714488.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:09",
       "published_cn": "12-08 07:21"
     },
     {
@@ -633,7 +633,7 @@
       "category": "tech",
       "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...<a href=\"https://sspai.com/post/120065\" target=\"_blank\">查看全文</a>",
       "published": 1796699387.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:09",
       "published_cn": "12-08 03:09"
     },
     {
@@ -643,12 +643,13 @@
       "category": "tech",
       "summary": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买少数派iOS客户端现已适配iPhoneDuo。下载看看 ...<a href=\"https://sspai.com/post/120177\" target=\"_blank\">查看全文</a>",
       "published": 1796688921.0,
-      "fetched_at": "2026-12-10 01:34:08",
+      "fetched_at": "2026-12-10 09:15:09",
       "published_cn": "12-08 00:15"
     }
   ],
   "feed_failures": [
     "虎嗅: ReadTimeout HTTPSConnectionPool(host='www.huxiu.com', port=443): Read timed out. (read timeout=20)",
+    "华尔街见闻: HTTPError 404 Client Error: Not Found for url: https://wallstreetcn.com/rss",
     "卫报·世界: HTTPError 403 Client Error: Forbidden for url: https://www.theguardian.com/world/rss"
   ]
 }

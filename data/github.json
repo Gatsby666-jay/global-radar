@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 09:15:12",
+  "updated_at": "2026-12-10 19:05:05",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/larpcity/larp",
       "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "lang": "HLSL",
-      "stars": 14195,
-      "forks": 2264,
+      "stars": 14999,
+      "forks": 2397,
       "created": "2026-12-05"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
       "lang": "JavaScript",
-      "stars": 4731,
-      "forks": 454,
+      "stars": 5518,
+      "forks": 505,
       "created": "2026-12-06"
     },
     {
@@ -25,17 +25,26 @@
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "desc": "Curated list of awesome Claude trading resources.",
       "lang": "Python",
-      "stars": 3683,
-      "forks": 539,
+      "stars": 4060,
+      "forks": 593,
       "created": "2026-12-08"
+    },
+    {
+      "repo": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "desc": "Open an app. You're in iOS.",
+      "lang": "C++",
+      "stars": 3249,
+      "forks": 451,
+      "created": "2026-12-09"
     },
     {
       "repo": "MiniMax-AI/MFlashKV",
       "url": "https://github.com/MiniMax-AI/MFlashKV",
       "desc": "",
       "lang": "C++",
-      "stars": 2655,
-      "forks": 258,
+      "stars": 2772,
+      "forks": 278,
       "created": "2026-12-05"
     },
     {
@@ -43,8 +52,8 @@
       "url": "https://github.com/Covex-Code/covex-neuron",
       "desc": "",
       "lang": "Python",
-      "stars": 2392,
-      "forks": 1205,
+      "stars": 2594,
+      "forks": 1300,
       "created": "2026-12-05"
     },
     {
@@ -52,8 +61,8 @@
       "url": "https://github.com/xikhar/pixelcore",
       "desc": "An Agent Skill for making pixel art games and animations",
       "lang": "JavaScript",
-      "stars": 2259,
-      "forks": 192,
+      "stars": 2333,
+      "forks": 195,
       "created": "2026-12-04"
     },
     {
@@ -61,8 +70,8 @@
       "url": "https://github.com/sai2fast/zword",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "lang": "Rust",
-      "stars": 1828,
-      "forks": 220,
+      "stars": 1980,
+      "forks": 240,
       "created": "2026-12-07"
     },
     {
@@ -70,35 +79,44 @@
       "url": "https://github.com/QwinkleTee/fastsh",
       "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
       "lang": "Rust",
-      "stars": 1608,
-      "forks": 99,
+      "stars": 1773,
+      "forks": 107,
       "created": "2026-12-06"
+    },
+    {
+      "repo": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "lang": "Python",
+      "stars": 1708,
+      "forks": 414,
+      "created": "2026-12-09"
     },
     {
       "repo": "atomsprout/vphone-windows",
       "url": "https://github.com/atomsprout/vphone-windows",
       "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
       "lang": "Swift",
-      "stars": 1557,
-      "forks": 159,
+      "stars": 1690,
+      "forks": 172,
       "created": "2026-12-06"
-    },
-    {
-      "repo": "tiann/iDroid",
-      "url": "https://github.com/tiann/iDroid",
-      "desc": "",
-      "lang": "C++",
-      "stars": 1517,
-      "forks": 298,
-      "created": "2026-12-09"
     },
     {
       "repo": "google-deepmind/formal-papers",
       "url": "https://github.com/google-deepmind/formal-papers",
       "desc": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
       "lang": "Lean",
-      "stars": 1468,
-      "forks": 172,
+      "stars": 1494,
+      "forks": 174,
+      "created": "2026-12-04"
+    },
+    {
+      "repo": "datawhalechina/how-agentic",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "desc": "📚 《从零开始设计智能体》",
+      "lang": "Python",
+      "stars": 1442,
+      "forks": 138,
       "created": "2026-12-04"
     },
     {
@@ -106,25 +124,16 @@
       "url": "https://github.com/liebridunin1973/meshmuse",
       "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "lang": "—",
-      "stars": 1416,
+      "stars": 1422,
       "forks": 19,
       "created": "2026-12-07"
-    },
-    {
-      "repo": "datawhalechina/how-agentic",
-      "url": "https://github.com/datawhalechina/how-agentic",
-      "desc": "📚 《从零开始设计智能体》",
-      "lang": "Python",
-      "stars": 1351,
-      "forks": 127,
-      "created": "2026-12-04"
     },
     {
       "repo": "MiniMax-AI/MiniMax-M4",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "desc": "",
       "lang": "—",
-      "stars": 1259,
+      "stars": 1272,
       "forks": 57,
       "created": "2026-12-03"
     },
@@ -133,17 +142,8 @@
       "url": "https://github.com/RX-003/g1-multiline-research",
       "desc": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
       "lang": "Python",
-      "stars": 1253,
-      "forks": 486,
-      "created": "2026-12-03"
-    },
-    {
-      "repo": "EL4CTEO/rust-blender-mcp",
-      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "desc": "Blender MCP, in Rust. 20x faster tool calls.",
-      "lang": "Rust",
-      "stars": 1152,
-      "forks": 88,
+      "stars": 1271,
+      "forks": 490,
       "created": "2026-12-03"
     },
     {
@@ -151,45 +151,63 @@
       "url": "https://github.com/shengshu-ai/Vidu-S3",
       "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
       "lang": "Python",
-      "stars": 1114,
-      "forks": 160,
+      "stars": 1184,
+      "forks": 163,
       "created": "2026-12-07"
+    },
+    {
+      "repo": "EL4CTEO/rust-blender-mcp",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "desc": "Blender MCP, in Rust. 20x faster tool calls.",
+      "lang": "Rust",
+      "stars": 1183,
+      "forks": 90,
+      "created": "2026-12-03"
     },
     {
       "repo": "nvdriver/nvdriver-windows",
       "url": "https://github.com/nvdriver/nvdriver-windows",
       "desc": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
       "lang": "Rust",
-      "stars": 1070,
-      "forks": 57,
+      "stars": 1123,
+      "forks": 58,
       "created": "2026-12-03"
     },
     {
-      "repo": "DimitriFourny/vibeOS",
-      "url": "https://github.com/DimitriFourny/vibeOS",
-      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "lang": "Rust",
-      "stars": 971,
-      "forks": 117,
-      "created": "2026-12-04"
-    },
-    {
-      "repo": "BilibiliSponsorBlock/plugin",
-      "url": "https://github.com/BilibiliSponsorBlock/plugin",
-      "desc": "小电视空降助手（Re 复活版？）",
+      "repo": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "lang": "TypeScript",
-      "stars": 913,
-      "forks": 59,
-      "created": "2026-12-05"
+      "stars": 1041,
+      "forks": 105,
+      "created": "2026-12-09"
     },
     {
       "repo": "Aditya1404Sal/wasmdroid",
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
       "desc": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
       "lang": "JavaScript",
-      "stars": 905,
-      "forks": 95,
+      "stars": 1038,
+      "forks": 108,
       "created": "2026-12-06"
+    },
+    {
+      "repo": "BilibiliSponsorBlock/plugin",
+      "url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "desc": "小电视空降助手（Re 复活版？）",
+      "lang": "TypeScript",
+      "stars": 1029,
+      "forks": 66,
+      "created": "2026-12-05"
+    },
+    {
+      "repo": "DimitriFourny/vibeOS",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "desc": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "lang": "Rust",
+      "stars": 985,
+      "forks": 118,
+      "created": "2026-12-04"
     },
     {
       "repo": "sarvarbekabdupattoyev/dictator-win",
@@ -201,11 +219,20 @@
       "created": "2026-12-03"
     },
     {
+      "repo": "facebookresearch/universal-brain",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "lang": "Jupyter Notebook",
+      "stars": 821,
+      "forks": 85,
+      "created": "2026-12-09"
+    },
+    {
       "repo": "bunnymarcus/nano-banana-3-api",
       "url": "https://github.com/bunnymarcus/nano-banana-3-api",
       "desc": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
       "lang": "Python",
-      "stars": 801,
+      "stars": 802,
       "forks": 133,
       "created": "2026-12-08"
     },
@@ -214,8 +241,17 @@
       "url": "https://github.com/aporiafox/AI-Xue",
       "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst t",
       "lang": "Typst",
-      "stars": 774,
-      "forks": 91,
+      "stars": 795,
+      "forks": 94,
+      "created": "2026-12-04"
+    },
+    {
+      "repo": "NVlabs/nanolize",
+      "url": "https://github.com/NVlabs/nanolize",
+      "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "lang": "Python",
+      "stars": 761,
+      "forks": 42,
       "created": "2026-12-04"
     },
     {
@@ -223,7 +259,7 @@
       "url": "https://github.com/vercel-labs/tui",
       "desc": "Fast terminal apps in TypeScript, compiled to native",
       "lang": "TypeScript",
-      "stars": 723,
+      "stars": 747,
       "forks": 31,
       "created": "2026-12-05"
     },
@@ -232,45 +268,9 @@
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
       "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
       "lang": "—",
-      "stars": 713,
-      "forks": 7,
-      "created": "2026-12-07"
-    },
-    {
-      "repo": "NVlabs/nanolize",
-      "url": "https://github.com/NVlabs/nanolize",
-      "desc": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
-      "lang": "Python",
-      "stars": 706,
-      "forks": 38,
-      "created": "2026-12-04"
-    },
-    {
-      "repo": "righrasliastif1987/quadsmith",
-      "url": "https://github.com/righrasliastif1987/quadsmith",
-      "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
-      "lang": "—",
-      "stars": 695,
+      "stars": 714,
       "forks": 8,
       "created": "2026-12-07"
-    },
-    {
-      "repo": "bigedpauprof1983/commonvault",
-      "url": "https://github.com/bigedpauprof1983/commonvault",
-      "desc": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
-      "lang": "—",
-      "stars": 678,
-      "forks": 8,
-      "created": "2026-12-07"
-    },
-    {
-      "repo": "bruceblay/materia-ui",
-      "url": "https://github.com/bruceblay/materia-ui",
-      "desc": "",
-      "lang": "TypeScript",
-      "stars": 648,
-      "forks": 20,
-      "created": "2026-12-06"
     }
   ],
   "note": ""

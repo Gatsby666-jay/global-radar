@@ -1,23 +1,14 @@
 {
-  "updated_at": "2026-12-13 03:11:15",
+  "updated_at": "2026-12-13 10:32:13",
   "window_days": 7,
   "repos": [
-    {
-      "repo": "larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "desc": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-      "lang": "HLSL",
-      "stars": 16428,
-      "forks": 2615,
-      "created": "2026-12-05"
-    },
     {
       "repo": "tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "desc": "Open an app. You're in iOS.",
       "lang": "C++",
-      "stars": 9846,
-      "forks": 1047,
+      "stars": 10198,
+      "forks": 1086,
       "created": "2026-12-09"
     },
     {
@@ -25,8 +16,17 @@
       "url": "https://github.com/HKUDS/Game-Anything",
       "desc": "Game-Anything: Play Games. Learn Anything",
       "lang": "JavaScript",
-      "stars": 6451,
-      "forks": 606,
+      "stars": 6547,
+      "forks": 617,
+      "created": "2026-12-06"
+    },
+    {
+      "repo": "skuza-oss/vodka",
+      "url": "https://github.com/skuza-oss/vodka",
+      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
+      "lang": "HLSL",
+      "stars": 5993,
+      "forks": 608,
       "created": "2026-12-06"
     },
     {
@@ -34,26 +34,17 @@
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "lang": "Python",
-      "stars": 5652,
-      "forks": 577,
+      "stars": 5821,
+      "forks": 600,
       "created": "2026-12-10"
-    },
-    {
-      "repo": "skuza-oss/vodka",
-      "url": "https://github.com/skuza-oss/vodka",
-      "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "lang": "HLSL",
-      "stars": 5312,
-      "forks": 541,
-      "created": "2026-12-06"
     },
     {
       "repo": "RitOnchain/awesome-claude-trading",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
       "desc": "Curated list of awesome Claude trading resources.",
       "lang": "Python",
-      "stars": 4414,
-      "forks": 656,
+      "stars": 4445,
+      "forks": 657,
       "created": "2026-12-08"
     },
     {
@@ -61,35 +52,17 @@
       "url": "https://github.com/51bodila/quant-trading-math",
       "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "lang": "Python",
-      "stars": 3644,
-      "forks": 816,
+      "stars": 3669,
+      "forks": 821,
       "created": "2026-12-09"
-    },
-    {
-      "repo": "Covex-Code/covex-neuron",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "desc": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "lang": "Python",
-      "stars": 3475,
-      "forks": 1805,
-      "created": "2026-12-05"
-    },
-    {
-      "repo": "MiniMax-AI/MFlashKV",
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "desc": "",
-      "lang": "C++",
-      "stars": 3061,
-      "forks": 309,
-      "created": "2026-12-05"
     },
     {
       "repo": "QwenLM/Qwen-SVG",
       "url": "https://github.com/QwenLM/Qwen-SVG",
       "desc": "",
       "lang": "—",
-      "stars": 2870,
-      "forks": 110,
+      "stars": 2949,
+      "forks": 119,
       "created": "2026-12-08"
     },
     {
@@ -97,8 +70,8 @@
       "url": "https://github.com/Misakago/langcore-live2d-studio",
       "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "lang": "TypeScript",
-      "stars": 2870,
-      "forks": 326,
+      "stars": 2915,
+      "forks": 330,
       "created": "2026-12-09"
     },
     {
@@ -106,8 +79,8 @@
       "url": "https://github.com/anshpay/simbox",
       "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "lang": "Python",
-      "stars": 2791,
-      "forks": 258,
+      "stars": 2880,
+      "forks": 272,
       "created": "2026-12-08"
     },
     {
@@ -115,8 +88,8 @@
       "url": "https://github.com/sai2fast/zword",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "lang": "Rust",
-      "stars": 2650,
-      "forks": 326,
+      "stars": 2686,
+      "forks": 334,
       "created": "2026-12-07"
     },
     {
@@ -124,8 +97,8 @@
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
       "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "lang": "Python",
-      "stars": 2521,
-      "forks": 297,
+      "stars": 2553,
+      "forks": 302,
       "created": "2026-12-10"
     },
     {
@@ -133,7 +106,7 @@
       "url": "https://github.com/atomsprout/vphone-windows",
       "desc": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
       "lang": "Swift",
-      "stars": 2054,
+      "stars": 2077,
       "forks": 237,
       "created": "2026-12-06"
     },
@@ -142,8 +115,8 @@
       "url": "https://github.com/QwinkleTee/fastsh",
       "desc": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
       "lang": "Rust",
-      "stars": 2038,
-      "forks": 131,
+      "stars": 2058,
+      "forks": 132,
       "created": "2026-12-06"
     },
     {
@@ -151,8 +124,8 @@
       "url": "https://github.com/anomalyco/tear",
       "desc": "Deterministic simulation and model-based testing. Verify your code.",
       "lang": "TypeScript",
-      "stars": 1632,
-      "forks": 42,
+      "stars": 1669,
+      "forks": 45,
       "created": "2026-12-10"
     },
     {
@@ -160,8 +133,8 @@
       "url": "https://github.com/shengshu-ai/Vidu-S3",
       "desc": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
       "lang": "Python",
-      "stars": 1501,
-      "forks": 193,
+      "stars": 1516,
+      "forks": 195,
       "created": "2026-12-07"
     },
     {
@@ -169,8 +142,8 @@
       "url": "https://github.com/facebookresearch/universal-brain",
       "desc": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
       "lang": "Jupyter Notebook",
-      "stars": 1461,
-      "forks": 189,
+      "stars": 1483,
+      "forks": 195,
       "created": "2026-12-09"
     },
     {
@@ -178,8 +151,8 @@
       "url": "https://github.com/Aditya1404Sal/wasmdroid",
       "desc": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
       "lang": "JavaScript",
-      "stars": 1442,
-      "forks": 159,
+      "stars": 1470,
+      "forks": 160,
       "created": "2026-12-06"
     },
     {
@@ -187,44 +160,35 @@
       "url": "https://github.com/liebridunin1973/meshmuse",
       "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
       "lang": "—",
-      "stars": 1436,
+      "stars": 1438,
       "forks": 22,
       "created": "2026-12-07"
-    },
-    {
-      "repo": "BilibiliSponsorBlock/plugin",
-      "url": "https://github.com/BilibiliSponsorBlock/plugin",
-      "desc": "我将如闪电般空降！",
-      "lang": "TypeScript",
-      "stars": 1423,
-      "forks": 84,
-      "created": "2026-12-05"
-    },
-    {
-      "repo": "ACE-Music/ACE-Music-V1-Flash",
-      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
-      "lang": "Python",
-      "stars": 1140,
-      "forks": 87,
-      "created": "2026-12-11"
-    },
-    {
-      "repo": "erkamyaman/sleepytoken",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "lang": "Rust",
-      "stars": 1049,
-      "forks": 98,
-      "created": "2026-12-08"
     },
     {
       "repo": "MeshInfiltratorGuide/Lossless-Scaling-2026",
       "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
       "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
       "lang": "HTML",
-      "stars": 1024,
+      "stars": 1355,
       "forks": 0,
+      "created": "2026-12-12"
+    },
+    {
+      "repo": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "lang": "Python",
+      "stars": 1314,
+      "forks": 102,
+      "created": "2026-12-11"
+    },
+    {
+      "repo": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "lang": "—",
+      "stars": 1145,
+      "forks": 13,
       "created": "2026-12-12"
     },
     {
@@ -232,36 +196,36 @@
       "url": "https://github.com/warpdotdev/open-factory-spec",
       "desc": "Open Factory Spec is an open, declarative specification for building software factories.",
       "lang": "—",
-      "stars": 1015,
-      "forks": 68,
+      "stars": 1080,
+      "forks": 72,
       "created": "2026-12-09"
+    },
+    {
+      "repo": "erkamyaman/sleepytoken",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "lang": "Rust",
+      "stars": 1078,
+      "forks": 104,
+      "created": "2026-12-08"
     },
     {
       "repo": "maobao-ai/banana3-25d-parallax",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
       "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
       "lang": "Python",
-      "stars": 1001,
-      "forks": 103,
+      "stars": 1017,
+      "forks": 104,
       "created": "2026-12-09"
     },
     {
-      "repo": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "lang": "—",
-      "stars": 904,
-      "forks": 11,
-      "created": "2026-12-12"
-    },
-    {
-      "repo": "vercel-labs/tui",
-      "url": "https://github.com/vercel-labs/tui",
-      "desc": "Fast terminal apps in TypeScript, compiled to native",
-      "lang": "TypeScript",
-      "stars": 820,
-      "forks": 35,
-      "created": "2026-12-05"
+      "repo": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
+      "lang": "Python",
+      "stars": 877,
+      "forks": 91,
+      "created": "2026-12-11"
     },
     {
       "repo": "bunnymarcus/nano-banana-3-api",
@@ -269,7 +233,43 @@
       "desc": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
       "lang": "Python",
       "stars": 803,
-      "forks": 133,
+      "forks": 134,
+      "created": "2026-12-08"
+    },
+    {
+      "repo": "DominikScholz/walzer",
+      "url": "https://github.com/DominikScholz/walzer",
+      "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
+      "lang": "TypeScript",
+      "stars": 749,
+      "forks": 63,
+      "created": "2026-12-07"
+    },
+    {
+      "repo": "huami1314/WCLab",
+      "url": "https://github.com/huami1314/WCLab",
+      "desc": "微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱",
+      "lang": "Swift",
+      "stars": 723,
+      "forks": 37,
+      "created": "2026-12-06"
+    },
+    {
+      "repo": "onuncapca1973/patchmind-free-api-for-blender",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "lang": "—",
+      "stars": 716,
+      "forks": 8,
+      "created": "2026-12-07"
+    },
+    {
+      "repo": "weightspacelabs/theta",
+      "url": "https://github.com/weightspacelabs/theta",
+      "desc": "Theta - a foundation model of neural networks",
+      "lang": "Python",
+      "stars": 708,
+      "forks": 77,
       "created": "2026-12-08"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 11:01:01",
+  "updated_at": "2026-12-17 18:43:48",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "lang": "Python",
-      "stars": 19400,
-      "forks": 3476,
+      "stars": 22463,
+      "forks": 4050,
       "created": "2026-12-15"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/51bodila/all-uncensored-ai",
       "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "lang": "Python",
-      "stars": 7171,
-      "forks": 743,
+      "stars": 7221,
+      "forks": 751,
       "created": "2026-12-10"
     },
     {
@@ -25,53 +25,53 @@
       "url": "https://github.com/saadkamal/opensky",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "lang": "JavaScript",
-      "stars": 3162,
-      "forks": 457,
+      "stars": 3984,
+      "forks": 575,
       "created": "2026-12-14"
-    },
-    {
-      "repo": "RitOnchain/awesome-free-ai-apis",
-      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-      "lang": "Python",
-      "stars": 3045,
-      "forks": 365,
-      "created": "2026-12-10"
     },
     {
       "repo": "ACE-Music/ACE-Music-V1-Flash",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
       "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "lang": "Python",
-      "stars": 2962,
-      "forks": 244,
+      "stars": 3664,
+      "forks": 256,
       "created": "2026-12-11"
+    },
+    {
+      "repo": "RitOnchain/awesome-free-ai-apis",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "lang": "Python",
+      "stars": 3084,
+      "forks": 369,
+      "created": "2026-12-10"
     },
     {
       "repo": "anomalyco/blood",
       "url": "https://github.com/anomalyco/blood",
       "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "lang": "—",
-      "stars": 2274,
+      "stars": 2307,
       "forks": 31,
       "created": "2026-12-12"
-    },
-    {
-      "repo": "petergpt/cpp-3d-styles",
-      "url": "https://github.com/petergpt/cpp-3d-styles",
-      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "lang": "C++",
-      "stars": 2116,
-      "forks": 274,
-      "created": "2026-12-11"
     },
     {
       "repo": "lostfnm/hotd0g",
       "url": "https://github.com/lostfnm/hotd0g",
       "desc": "",
       "lang": "Objective-C",
-      "stars": 2060,
-      "forks": 383,
+      "stars": 2241,
+      "forks": 406,
+      "created": "2026-12-11"
+    },
+    {
+      "repo": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "lang": "C++",
+      "stars": 2155,
+      "forks": 279,
       "created": "2026-12-11"
     },
     {
@@ -79,53 +79,53 @@
       "url": "https://github.com/anomalyco/tear",
       "desc": "Deterministic simulation and model-based testing. Verify your code.",
       "lang": "TypeScript",
-      "stars": 1968,
-      "forks": 59,
+      "stars": 1977,
+      "forks": 62,
       "created": "2026-12-10"
+    },
+    {
+      "repo": "lymvista/DeskDive",
+      "url": "https://github.com/lymvista/DeskDive",
+      "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "lang": "Rust",
+      "stars": 1729,
+      "forks": 189,
+      "created": "2026-12-15"
     },
     {
       "repo": "future-agi/omega",
       "url": "https://github.com/future-agi/omega",
       "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
       "lang": "TypeScript",
-      "stars": 1481,
-      "forks": 52,
+      "stars": 1645,
+      "forks": 57,
       "created": "2026-12-10"
-    },
-    {
-      "repo": "lymvista/DeskDive",
-      "url": "https://github.com/lymvista/DeskDive",
-      "desc": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-      "lang": "Rust",
-      "stars": 1276,
-      "forks": 137,
-      "created": "2026-12-15"
     },
     {
       "repo": "huami1314/Facet",
       "url": "https://github.com/huami1314/Facet",
       "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
       "lang": "Swift",
-      "stars": 1163,
-      "forks": 79,
+      "stars": 1219,
+      "forks": 85,
       "created": "2026-12-12"
+    },
+    {
+      "repo": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "lang": "JavaScript",
+      "stars": 1180,
+      "forks": 165,
+      "created": "2026-12-15"
     },
     {
       "repo": "51bodila/awesome-chatgpt-trading",
       "url": "https://github.com/51bodila/awesome-chatgpt-trading",
       "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull v",
       "lang": "Python",
-      "stars": 1153,
-      "forks": 138,
-      "created": "2026-12-11"
-    },
-    {
-      "repo": "ShintoKosei/Opusetta",
-      "url": "https://github.com/ShintoKosei/Opusetta",
-      "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
-      "lang": "Kotlin",
-      "stars": 1030,
-      "forks": 92,
+      "stars": 1155,
+      "forks": 137,
       "created": "2026-12-11"
     },
     {
@@ -133,27 +133,54 @@
       "url": "https://github.com/zhenbai123/GPT-code-video-skills",
       "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
       "lang": "Python",
-      "stars": 1017,
-      "forks": 129,
+      "stars": 1062,
+      "forks": 132,
       "created": "2026-12-12"
+    },
+    {
+      "repo": "ShintoKosei/Opusetta",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "desc": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "lang": "Kotlin",
+      "stars": 1041,
+      "forks": 92,
+      "created": "2026-12-11"
     },
     {
       "repo": "cayden970207/nb3-pixel-character-craft",
       "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
       "lang": "Python",
-      "stars": 958,
-      "forks": 113,
+      "stars": 1013,
+      "forks": 119,
       "created": "2026-12-13"
+    },
+    {
+      "repo": "SirilLM/siri-llm",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "lang": "JavaScript",
+      "stars": 974,
+      "forks": 123,
+      "created": "2026-12-16"
     },
     {
       "repo": "O2eg/prompt-and-agent-engineering",
       "url": "https://github.com/O2eg/prompt-and-agent-engineering",
       "desc": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
       "lang": "Python",
-      "stars": 869,
-      "forks": 8,
+      "stars": 896,
+      "forks": 9,
       "created": "2026-12-10"
+    },
+    {
+      "repo": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "desc": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "lang": "Python",
+      "stars": 876,
+      "forks": 111,
+      "created": "2026-12-12"
     },
     {
       "repo": "seek0999v2/Polaris",
@@ -165,20 +192,11 @@
       "created": "2026-12-10"
     },
     {
-      "repo": "hejingzhouai/geminidock",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "desc": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "lang": "Python",
-      "stars": 849,
-      "forks": 109,
-      "created": "2026-12-12"
-    },
-    {
       "repo": "SamG-Coder/ProcThreeTree",
       "url": "https://github.com/SamG-Coder/ProcThreeTree",
       "desc": "",
       "lang": "JavaScript",
-      "stars": 840,
+      "stars": 860,
       "forks": 124,
       "created": "2026-12-11"
     },
@@ -187,7 +205,7 @@
       "url": "https://github.com/lovisdotio/cloud-lab",
       "desc": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
       "lang": "JavaScript",
-      "stars": 836,
+      "stars": 850,
       "forks": 88,
       "created": "2026-12-12"
     },
@@ -205,72 +223,54 @@
       "url": "https://github.com/Exploit-Garbage/Plumb",
       "desc": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
       "lang": "Python",
-      "stars": 776,
-      "forks": 271,
+      "stars": 788,
+      "forks": 278,
       "created": "2026-12-12"
     },
     {
-      "repo": "azakhary/humanoit",
-      "url": "https://github.com/azakhary/humanoit",
-      "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "lang": "JavaScript",
-      "stars": 746,
-      "forks": 117,
-      "created": "2026-12-15"
+      "repo": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
+      "lang": "TypeScript",
+      "stars": 775,
+      "forks": 154,
+      "created": "2026-12-14"
     },
     {
       "repo": "lmdk321321/AI-API-Gateway-Rankings",
       "url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
       "desc": "AI API gateway ranking · OpenAI API reseller · Claude API relay · cheapest OpenAI API gateway · Claude API discount · AI API proxy ranking · GPT API gateway worldwide · Codex API gateway · Claude Code",
       "lang": "HTML",
-      "stars": 733,
+      "stars": 763,
       "forks": 34,
       "created": "2026-12-11"
-    },
-    {
-      "repo": "xsser/agx",
-      "url": "https://github.com/xsser/agx",
-      "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "lang": "Python",
-      "stars": 703,
-      "forks": 78,
-      "created": "2026-12-12"
     },
     {
       "repo": "vanwayplus/open_solved_jepa",
       "url": "https://github.com/vanwayplus/open_solved_jepa",
       "desc": "Open 'Solved JEPA'",
       "lang": "Python",
-      "stars": 682,
-      "forks": 134,
+      "stars": 734,
+      "forks": 144,
       "created": "2026-12-14"
+    },
+    {
+      "repo": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "lang": "Python",
+      "stars": 716,
+      "forks": 79,
+      "created": "2026-12-12"
     },
     {
       "repo": "ds-kimi/keytremor",
       "url": "https://github.com/ds-kimi/keytremor",
       "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
       "lang": "Python",
-      "stars": 628,
-      "forks": 56,
+      "stars": 655,
+      "forks": 59,
       "created": "2026-12-14"
-    },
-    {
-      "repo": "IdentityCop/car-negotiation-skill",
-      "url": "https://github.com/IdentityCop/car-negotiation-skill",
-      "desc": "",
-      "lang": "—",
-      "stars": 614,
-      "forks": 111,
-      "created": "2026-12-15"
-    },
-    {
-      "repo": "Intelfy-Co/virality-skills",
-      "url": "https://github.com/Intelfy-Co/virality-skills",
-      "desc": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
-      "lang": "Python",
-      "stars": 578,
-      "forks": 39,
-      "created": "2026-12-11"
     }
   ],
   "note": ""

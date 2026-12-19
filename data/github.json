@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 09:54:42",
+  "updated_at": "2026-12-19 17:48:21",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "lang": "Python",
-      "stars": 30783,
-      "forks": 5337,
+      "stars": 31922,
+      "forks": 5508,
       "created": "2026-12-15"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/anthropics/rattle",
       "desc": "",
       "lang": "Rust",
-      "stars": 9272,
-      "forks": 470,
+      "stars": 14240,
+      "forks": 840,
       "created": "2026-12-17"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/saadkamal/opensky",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "lang": "JavaScript",
-      "stars": 5704,
-      "forks": 801,
+      "stars": 5905,
+      "forks": 822,
       "created": "2026-12-14"
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/lymvista/DeskDive",
       "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "lang": "Rust",
-      "stars": 3350,
-      "forks": 371,
+      "stars": 3665,
+      "forks": 407,
       "created": "2026-12-15"
     },
     {
@@ -43,35 +43,35 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "lang": "C",
-      "stars": 2534,
-      "forks": 220,
+      "stars": 3393,
+      "forks": 329,
       "created": "2026-12-17"
-    },
-    {
-      "repo": "anomalyco/blood",
-      "url": "https://github.com/anomalyco/blood",
-      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "lang": "—",
-      "stars": 2495,
-      "forks": 33,
-      "created": "2026-12-12"
     },
     {
       "repo": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "lang": "JavaScript",
-      "stars": 2238,
-      "forks": 314,
+      "stars": 3073,
+      "forks": 458,
       "created": "2026-12-15"
+    },
+    {
+      "repo": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "lang": "—",
+      "stars": 2513,
+      "forks": 33,
+      "created": "2026-12-12"
     },
     {
       "repo": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "lang": "JavaScript",
-      "stars": 2046,
-      "forks": 254,
+      "stars": 2149,
+      "forks": 264,
       "created": "2026-12-16"
     },
     {
@@ -79,8 +79,8 @@
       "url": "https://github.com/nexu-io/opentv",
       "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
       "lang": "TypeScript",
-      "stars": 1475,
-      "forks": 305,
+      "stars": 1536,
+      "forks": 318,
       "created": "2026-12-14"
     },
     {
@@ -88,8 +88,8 @@
       "url": "https://github.com/huami1314/Facet",
       "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
       "lang": "Swift",
-      "stars": 1327,
-      "forks": 97,
+      "stars": 1344,
+      "forks": 98,
       "created": "2026-12-12"
     },
     {
@@ -97,34 +97,52 @@
       "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
       "lang": "Python",
-      "stars": 1186,
-      "forks": 140,
+      "stars": 1219,
+      "forks": 141,
       "created": "2026-12-13"
-    },
-    {
-      "repo": "zhenbai123/GPT-code-video-skills",
-      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
-      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
-      "lang": "Python",
-      "stars": 1122,
-      "forks": 138,
-      "created": "2026-12-12"
     },
     {
       "repo": "51bodila/101-percent-of-astra-6.3",
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
       "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
       "lang": "PowerShell",
-      "stars": 1017,
-      "forks": 39,
+      "stars": 1143,
+      "forks": 44,
       "created": "2026-12-17"
+    },
+    {
+      "repo": "zhenbai123/GPT-code-video-skills",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "desc": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "lang": "Python",
+      "stars": 1140,
+      "forks": 140,
+      "created": "2026-12-12"
+    },
+    {
+      "repo": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "desc": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
+      "lang": "Swift",
+      "stars": 1005,
+      "forks": 78,
+      "created": "2026-12-16"
+    },
+    {
+      "repo": "IA-pour-adultes/ai-best-video-tool",
+      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-ho",
+      "lang": "—",
+      "stars": 998,
+      "forks": 0,
+      "created": "2026-12-14"
     },
     {
       "repo": "11charts/11charts-app",
       "url": "https://github.com/11charts/11charts-app",
       "desc": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
       "lang": "—",
-      "stars": 993,
+      "stars": 992,
       "forks": 197,
       "created": "2026-12-12"
     },
@@ -133,7 +151,7 @@
       "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
       "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
       "lang": "—",
-      "stars": 958,
+      "stars": 960,
       "forks": 1,
       "created": "2026-12-18"
     },
@@ -142,35 +160,17 @@
       "url": "https://github.com/MURAD135/AgeBloom",
       "desc": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
       "lang": "HTML",
-      "stars": 910,
+      "stars": 956,
       "forks": 0,
       "created": "2026-12-15"
-    },
-    {
-      "repo": "lovisdotio/cloud-lab",
-      "url": "https://github.com/lovisdotio/cloud-lab",
-      "desc": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
-      "lang": "JavaScript",
-      "stars": 910,
-      "forks": 96,
-      "created": "2026-12-12"
-    },
-    {
-      "repo": "hejingzhouai/geminidock",
-      "url": "https://github.com/hejingzhouai/geminidock",
-      "desc": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
-      "lang": "Python",
-      "stars": 910,
-      "forks": 118,
-      "created": "2026-12-12"
     },
     {
       "repo": "TiElixir/blender-anything",
       "url": "https://github.com/TiElixir/blender-anything",
       "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
       "lang": "Python",
-      "stars": 894,
-      "forks": 68,
+      "stars": 939,
+      "forks": 72,
       "created": "2026-12-16"
     },
     {
@@ -178,35 +178,26 @@
       "url": "https://github.com/xzx34/PaperDraw",
       "desc": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
       "lang": "Python",
-      "stars": 878,
-      "forks": 48,
+      "stars": 921,
+      "forks": 52,
       "created": "2026-12-16"
     },
     {
-      "repo": "yushu-ing/MacOverseas",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "desc": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
-      "lang": "Swift",
-      "stars": 875,
-      "forks": 68,
-      "created": "2026-12-16"
+      "repo": "lovisdotio/cloud-lab",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "desc": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "lang": "JavaScript",
+      "stars": 918,
+      "forks": 97,
+      "created": "2026-12-12"
     },
     {
-      "repo": "vanwayplus/open_solved_jepa",
-      "url": "https://github.com/vanwayplus/open_solved_jepa",
-      "desc": "Open 'Solved JEPA'",
+      "repo": "hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "desc": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
       "lang": "Python",
-      "stars": 855,
-      "forks": 170,
-      "created": "2026-12-14"
-    },
-    {
-      "repo": "Exploit-Garbage/Plumb",
-      "url": "https://github.com/Exploit-Garbage/Plumb",
-      "desc": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
-      "lang": "Python",
-      "stars": 851,
-      "forks": 290,
+      "stars": 915,
+      "forks": 118,
       "created": "2026-12-12"
     },
     {
@@ -214,17 +205,26 @@
       "url": "https://github.com/web-casa/divemakeup",
       "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
       "lang": "Go",
-      "stars": 772,
-      "forks": 46,
+      "stars": 886,
+      "forks": 53,
       "created": "2026-12-17"
     },
     {
-      "repo": "xsser/agx",
-      "url": "https://github.com/xsser/agx",
-      "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "repo": "vanwayplus/open_solved_jepa",
+      "url": "https://github.com/vanwayplus/open_solved_jepa",
+      "desc": "Open 'Solved JEPA'",
       "lang": "Python",
-      "stars": 759,
-      "forks": 84,
+      "stars": 864,
+      "forks": 171,
+      "created": "2026-12-14"
+    },
+    {
+      "repo": "Exploit-Garbage/Plumb",
+      "url": "https://github.com/Exploit-Garbage/Plumb",
+      "desc": "Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.",
+      "lang": "Python",
+      "stars": 862,
+      "forks": 291,
       "created": "2026-12-12"
     },
     {
@@ -232,45 +232,45 @@
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "lang": "Java",
-      "stars": 756,
-      "forks": 30,
+      "stars": 798,
+      "forks": 36,
       "created": "2026-12-16"
-    },
-    {
-      "repo": "IA-pour-adultes/ai-best-video-tool",
-      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-      "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-ho",
-      "lang": "—",
-      "stars": 755,
-      "forks": 0,
-      "created": "2026-12-14"
     },
     {
       "repo": "naklecha/caramel-2",
       "url": "https://github.com/naklecha/caramel-2",
       "desc": "Caramel-2, a voice model that runs on your MacBook",
       "lang": "Python",
-      "stars": 752,
+      "stars": 770,
       "forks": 66,
       "created": "2026-12-16"
+    },
+    {
+      "repo": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "lang": "Python",
+      "stars": 764,
+      "forks": 85,
+      "created": "2026-12-12"
     },
     {
       "repo": "IdentityCop/car-negotiation-skill",
       "url": "https://github.com/IdentityCop/car-negotiation-skill",
       "desc": "",
       "lang": "—",
-      "stars": 749,
-      "forks": 124,
+      "stars": 759,
+      "forks": 125,
       "created": "2026-12-15"
     },
     {
-      "repo": "ds-kimi/keytremor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "lang": "Python",
-      "stars": 731,
-      "forks": 63,
-      "created": "2026-12-14"
+      "repo": "flowith-ai/awesome-gpt-6.3-astra",
+      "url": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+      "desc": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+      "lang": "JavaScript",
+      "stars": 755,
+      "forks": 74,
+      "created": "2026-12-12"
     }
   ],
   "note": ""

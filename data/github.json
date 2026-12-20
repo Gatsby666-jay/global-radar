@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 17:51:53",
+  "updated_at": "2026-12-20 23:56:14",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "lang": "Python",
-      "stars": 34796,
-      "forks": 5935,
+      "stars": 35502,
+      "forks": 6043,
       "created": "2026-12-15"
     },
     {
@@ -16,17 +16,26 @@
       "url": "https://github.com/anthropics/rattle",
       "desc": "",
       "lang": "Rust",
-      "stars": 22778,
-      "forks": 1651,
+      "stars": 24348,
+      "forks": 1814,
       "created": "2026-12-17"
+    },
+    {
+      "repo": "the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "lang": "—",
+      "stars": 9493,
+      "forks": 256,
+      "created": "2026-12-19"
     },
     {
       "repo": "jonathanmuller/NoModem",
       "url": "https://github.com/jonathanmuller/NoModem",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "lang": "C",
-      "stars": 6447,
-      "forks": 789,
+      "stars": 7003,
+      "forks": 859,
       "created": "2026-12-17"
     },
     {
@@ -34,26 +43,17 @@
       "url": "https://github.com/saadkamal/opensky",
       "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
       "lang": "JavaScript",
-      "stars": 6353,
-      "forks": 916,
+      "stars": 6476,
+      "forks": 934,
       "created": "2026-12-14"
-    },
-    {
-      "repo": "the-shop/mitnc",
-      "url": "https://github.com/the-shop/mitnc",
-      "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
-      "lang": "—",
-      "stars": 5701,
-      "forks": 153,
-      "created": "2026-12-19"
     },
     {
       "repo": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "lang": "JavaScript",
-      "stars": 4705,
-      "forks": 702,
+      "stars": 5113,
+      "forks": 758,
       "created": "2026-12-15"
     },
     {
@@ -61,8 +61,8 @@
       "url": "https://github.com/lymvista/DeskDive",
       "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "lang": "Rust",
-      "stars": 4199,
-      "forks": 456,
+      "stars": 4333,
+      "forks": 470,
       "created": "2026-12-15"
     },
     {
@@ -70,35 +70,44 @@
       "url": "https://github.com/SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "lang": "JavaScript",
-      "stars": 2328,
-      "forks": 283,
+      "stars": 2371,
+      "forks": 287,
       "created": "2026-12-16"
     },
     {
       "repo": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.1 MB file, no dependencies.",
       "lang": "Python",
-      "stars": 1808,
-      "forks": 163,
+      "stars": 2142,
+      "forks": 190,
       "created": "2026-12-18"
-    },
-    {
-      "repo": "nexu-io/opentv",
-      "url": "https://github.com/nexu-io/opentv",
-      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
-      "lang": "TypeScript",
-      "stars": 1672,
-      "forks": 353,
-      "created": "2026-12-14"
     },
     {
       "repo": "emberian/swarmholler",
       "url": "https://github.com/emberian/swarmholler",
       "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
       "lang": "Python",
-      "stars": 1572,
-      "forks": 175,
+      "stars": 1838,
+      "forks": 201,
+      "created": "2026-12-16"
+    },
+    {
+      "repo": "nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv",
+      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
+      "lang": "TypeScript",
+      "stars": 1721,
+      "forks": 362,
+      "created": "2026-12-14"
+    },
+    {
+      "repo": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "lang": "Python",
+      "stars": 1452,
+      "forks": 107,
       "created": "2026-12-16"
     },
     {
@@ -106,7 +115,7 @@
       "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
       "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
       "lang": "—",
-      "stars": 1443,
+      "stars": 1445,
       "forks": 2,
       "created": "2026-12-18"
     },
@@ -115,34 +124,34 @@
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
       "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
       "lang": "PowerShell",
-      "stars": 1364,
-      "forks": 74,
+      "stars": 1411,
+      "forks": 77,
       "created": "2026-12-17"
+    },
+    {
+      "repo": "khanhduytran0/3uFPSync",
+      "url": "https://github.com/khanhduytran0/3uFPSync",
+      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "lang": "Python",
+      "stars": 1330,
+      "forks": 254,
+      "created": "2026-12-19"
     },
     {
       "repo": "cayden970207/nb3-pixel-character-craft",
       "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
       "desc": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & au",
       "lang": "Python",
-      "stars": 1264,
-      "forks": 145,
+      "stars": 1291,
+      "forks": 146,
       "created": "2026-12-13"
-    },
-    {
-      "repo": "TiElixir/blender-anything",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "lang": "Python",
-      "stars": 1221,
-      "forks": 88,
-      "created": "2026-12-16"
     },
     {
       "repo": "IA-pour-adultes/ai-best-video-tool",
       "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
       "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-ho",
       "lang": "—",
-      "stars": 1143,
+      "stars": 1241,
       "forks": 0,
       "created": "2026-12-14"
     },
@@ -151,8 +160,8 @@
       "url": "https://github.com/yushu-ing/MacOverseas",
       "desc": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
       "lang": "Swift",
-      "stars": 1143,
-      "forks": 92,
+      "stars": 1160,
+      "forks": 93,
       "created": "2026-12-16"
     },
     {
@@ -160,8 +169,8 @@
       "url": "https://github.com/web-casa/divemakeup",
       "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
       "lang": "Go",
-      "stars": 1111,
-      "forks": 78,
+      "stars": 1153,
+      "forks": 80,
       "created": "2026-12-17"
     },
     {
@@ -169,7 +178,7 @@
       "url": "https://github.com/xzx34/PaperDraw",
       "desc": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
       "lang": "Python",
-      "stars": 967,
+      "stars": 981,
       "forks": 56,
       "created": "2026-12-16"
     },
@@ -178,7 +187,7 @@
       "url": "https://github.com/MURAD135/AgeBloom",
       "desc": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
       "lang": "HTML",
-      "stars": 956,
+      "stars": 957,
       "forks": 0,
       "created": "2026-12-15"
     },
@@ -187,25 +196,16 @@
       "url": "https://github.com/vanwayplus/open_solved_jepa",
       "desc": "Open 'Solved JEPA'",
       "lang": "Python",
-      "stars": 872,
+      "stars": 876,
       "forks": 171,
       "created": "2026-12-14"
-    },
-    {
-      "repo": "khanhduytran0/3uFPSync",
-      "url": "https://github.com/khanhduytran0/3uFPSync",
-      "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-      "lang": "Python",
-      "stars": 863,
-      "forks": 183,
-      "created": "2026-12-19"
     },
     {
       "repo": "huizhi-ai/AI-IAM",
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "lang": "Java",
-      "stars": 851,
+      "stars": 855,
       "forks": 40,
       "created": "2026-12-16"
     },
@@ -214,63 +214,63 @@
       "url": "https://github.com/xuliang2024/lowb",
       "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
       "lang": "TypeScript",
-      "stars": 799,
-      "forks": 96,
+      "stars": 845,
+      "forks": 99,
       "created": "2026-12-16"
     },
     {
-      "repo": "naklecha/caramel-2",
-      "url": "https://github.com/naklecha/caramel-2",
-      "desc": "Caramel-2, a voice model that runs on your MacBook",
-      "lang": "Python",
-      "stars": 797,
-      "forks": 67,
-      "created": "2026-12-16"
-    },
-    {
-      "repo": "IdentityCop/car-negotiation-skill",
-      "url": "https://github.com/IdentityCop/car-negotiation-skill",
-      "desc": "",
-      "lang": "—",
-      "stars": 796,
-      "forks": 130,
-      "created": "2026-12-15"
-    },
-    {
-      "repo": "ds-kimi/keytremor",
-      "url": "https://github.com/ds-kimi/keytremor",
-      "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "lang": "Python",
-      "stars": 761,
-      "forks": 67,
-      "created": "2026-12-14"
+      "repo": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "lang": "HTML",
+      "stars": 825,
+      "forks": 110,
+      "created": "2026-12-19"
     },
     {
       "repo": "rustyardorg/rustyard",
       "url": "https://github.com/rustyardorg/rustyard",
       "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "lang": "Rust",
-      "stars": 747,
-      "forks": 65,
+      "stars": 824,
+      "forks": 66,
       "created": "2026-12-14"
     },
     {
-      "repo": "A7s-AI/a7s-builder",
-      "url": "https://github.com/A7s-AI/a7s-builder",
-      "desc": "Wish-driven coding for production-grade products — Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-      "lang": "TypeScript",
-      "stars": 693,
-      "forks": 320,
-      "created": "2026-12-14"
+      "repo": "IdentityCop/car-negotiation-skill",
+      "url": "https://github.com/IdentityCop/car-negotiation-skill",
+      "desc": "",
+      "lang": "—",
+      "stars": 809,
+      "forks": 133,
+      "created": "2026-12-15"
     },
     {
-      "repo": "fundotinc/joyride",
-      "url": "https://github.com/fundotinc/joyride",
-      "desc": "Skydive foreground prototype for stock Android",
-      "lang": "Kotlin",
-      "stars": 674,
-      "forks": 154,
+      "repo": "naklecha/caramel-2",
+      "url": "https://github.com/naklecha/caramel-2",
+      "desc": "Caramel-2, a voice model that runs on your MacBook",
+      "lang": "Python",
+      "stars": 801,
+      "forks": 69,
       "created": "2026-12-16"
+    },
+    {
+      "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude A",
+      "lang": "—",
+      "stars": 786,
+      "forks": 12,
+      "created": "2026-12-18"
+    },
+    {
+      "repo": "ds-kimi/keytremor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "desc": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "lang": "Python",
+      "stars": 768,
+      "forks": 67,
+      "created": "2026-12-14"
     }
   ],
   "note": ""

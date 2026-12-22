@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 04:02:00",
+  "updated_at": "2026-12-22 11:41:37",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/walidboulanouar/freefall",
       "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
       "lang": "Python",
-      "stars": 38282,
-      "forks": 6454,
+      "stars": 38758,
+      "forks": 6519,
       "created": "2026-12-15"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/anthropics/rattle",
       "desc": "",
       "lang": "Rust",
-      "stars": 29043,
-      "forks": 2344,
+      "stars": 30013,
+      "forks": 2436,
       "created": "2026-12-17"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/the-shop/mitnc",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "lang": "—",
-      "stars": 19147,
-      "forks": 491,
+      "stars": 19973,
+      "forks": 525,
       "created": "2026-12-19"
     },
     {
@@ -34,26 +34,17 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "lang": "C",
-      "stars": 9311,
-      "forks": 1169,
+      "stars": 9712,
+      "forks": 1233,
       "created": "2026-12-17"
-    },
-    {
-      "repo": "saadkamal/opensky",
-      "url": "https://github.com/saadkamal/opensky",
-      "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
-      "lang": "JavaScript",
-      "stars": 7003,
-      "forks": 1012,
-      "created": "2026-12-14"
     },
     {
       "repo": "azakhary/humanoit",
       "url": "https://github.com/azakhary/humanoit",
       "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
       "lang": "JavaScript",
-      "stars": 6143,
-      "forks": 906,
+      "stars": 6313,
+      "forks": 923,
       "created": "2026-12-15"
     },
     {
@@ -61,17 +52,17 @@
       "url": "https://github.com/lymvista/DeskDive",
       "desc": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "lang": "Rust",
-      "stars": 4916,
-      "forks": 538,
+      "stars": 5024,
+      "forks": 554,
       "created": "2026-12-15"
     },
     {
       "repo": "Bndrwe/bob",
       "url": "https://github.com/Bndrwe/bob",
-      "desc": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+      "desc": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
       "lang": "Python",
-      "stars": 2781,
-      "forks": 240,
+      "stars": 2856,
+      "forks": 250,
       "created": "2026-12-18"
     },
     {
@@ -79,8 +70,8 @@
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
       "lang": "C++",
-      "stars": 2545,
-      "forks": 404,
+      "stars": 2842,
+      "forks": 445,
       "created": "2026-12-16"
     },
     {
@@ -88,7 +79,7 @@
       "url": "https://github.com/SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "lang": "JavaScript",
-      "stars": 2498,
+      "stars": 2525,
       "forks": 297,
       "created": "2026-12-16"
     },
@@ -97,8 +88,8 @@
       "url": "https://github.com/emberian/swarmholler",
       "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
       "lang": "Python",
-      "stars": 2268,
-      "forks": 249,
+      "stars": 2310,
+      "forks": 256,
       "created": "2026-12-16"
     },
     {
@@ -106,34 +97,34 @@
       "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
       "desc": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
       "lang": "Python",
-      "stars": 2258,
+      "stars": 2228,
       "forks": 3,
       "created": "2026-12-17"
-    },
-    {
-      "repo": "nexu-io/opentv",
-      "url": "https://github.com/nexu-io/opentv",
-      "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 lo",
-      "lang": "TypeScript",
-      "stars": 1987,
-      "forks": 402,
-      "created": "2026-12-14"
     },
     {
       "repo": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "lang": "Python",
-      "stars": 1932,
-      "forks": 332,
+      "stars": 1987,
+      "forks": 337,
       "created": "2026-12-19"
+    },
+    {
+      "repo": "TiElixir/blender-anything",
+      "url": "https://github.com/TiElixir/blender-anything",
+      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+      "lang": "Python",
+      "stars": 1869,
+      "forks": 142,
+      "created": "2026-12-16"
     },
     {
       "repo": "kesnsandi/Uncensored-AI-Image-Video-Generator",
       "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
       "desc": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.i",
       "lang": "—",
-      "stars": 1898,
+      "stars": 1783,
       "forks": 2,
       "created": "2026-12-15"
     },
@@ -142,26 +133,17 @@
       "url": "https://github.com/jasersandi/AI-Girlfriend-Photo-Video-Generator",
       "desc": "AI girlfriend photo & video generator: create your own AI girlfriend or boyfriend, chat, and ask for custom photos and short videos. Realistic or anime, uncensored for 18+. Start free: https://dchai.i",
       "lang": "—",
-      "stars": 1844,
+      "stars": 1743,
       "forks": 1,
       "created": "2026-12-15"
-    },
-    {
-      "repo": "TiElixir/blender-anything",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "lang": "Python",
-      "stars": 1834,
-      "forks": 138,
-      "created": "2026-12-16"
     },
     {
       "repo": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "lang": "TypeScript",
-      "stars": 1608,
-      "forks": 434,
+      "stars": 1674,
+      "forks": 447,
       "created": "2026-12-19"
     },
     {
@@ -169,7 +151,7 @@
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
       "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
       "lang": "PowerShell",
-      "stars": 1493,
+      "stars": 1513,
       "forks": 87,
       "created": "2026-12-17"
     },
@@ -178,7 +160,7 @@
       "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
       "desc": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
       "lang": "—",
-      "stars": 1448,
+      "stars": 1449,
       "forks": 2,
       "created": "2026-12-18"
     },
@@ -187,16 +169,25 @@
       "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
       "desc": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/",
       "lang": "Python",
-      "stars": 1440,
+      "stars": 1304,
       "forks": 0,
       "created": "2026-12-17"
+    },
+    {
+      "repo": "yushu-ing/MacOverseas",
+      "url": "https://github.com/yushu-ing/MacOverseas",
+      "desc": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (",
+      "lang": "Swift",
+      "stars": 1300,
+      "forks": 100,
+      "created": "2026-12-16"
     },
     {
       "repo": "arkanapatrick/AI-Waifu-Generator",
       "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
       "desc": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
       "lang": "Python",
-      "stars": 1439,
+      "stars": 1298,
       "forks": 1,
       "created": "2026-12-17"
     },
@@ -205,52 +196,25 @@
       "url": "https://github.com/web-casa/divemakeup",
       "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
       "lang": "Go",
-      "stars": 1286,
-      "forks": 87,
+      "stars": 1295,
+      "forks": 89,
       "created": "2026-12-17"
-    },
-    {
-      "repo": "yushu-ing/MacOverseas",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "desc": "【Mac解锁助手 / MacOverseas】（原名：Mac外区伴侣）原生 macOS 跨区 Apple 生态体检与解锁启动台 · Native macOS Apple Intelligence & ecosystem unlock launchpad（Liquid Glass · 简体中文 / 日本語 / English）",
-      "lang": "Swift",
-      "stars": 1259,
-      "forks": 96,
-      "created": "2026-12-16"
     },
     {
       "repo": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
       "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
       "lang": "HTML",
-      "stars": 1244,
-      "forks": 174,
+      "stars": 1271,
+      "forks": 180,
       "created": "2026-12-19"
-    },
-    {
-      "repo": "IA-pour-adultes/ai-best-video-tool",
-      "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-      "desc": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-ho",
-      "lang": "—",
-      "stars": 1238,
-      "forks": 0,
-      "created": "2026-12-14"
-    },
-    {
-      "repo": "rustyardorg/rustyard",
-      "url": "https://github.com/rustyardorg/rustyard",
-      "desc": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
-      "lang": "Rust",
-      "stars": 1050,
-      "forks": 89,
-      "created": "2026-12-14"
     },
     {
       "repo": "xzx34/PaperDraw",
       "url": "https://github.com/xzx34/PaperDraw",
       "desc": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
       "lang": "Python",
-      "stars": 1049,
+      "stars": 1054,
       "forks": 61,
       "created": "2026-12-16"
     },
@@ -259,8 +223,35 @@
       "url": "https://github.com/MURAD135/AgeBloom",
       "desc": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
       "lang": "HTML",
-      "stars": 954,
+      "stars": 953,
       "forks": 0,
+      "created": "2026-12-15"
+    },
+    {
+      "repo": "soci-art/3uFPSync-iOS",
+      "url": "https://github.com/soci-art/3uFPSync-iOS",
+      "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
+      "lang": "Swift",
+      "stars": 892,
+      "forks": 104,
+      "created": "2026-12-19"
+    },
+    {
+      "repo": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
+      "lang": "TypeScript",
+      "stars": 887,
+      "forks": 105,
+      "created": "2026-12-16"
+    },
+    {
+      "repo": "IdentityCop/car-negotiation-skill",
+      "url": "https://github.com/IdentityCop/car-negotiation-skill",
+      "desc": "",
+      "lang": "—",
+      "stars": 880,
+      "forks": 139,
       "created": "2026-12-15"
     },
     {
@@ -268,9 +259,18 @@
       "url": "https://github.com/huizhi-ai/AI-IAM",
       "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
       "lang": "Java",
-      "stars": 920,
+      "stars": 843,
       "forks": 40,
       "created": "2026-12-16"
+    },
+    {
+      "repo": "LEXUGE/robotic",
+      "url": "https://github.com/LEXUGE/robotic",
+      "desc": "Block known Anthropic source networks",
+      "lang": "—",
+      "stars": 838,
+      "forks": 262,
+      "created": "2026-12-20"
     }
   ],
   "note": ""

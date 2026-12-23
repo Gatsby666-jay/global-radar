@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 19:06:05",
+  "updated_at": "2026-12-24 01:42:12",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/anthropics/rattle",
       "desc": "",
       "lang": "Rust",
-      "stars": 31952,
-      "forks": 2652,
+      "stars": 32224,
+      "forks": 2683,
       "created": "2026-12-17"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/the-shop/mitnc",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "lang": "—",
-      "stars": 22876,
-      "forks": 635,
+      "stars": 23285,
+      "forks": 648,
       "created": "2026-12-19"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/jonathanmuller/NoModem",
       "desc": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "lang": "C",
-      "stars": 10813,
-      "forks": 1405,
+      "stars": 10935,
+      "forks": 1445,
       "created": "2026-12-17"
     },
     {
@@ -34,35 +34,35 @@
       "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
       "desc": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
       "lang": "C++",
-      "stars": 3460,
-      "forks": 520,
+      "stars": 3510,
+      "forks": 528,
       "created": "2026-12-16"
-    },
-    {
-      "repo": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
-      "lang": "Python",
-      "stars": 3309,
-      "forks": 288,
-      "created": "2026-12-18"
     },
     {
       "repo": "21ar/open-ui",
       "url": "https://github.com/21ar/open-ui",
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "lang": "Python",
-      "stars": 3121,
-      "forks": 348,
+      "stars": 3397,
+      "forks": 368,
       "created": "2026-12-21"
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
+      "lang": "Python",
+      "stars": 3393,
+      "forks": 304,
+      "created": "2026-12-18"
     },
     {
       "repo": "SirilLM/siri-llm",
       "url": "https://github.com/SirilLM/siri-llm",
       "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
       "lang": "JavaScript",
-      "stars": 2664,
-      "forks": 311,
+      "stars": 2696,
+      "forks": 313,
       "created": "2026-12-16"
     },
     {
@@ -70,8 +70,8 @@
       "url": "https://github.com/emberian/swarmholler",
       "desc": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
       "lang": "Python",
-      "stars": 2487,
-      "forks": 281,
+      "stars": 2526,
+      "forks": 284,
       "created": "2026-12-16"
     },
     {
@@ -88,7 +88,7 @@
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "lang": "Python",
-      "stars": 2069,
+      "stars": 2078,
       "forks": 355,
       "created": "2026-12-19"
     },
@@ -97,8 +97,8 @@
       "url": "https://github.com/TiElixir/blender-anything",
       "desc": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
       "lang": "Python",
-      "stars": 2049,
-      "forks": 158,
+      "stars": 2066,
+      "forks": 161,
       "created": "2026-12-16"
     },
     {
@@ -106,8 +106,8 @@
       "url": "https://github.com/Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "lang": "TypeScript",
-      "stars": 1748,
-      "forks": 463,
+      "stars": 1762,
+      "forks": 467,
       "created": "2026-12-19"
     },
     {
@@ -115,7 +115,7 @@
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
       "desc": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
       "lang": "PowerShell",
-      "stars": 1554,
+      "stars": 1557,
       "forks": 90,
       "created": "2026-12-17"
     },
@@ -124,8 +124,8 @@
       "url": "https://github.com/RitOnchain/opentick",
       "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
       "lang": "HTML",
-      "stars": 1415,
-      "forks": 193,
+      "stars": 1443,
+      "forks": 199,
       "created": "2026-12-19"
     },
     {
@@ -133,17 +133,26 @@
       "url": "https://github.com/yushu-ing/MacOverseas",
       "desc": "【Mac解锁助手 / MacOverseas】开源原生 macOS 跨区解锁与 Siri 大模型伴侣：免关 SIP 解锁 Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理，及国行 Apple 智能。Unlock Apple Intelligence, Siri LLM, Apple News, Global Apple Map",
       "lang": "Swift",
-      "stars": 1398,
-      "forks": 107,
+      "stars": 1434,
+      "forks": 112,
       "created": "2026-12-16"
+    },
+    {
+      "repo": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "lang": "Swift",
+      "stars": 1420,
+      "forks": 83,
+      "created": "2026-12-19"
     },
     {
       "repo": "web-casa/divemakeup",
       "url": "https://github.com/web-casa/divemakeup",
       "desc": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & ",
       "lang": "Go",
-      "stars": 1368,
-      "forks": 98,
+      "stars": 1385,
+      "forks": 99,
       "created": "2026-12-17"
     },
     {
@@ -169,8 +178,8 @@
       "url": "https://github.com/xzx34/PaperDraw",
       "desc": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
       "lang": "Python",
-      "stars": 1113,
-      "forks": 62,
+      "stars": 1131,
+      "forks": 63,
       "created": "2026-12-16"
     },
     {
@@ -178,7 +187,7 @@
       "url": "https://github.com/xuliang2024/lowb",
       "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price ",
       "lang": "TypeScript",
-      "stars": 1055,
+      "stars": 1071,
       "forks": 121,
       "created": "2026-12-16"
     },
@@ -187,8 +196,8 @@
       "url": "https://github.com/whstudio123/ChipCell",
       "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
       "lang": "C",
-      "stars": 1011,
-      "forks": 197,
+      "stars": 1043,
+      "forks": 204,
       "created": "2026-12-21"
     },
     {
@@ -196,8 +205,8 @@
       "url": "https://github.com/soci-art/3uFPSync-iOS",
       "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
       "lang": "Swift",
-      "stars": 965,
-      "forks": 116,
+      "stars": 970,
+      "forks": 117,
       "created": "2026-12-19"
     },
     {
@@ -205,36 +214,45 @@
       "url": "https://github.com/qybaihe/skyphone",
       "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "lang": "Rust",
-      "stars": 901,
-      "forks": 140,
+      "stars": 957,
+      "forks": 146,
       "created": "2026-12-20"
-    },
-    {
-      "repo": "LEXUGE/robotic",
-      "url": "https://github.com/LEXUGE/robotic",
-      "desc": "Block known Anthropic source networks",
-      "lang": "—",
-      "stars": 867,
-      "forks": 287,
-      "created": "2026-12-20"
-    },
-    {
-      "repo": "fundotinc/joyride",
-      "url": "https://github.com/fundotinc/joyride",
-      "desc": "Skydive foreground prototype for stock Android",
-      "lang": "Kotlin",
-      "stars": 865,
-      "forks": 206,
-      "created": "2026-12-16"
     },
     {
       "repo": "Taichu-AI/ZDTaichu5.1-4B",
       "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
       "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
       "lang": "Python",
-      "stars": 864,
+      "stars": 886,
       "forks": 2,
       "created": "2026-12-18"
+    },
+    {
+      "repo": "fundotinc/joyride",
+      "url": "https://github.com/fundotinc/joyride",
+      "desc": "Skydive foreground prototype for stock Android",
+      "lang": "Kotlin",
+      "stars": 880,
+      "forks": 208,
+      "created": "2026-12-16"
+    },
+    {
+      "repo": "LEXUGE/robotic",
+      "url": "https://github.com/LEXUGE/robotic",
+      "desc": "Block known Anthropic source networks",
+      "lang": "—",
+      "stars": 871,
+      "forks": 288,
+      "created": "2026-12-20"
+    },
+    {
+      "repo": "MiG-NJU/MiniSkydive",
+      "url": "https://github.com/MiG-NJU/MiniSkydive",
+      "desc": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+      "lang": "Python",
+      "stars": 864,
+      "forks": 101,
+      "created": "2026-12-16"
     },
     {
       "repo": "naklecha/caramel-2",
@@ -250,26 +268,8 @@
       "url": "https://github.com/openai/jillclimb",
       "desc": "Experimental JavaScript engine written in 100% safe Rust without external dependencies. Supports versioned state snapshots.",
       "lang": "Rust",
-      "stars": 832,
-      "forks": 56,
-      "created": "2026-12-16"
-    },
-    {
-      "repo": "huizhi-ai/AI-IAM",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "lang": "Java",
-      "stars": 828,
-      "forks": 37,
-      "created": "2026-12-16"
-    },
-    {
-      "repo": "MiG-NJU/MiniSkydive",
-      "url": "https://github.com/MiG-NJU/MiniSkydive",
-      "desc": "✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-      "lang": "Python",
-      "stars": 801,
-      "forks": 90,
+      "stars": 849,
+      "forks": 57,
       "created": "2026-12-16"
     }
   ],

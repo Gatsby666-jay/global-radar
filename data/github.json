@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 19:16:31",
+  "updated_at": "2026-12-26 01:28:26",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/the-shop/mitnc",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "lang": "—",
-      "stars": 24487,
-      "forks": 689,
+      "stars": 24631,
+      "forks": 691,
       "created": "2026-12-19"
     },
     {
@@ -16,35 +16,35 @@
       "url": "https://github.com/21ar/open-ui",
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "lang": "Python",
-      "stars": 4426,
-      "forks": 453,
+      "stars": 4526,
+      "forks": 465,
       "created": "2026-12-21"
-    },
-    {
-      "repo": "Bndrwe/bob",
-      "url": "https://github.com/Bndrwe/bob",
-      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
-      "lang": "Python",
-      "stars": 3981,
-      "forks": 361,
-      "created": "2026-12-18"
     },
     {
       "repo": "yetone/alma",
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "lang": "Go",
-      "stars": 3405,
-      "forks": 554,
+      "stars": 4520,
+      "forks": 732,
       "created": "2026-12-24"
+    },
+    {
+      "repo": "Bndrwe/bob",
+      "url": "https://github.com/Bndrwe/bob",
+      "desc": "A 3D modeling, lighting and rendering engine for AI agents. One 1.25 MB file, no dependencies.",
+      "lang": "Python",
+      "stars": 4038,
+      "forks": 367,
+      "created": "2026-12-18"
     },
     {
       "repo": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "lang": "Swift",
-      "stars": 2819,
-      "forks": 191,
+      "stars": 2870,
+      "forks": 198,
       "created": "2026-12-19"
     },
     {
@@ -52,7 +52,7 @@
       "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
       "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
       "lang": "Python",
-      "stars": 2529,
+      "stars": 2532,
       "forks": 3,
       "created": "2026-12-18"
     },
@@ -61,8 +61,8 @@
       "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
       "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
       "lang": "—",
-      "stars": 2314,
-      "forks": 5,
+      "stars": 2462,
+      "forks": 7,
       "created": "2026-12-24"
     },
     {
@@ -70,7 +70,7 @@
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "lang": "Python",
-      "stars": 2171,
+      "stars": 2178,
       "forks": 369,
       "created": "2026-12-19"
     },
@@ -79,8 +79,17 @@
       "url": "https://github.com/Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "lang": "TypeScript",
-      "stars": 1802,
+      "stars": 1805,
       "forks": 472,
+      "created": "2026-12-19"
+    },
+    {
+      "repo": "RitOnchain/opentick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "lang": "HTML",
+      "stars": 1582,
+      "forks": 217,
       "created": "2026-12-19"
     },
     {
@@ -88,35 +97,35 @@
       "url": "https://github.com/vunokfertoas/codex-jailbreak",
       "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
       "lang": "Python",
-      "stars": 1569,
+      "stars": 1576,
       "forks": 19,
       "created": "2026-12-21"
     },
     {
-      "repo": "RitOnchain/opentick",
-      "url": "https://github.com/RitOnchain/opentick",
-      "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
-      "lang": "HTML",
-      "stars": 1556,
-      "forks": 211,
-      "created": "2026-12-19"
+      "repo": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "lang": "Rust",
+      "stars": 1288,
+      "forks": 113,
+      "created": "2026-12-24"
     },
     {
-      "repo": "xingrui7878-crypto/LokoSpace-AI-Desktop",
-      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
-      "desc": "Multi-agent AI desktop & Agent Harness for enterprise FDE. Bring Claude Code, Codex and DeepSeek Harness into one group chat with SOP approvals, MCP and an AI plugin marketplace. On-premises deploymen",
-      "lang": "TypeScript",
-      "stars": 1526,
-      "forks": 188,
-      "created": "2026-12-22"
+      "repo": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "lang": "Python",
+      "stars": 1190,
+      "forks": 70,
+      "created": "2026-12-24"
     },
     {
       "repo": "whstudio123/ChipCell",
       "url": "https://github.com/whstudio123/ChipCell",
       "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
       "lang": "C",
-      "stars": 1179,
-      "forks": 232,
+      "stars": 1190,
+      "forks": 236,
       "created": "2026-12-21"
     },
     {
@@ -124,61 +133,43 @@
       "url": "https://github.com/khang99kl/ai-pentest",
       "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
       "lang": "Python",
-      "stars": 1174,
+      "stars": 1177,
       "forks": 14,
       "created": "2026-12-22"
-    },
-    {
-      "repo": "adaptyteam/paywall-expert",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "lang": "Python",
-      "stars": 1163,
-      "forks": 69,
-      "created": "2026-12-24"
     },
     {
       "repo": "qybaihe/skyphone",
       "url": "https://github.com/qybaihe/skyphone",
       "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "lang": "Rust",
-      "stars": 1130,
-      "forks": 168,
+      "stars": 1149,
+      "forks": 173,
       "created": "2026-12-20"
+    },
+    {
+      "repo": "BreadJS/elnino",
+      "url": "https://github.com/BreadJS/elnino",
+      "desc": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
+      "lang": "JavaScript",
+      "stars": 1008,
+      "forks": 154,
+      "created": "2026-12-19"
     },
     {
       "repo": "soci-art/3uFPSync-iOS",
       "url": "https://github.com/soci-art/3uFPSync-iOS",
       "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
       "lang": "Swift",
-      "stars": 995,
-      "forks": 120,
+      "stars": 1000,
+      "forks": 121,
       "created": "2026-12-19"
-    },
-    {
-      "repo": "BreadJS/elnino",
-      "url": "https://github.com/BreadJS/elnino",
-      "desc": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22 and 14.23. is still WIP https://breadjs.github.io/elnino/",
-      "lang": "JavaScript",
-      "stars": 909,
-      "forks": 144,
-      "created": "2026-12-19"
-    },
-    {
-      "repo": "LEXUGE/robotic",
-      "url": "https://github.com/LEXUGE/robotic",
-      "desc": "Block known Anthropic source networks",
-      "lang": "—",
-      "stars": 887,
-      "forks": 297,
-      "created": "2026-12-20"
     },
     {
       "repo": "taehnkim/webxtract",
       "url": "https://github.com/taehnkim/webxtract",
       "desc": "99KB ML model for extracting fields from HTML",
       "lang": "JavaScript",
-      "stars": 886,
+      "stars": 912,
       "forks": 61,
       "created": "2026-12-21"
     },
@@ -187,8 +178,17 @@
       "url": "https://github.com/Sujalx77/Rustyrar",
       "desc": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
       "lang": "Rust",
-      "stars": 865,
-      "forks": 59,
+      "stars": 889,
+      "forks": 62,
+      "created": "2026-12-20"
+    },
+    {
+      "repo": "LEXUGE/robotic",
+      "url": "https://github.com/LEXUGE/robotic",
+      "desc": "Block known Anthropic source networks",
+      "lang": "—",
+      "stars": 888,
+      "forks": 297,
       "created": "2026-12-20"
     },
     {
@@ -196,17 +196,26 @@
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
       "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil)",
       "lang": "Python",
-      "stars": 822,
+      "stars": 850,
       "forks": 27,
       "created": "2026-12-20"
+    },
+    {
+      "repo": "Symbolia-Assurance/hybrid-cls-v2",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+      "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "lang": "Python",
+      "stars": 813,
+      "forks": 73,
+      "created": "2026-12-25"
     },
     {
       "repo": "shellus/phonelink",
       "url": "https://github.com/shellus/phonelink",
       "desc": "把备用安卓机变成主力机里的第二部手机：客户端锁屏来电与网页双向通话、收发短信、远程切换 eSIM。Self-hosted Android calls, SMS & eSIM switching over WebRTC.",
       "lang": "Java",
-      "stars": 801,
-      "forks": 145,
+      "stars": 806,
+      "forks": 146,
       "created": "2026-12-18"
     },
     {
@@ -214,8 +223,8 @@
       "url": "https://github.com/erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
       "lang": "Rust",
-      "stars": 755,
-      "forks": 55,
+      "stars": 781,
+      "forks": 57,
       "created": "2026-12-22"
     },
     {
@@ -223,8 +232,8 @@
       "url": "https://github.com/JoasASantos/artex-arsenal-kit",
       "desc": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
       "lang": "Python",
-      "stars": 739,
-      "forks": 302,
+      "stars": 746,
+      "forks": 303,
       "created": "2026-12-18"
     },
     {
@@ -237,21 +246,21 @@
       "created": "2026-12-21"
     },
     {
+      "repo": "ConnorAILaurent/PawMuse",
+      "url": "https://github.com/ConnorAILaurent/PawMuse",
+      "desc": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "lang": "—",
+      "stars": 687,
+      "forks": 34,
+      "created": "2026-12-22"
+    },
+    {
       "repo": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
       "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
       "desc": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
       "lang": "—",
-      "stars": 674,
+      "stars": 677,
       "forks": 1,
-      "created": "2026-12-18"
-    },
-    {
-      "repo": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "desc": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude A",
-      "lang": "—",
-      "stars": 642,
-      "forks": 28,
       "created": "2026-12-18"
     },
     {
@@ -259,18 +268,9 @@
       "url": "https://github.com/imetn/homelab-os",
       "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
       "lang": "Go",
-      "stars": 625,
-      "forks": 65,
+      "stars": 677,
+      "forks": 70,
       "created": "2026-12-23"
-    },
-    {
-      "repo": "Reukix/Reloc2",
-      "url": "https://github.com/Reukix/Reloc2",
-      "desc": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-      "lang": "Go",
-      "stars": 622,
-      "forks": 172,
-      "created": "2026-12-22"
     }
   ],
   "note": ""

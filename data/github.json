@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 10:46:21",
+  "updated_at": "2026-12-26 18:46:41",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/the-shop/mitnc",
       "desc": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "lang": "—",
-      "stars": 24751,
-      "forks": 696,
+      "stars": 24914,
+      "forks": 705,
       "created": "2026-12-19"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "lang": "Go",
-      "stars": 5050,
-      "forks": 817,
+      "stars": 5689,
+      "forks": 901,
       "created": "2026-12-24"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/21ar/open-ui",
       "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "lang": "Python",
-      "stars": 4680,
-      "forks": 483,
+      "stars": 4794,
+      "forks": 489,
       "created": "2026-12-21"
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/fursonek/smooth",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "lang": "Rust",
-      "stars": 3027,
-      "forks": 268,
+      "stars": 4349,
+      "forks": 388,
       "created": "2026-12-24"
     },
     {
@@ -43,25 +43,16 @@
       "url": "https://github.com/PycKamil/skyfall",
       "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "lang": "Swift",
-      "stars": 2936,
-      "forks": 206,
+      "stars": 2996,
+      "forks": 218,
       "created": "2026-12-19"
-    },
-    {
-      "repo": "cvhris144/uncensored-ai-photo-video-generators",
-      "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-      "desc": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
-      "lang": "—",
-      "stars": 2594,
-      "forks": 8,
-      "created": "2026-12-24"
     },
     {
       "repo": "khanhduytran0/3uFPSync",
       "url": "https://github.com/khanhduytran0/3uFPSync",
       "desc": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "lang": "Python",
-      "stars": 2183,
+      "stars": 2193,
       "forks": 371,
       "created": "2026-12-19"
     },
@@ -70,8 +61,8 @@
       "url": "https://github.com/Sudhendra/pretrain-index",
       "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "lang": "TypeScript",
-      "stars": 1809,
-      "forks": 472,
+      "stars": 1811,
+      "forks": 473,
       "created": "2026-12-19"
     },
     {
@@ -79,8 +70,8 @@
       "url": "https://github.com/RitOnchain/opentick",
       "desc": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
       "lang": "HTML",
-      "stars": 1644,
-      "forks": 231,
+      "stars": 1677,
+      "forks": 232,
       "created": "2026-12-19"
     },
     {
@@ -88,8 +79,26 @@
       "url": "https://github.com/vunokfertoas/codex-jailbreak",
       "desc": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
       "lang": "Python",
-      "stars": 1581,
-      "forks": 21,
+      "stars": 1586,
+      "forks": 23,
+      "created": "2026-12-21"
+    },
+    {
+      "repo": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "desc": "A code-first film studio written in Blood",
+      "lang": "C",
+      "stars": 1289,
+      "forks": 40,
+      "created": "2026-12-25"
+    },
+    {
+      "repo": "whstudio123/ChipCell",
+      "url": "https://github.com/whstudio123/ChipCell",
+      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "lang": "C",
+      "stars": 1211,
+      "forks": 241,
       "created": "2026-12-21"
     },
     {
@@ -97,26 +106,17 @@
       "url": "https://github.com/adaptyteam/paywall-expert",
       "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
       "lang": "Python",
-      "stars": 1203,
-      "forks": 72,
+      "stars": 1209,
+      "forks": 73,
       "created": "2026-12-24"
-    },
-    {
-      "repo": "whstudio123/ChipCell",
-      "url": "https://github.com/whstudio123/ChipCell",
-      "desc": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-      "lang": "C",
-      "stars": 1202,
-      "forks": 240,
-      "created": "2026-12-21"
     },
     {
       "repo": "khang99kl/ai-pentest",
       "url": "https://github.com/khang99kl/ai-pentest",
       "desc": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
       "lang": "Python",
-      "stars": 1177,
-      "forks": 14,
+      "stars": 1193,
+      "forks": 15,
       "created": "2026-12-22"
     },
     {
@@ -124,8 +124,8 @@
       "url": "https://github.com/qybaihe/skyphone",
       "desc": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
       "lang": "Rust",
-      "stars": 1160,
-      "forks": 176,
+      "stars": 1186,
+      "forks": 180,
       "created": "2026-12-20"
     },
     {
@@ -133,44 +133,62 @@
       "url": "https://github.com/BreadJS/elnino",
       "desc": "PS5 Jailbreak for 14.00, 14.10, 14.20, 14.22, 14.23, 14.40 and 14.42. https://breadjs.github.io/elnino/",
       "lang": "JavaScript",
-      "stars": 1115,
-      "forks": 168,
+      "stars": 1181,
+      "forks": 178,
       "created": "2026-12-19"
+    },
+    {
+      "repo": "pingdotgg/t3os",
+      "url": "https://github.com/pingdotgg/t3os",
+      "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "lang": "Python",
+      "stars": 1037,
+      "forks": 63,
+      "created": "2026-12-21"
     },
     {
       "repo": "soci-art/3uFPSync-iOS",
       "url": "https://github.com/soci-art/3uFPSync-iOS",
       "desc": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopb",
       "lang": "Swift",
-      "stars": 1006,
+      "stars": 1011,
       "forks": 121,
       "created": "2026-12-19"
     },
     {
-      "repo": "thom-heinrich/piratecontextprotocol",
-      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil)",
-      "lang": "Python",
-      "stars": 946,
-      "forks": 35,
-      "created": "2026-12-20"
+      "repo": "context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "lang": "JavaScript",
+      "stars": 1010,
+      "forks": 51,
+      "created": "2026-12-25"
     },
     {
       "repo": "Symbolia-Assurance/hybrid-cls-v2",
       "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
       "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
       "lang": "Python",
-      "stars": 931,
-      "forks": 88,
+      "stars": 989,
+      "forks": 97,
       "created": "2026-12-25"
+    },
+    {
+      "repo": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil)",
+      "lang": "Python",
+      "stars": 987,
+      "forks": 38,
+      "created": "2026-12-20"
     },
     {
       "repo": "Sujalx77/Rustyrar",
       "url": "https://github.com/Sujalx77/Rustyrar",
       "desc": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
       "lang": "Rust",
-      "stars": 928,
-      "forks": 65,
+      "stars": 954,
+      "forks": 67,
       "created": "2026-12-20"
     },
     {
@@ -178,7 +196,7 @@
       "url": "https://github.com/taehnkim/webxtract",
       "desc": "99KB ML model for extracting fields from HTML",
       "lang": "JavaScript",
-      "stars": 926,
+      "stars": 950,
       "forks": 63,
       "created": "2026-12-21"
     },
@@ -187,16 +205,25 @@
       "url": "https://github.com/LEXUGE/robotic",
       "desc": "Block known Anthropic source networks",
       "lang": "—",
-      "stars": 888,
-      "forks": 297,
+      "stars": 889,
+      "forks": 298,
       "created": "2026-12-20"
+    },
+    {
+      "repo": "cihataykas/talktofit-3d-exercises",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "lang": "Python",
+      "stars": 853,
+      "forks": 115,
+      "created": "2026-12-23"
     },
     {
       "repo": "binkljinokef/dsh-purge",
       "url": "https://github.com/binkljinokef/dsh-purge",
       "desc": "dsh purge is a small Python CLI that inspects, purges and reverts six DeepSeek Harness prompt policy rules — refusal_preamble, disclaimer_tail, hedging_phrases, safety_boilerplate, moralizing_closer a",
       "lang": "Python",
-      "stars": 819,
+      "stars": 817,
       "forks": 12,
       "created": "2026-12-21"
     },
@@ -205,8 +232,8 @@
       "url": "https://github.com/erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
       "lang": "Rust",
-      "stars": 800,
-      "forks": 60,
+      "stars": 816,
+      "forks": 61,
       "created": "2026-12-22"
     },
     {
@@ -214,35 +241,26 @@
       "url": "https://github.com/ConnorAILaurent/PawMuse",
       "desc": "🐾 PawMuse (爪语) — 3D/2D 活体键鼠同步 AI 伴宠（Yamaha C5 四手联弹 · AI 晨晚报 · 4席云端合租 · 实宠照 0.1s 变 3D）| Live 3D Desktop AI Pet for macOS, Windows & Web",
       "lang": "—",
-      "stars": 771,
-      "forks": 36,
+      "stars": 798,
+      "forks": 37,
       "created": "2026-12-22"
     },
     {
-      "repo": "pingdotgg/t3os",
-      "url": "https://github.com/pingdotgg/t3os",
-      "desc": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
-      "lang": "Python",
-      "stars": 746,
-      "forks": 47,
-      "created": "2026-12-21"
-    },
-    {
-      "repo": "cihataykas/talktofit-3d-exercises",
-      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-      "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "lang": "Python",
-      "stars": 712,
-      "forks": 98,
-      "created": "2026-12-23"
+      "repo": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "lang": "—",
+      "stars": 783,
+      "forks": 1,
+      "created": "2026-12-24"
     },
     {
       "repo": "imetn/homelab-os",
       "url": "https://github.com/imetn/homelab-os",
       "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
       "lang": "Go",
-      "stars": 693,
-      "forks": 71,
+      "stars": 736,
+      "forks": 76,
       "created": "2026-12-23"
     },
     {
@@ -250,27 +268,9 @@
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
       "lang": "Python",
-      "stars": 668,
-      "forks": 11,
+      "stars": 673,
+      "forks": 12,
       "created": "2026-12-23"
-    },
-    {
-      "repo": "Reukix/Reloc2",
-      "url": "https://github.com/Reukix/Reloc2",
-      "desc": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-      "lang": "Go",
-      "stars": 650,
-      "forks": 173,
-      "created": "2026-12-22"
-    },
-    {
-      "repo": "context-dot-dev/slopsans",
-      "url": "https://github.com/context-dot-dev/slopsans",
-      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "lang": "Python",
-      "stars": 649,
-      "forks": 18,
-      "created": "2026-12-22"
     }
   ],
   "note": ""

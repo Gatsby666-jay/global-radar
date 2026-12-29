@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 12:33:38",
+  "updated_at": "2026-12-29 19:55:04",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/fursonek/smooth",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "lang": "Rust",
-      "stars": 10901,
-      "forks": 1174,
+      "stars": 11423,
+      "forks": 1251,
       "created": "2026-12-24"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "lang": "Go",
-      "stars": 7779,
-      "forks": 1203,
+      "stars": 7936,
+      "forks": 1240,
       "created": "2026-12-24"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
       "lang": "C",
-      "stars": 6085,
-      "forks": 324,
+      "stars": 6427,
+      "forks": 349,
       "created": "2026-12-25"
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "lang": "JavaScript",
-      "stars": 4381,
-      "forks": 307,
+      "stars": 4600,
+      "forks": 336,
       "created": "2026-12-25"
     },
     {
@@ -43,8 +43,8 @@
       "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
       "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right",
       "lang": "—",
-      "stars": 2837,
-      "forks": 4,
+      "stars": 3108,
+      "forks": 6,
       "created": "2026-12-26"
     },
     {
@@ -52,44 +52,44 @@
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "lang": "JavaScript",
-      "stars": 2610,
-      "forks": 284,
+      "stars": 2892,
+      "forks": 295,
       "created": "2026-12-23"
-    },
-    {
-      "repo": "canaone-ca/canada-one",
-      "url": "https://github.com/canaone-ca/canada-one",
-      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
-      "lang": "JavaScript",
-      "stars": 1958,
-      "forks": 4,
-      "created": "2026-12-24"
-    },
-    {
-      "repo": "rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "desc": "FTLC is a C and C++ compiler",
-      "lang": "C++",
-      "stars": 1950,
-      "forks": 122,
-      "created": "2026-12-25"
     },
     {
       "repo": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "lang": "C++",
-      "stars": 1801,
-      "forks": 128,
+      "stars": 2008,
+      "forks": 138,
       "created": "2026-12-26"
+    },
+    {
+      "repo": "rysana-os/ftlc",
+      "url": "https://github.com/rysana-os/ftlc",
+      "desc": "FTLC is a C and C++ compiler",
+      "lang": "C++",
+      "stars": 1984,
+      "forks": 126,
+      "created": "2026-12-25"
+    },
+    {
+      "repo": "canaone-ca/canada-one",
+      "url": "https://github.com/canaone-ca/canada-one",
+      "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "lang": "JavaScript",
+      "stars": 1957,
+      "forks": 4,
+      "created": "2026-12-24"
     },
     {
       "repo": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
       "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "lang": "Swift",
-      "stars": 1522,
-      "forks": 273,
+      "stars": 1591,
+      "forks": 287,
       "created": "2026-12-25"
     },
     {
@@ -97,35 +97,44 @@
       "url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
       "lang": "Python",
-      "stars": 1497,
-      "forks": 258,
+      "stars": 1520,
+      "forks": 262,
       "created": "2026-12-23"
     },
     {
-      "repo": "adaptyteam/paywall-expert",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "lang": "Python",
-      "stars": 1261,
-      "forks": 77,
-      "created": "2026-12-24"
+      "repo": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "lang": "C",
+      "stars": 1308,
+      "forks": 170,
+      "created": "2026-12-28"
     },
     {
       "repo": "khang99kl/ai-pentest",
       "url": "https://github.com/khang99kl/ai-pentest",
       "desc": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
       "lang": "Python",
-      "stars": 1246,
-      "forks": 17,
+      "stars": 1308,
+      "forks": 65,
       "created": "2026-12-22"
+    },
+    {
+      "repo": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "lang": "Python",
+      "stars": 1266,
+      "forks": 77,
+      "created": "2026-12-24"
     },
     {
       "repo": "imetn/homelab-os",
       "url": "https://github.com/imetn/homelab-os",
       "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
       "lang": "Go",
-      "stars": 1150,
-      "forks": 118,
+      "stars": 1180,
+      "forks": 119,
       "created": "2026-12-23"
     },
     {
@@ -133,7 +142,7 @@
       "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
       "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
       "lang": "Python",
-      "stars": 1118,
+      "stars": 1122,
       "forks": 108,
       "created": "2026-12-25"
     },
@@ -142,7 +151,7 @@
       "url": "https://github.com/Revealer-team/Terminus",
       "desc": "",
       "lang": "Objective-C",
-      "stars": 1081,
+      "stars": 1101,
       "forks": 379,
       "created": "2026-12-25"
     },
@@ -151,36 +160,63 @@
       "url": "https://github.com/erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
       "lang": "Rust",
-      "stars": 1059,
-      "forks": 84,
+      "stars": 1082,
+      "forks": 85,
       "created": "2026-12-22"
+    },
+    {
+      "repo": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "lang": "TypeScript",
+      "stars": 1077,
+      "forks": 34,
+      "created": "2026-12-29"
     },
     {
       "repo": "geliatikah/robrun",
       "url": "https://github.com/geliatikah/robrun",
       "desc": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
       "lang": "CSS",
-      "stars": 1056,
+      "stars": 1057,
       "forks": 6,
       "created": "2026-12-23"
-    },
-    {
-      "repo": "Lavenderbytreat/Lossless-Scaling-Desktop",
-      "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
-      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "lang": "HTML",
-      "stars": 1043,
-      "forks": 0,
-      "created": "2026-12-28"
     },
     {
       "repo": "AgentlyLabs/OpenFactory",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
       "lang": "JavaScript",
-      "stars": 966,
-      "forks": 121,
+      "stars": 1006,
+      "forks": 127,
       "created": "2026-12-24"
+    },
+    {
+      "repo": "devzeroo/PacketTriage",
+      "url": "https://github.com/devzeroo/PacketTriage",
+      "desc": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, ",
+      "lang": "JavaScript",
+      "stars": 999,
+      "forks": 22,
+      "created": "2026-12-23"
+    },
+    {
+      "repo": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "desc": "An anime character built from code in Clay Engine",
+      "lang": "TypeScript",
+      "stars": 992,
+      "forks": 116,
+      "created": "2026-12-26"
+    },
+    {
+      "repo": "justinterviewed/interview-questions",
+      "url": "https://github.com/justinterviewed/interview-questions",
+      "desc": "Real interview questions by company, with report counts and dates",
+      "lang": "Python",
+      "stars": 987,
+      "forks": 38,
+      "created": "2026-12-22"
     },
     {
       "repo": "zeeekh35k/deepseek-pojia",
@@ -192,39 +228,12 @@
       "created": "2026-12-23"
     },
     {
-      "repo": "devzeroo/PacketTriage",
-      "url": "https://github.com/devzeroo/PacketTriage",
-      "desc": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, ",
-      "lang": "JavaScript",
-      "stars": 947,
-      "forks": 20,
-      "created": "2026-12-23"
-    },
-    {
-      "repo": "andrewtdiz/anime-pilot",
-      "url": "https://github.com/andrewtdiz/anime-pilot",
-      "desc": "An anime character built from code in Clay Engine",
-      "lang": "TypeScript",
-      "stars": 930,
-      "forks": 99,
-      "created": "2026-12-26"
-    },
-    {
-      "repo": "gwevans/skills",
-      "url": "https://github.com/gwevans/skills",
-      "desc": "Skills for coding agents",
-      "lang": "—",
-      "stars": 863,
-      "forks": 32,
-      "created": "2026-12-22"
-    },
-    {
-      "repo": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "lang": "C",
-      "stars": 832,
-      "forks": 113,
+      "repo": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "lang": "Kotlin",
+      "stars": 914,
+      "forks": 84,
       "created": "2026-12-28"
     },
     {
@@ -232,9 +241,27 @@
       "url": "https://github.com/perfree/deskglaze",
       "desc": "",
       "lang": "Rust",
-      "stars": 827,
-      "forks": 80,
+      "stars": 891,
+      "forks": 84,
       "created": "2026-12-24"
+    },
+    {
+      "repo": "gwevans/skills",
+      "url": "https://github.com/gwevans/skills",
+      "desc": "Skills for coding agents",
+      "lang": "—",
+      "stars": 882,
+      "forks": 32,
+      "created": "2026-12-22"
+    },
+    {
+      "repo": "Reukix/Reloc2",
+      "url": "https://github.com/Reukix/Reloc2",
+      "desc": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
+      "lang": "Go",
+      "stars": 812,
+      "forks": 217,
+      "created": "2026-12-22"
     },
     {
       "repo": "ConnorAILaurent/PawMuse",
@@ -243,33 +270,6 @@
       "lang": "—",
       "stars": 811,
       "forks": 41,
-      "created": "2026-12-22"
-    },
-    {
-      "repo": "Reukix/Reloc2",
-      "url": "https://github.com/Reukix/Reloc2",
-      "desc": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-      "lang": "Go",
-      "stars": 799,
-      "forks": 215,
-      "created": "2026-12-22"
-    },
-    {
-      "repo": "ashhart/HKV",
-      "url": "https://github.com/ashhart/HKV",
-      "desc": "HorizonKV",
-      "lang": "Python",
-      "stars": 782,
-      "forks": 79,
-      "created": "2026-12-26"
-    },
-    {
-      "repo": "context-dot-dev/slopsans",
-      "url": "https://github.com/context-dot-dev/slopsans",
-      "desc": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "lang": "Python",
-      "stars": 774,
-      "forks": 23,
       "created": "2026-12-22"
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 19:55:04",
+  "updated_at": "2026-12-30 02:28:39",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/fursonek/smooth",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "lang": "Rust",
-      "stars": 11423,
-      "forks": 1251,
+      "stars": 11838,
+      "forks": 1300,
       "created": "2026-12-24"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "lang": "Go",
-      "stars": 7936,
-      "forks": 1240,
+      "stars": 8020,
+      "forks": 1262,
       "created": "2026-12-24"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
       "lang": "C",
-      "stars": 6427,
-      "forks": 349,
+      "stars": 6665,
+      "forks": 368,
       "created": "2026-12-25"
     },
     {
@@ -34,8 +34,8 @@
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "lang": "JavaScript",
-      "stars": 4600,
-      "forks": 336,
+      "stars": 4806,
+      "forks": 356,
       "created": "2026-12-25"
     },
     {
@@ -43,8 +43,8 @@
       "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
       "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right",
       "lang": "—",
-      "stars": 3108,
-      "forks": 6,
+      "stars": 3399,
+      "forks": 11,
       "created": "2026-12-26"
     },
     {
@@ -52,8 +52,8 @@
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "lang": "JavaScript",
-      "stars": 2892,
-      "forks": 295,
+      "stars": 3041,
+      "forks": 307,
       "created": "2026-12-23"
     },
     {
@@ -61,17 +61,26 @@
       "url": "https://github.com/everettjf/PocketNT",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "lang": "C++",
-      "stars": 2008,
-      "forks": 138,
+      "stars": 2269,
+      "forks": 151,
       "created": "2026-12-26"
+    },
+    {
+      "repo": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "lang": "TypeScript",
+      "stars": 2061,
+      "forks": 40,
+      "created": "2026-12-29"
     },
     {
       "repo": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
       "desc": "FTLC is a C and C++ compiler",
       "lang": "C++",
-      "stars": 1984,
-      "forks": 126,
+      "stars": 2031,
+      "forks": 129,
       "created": "2026-12-25"
     },
     {
@@ -80,16 +89,25 @@
       "desc": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
       "lang": "JavaScript",
       "stars": 1957,
-      "forks": 4,
+      "forks": 5,
       "created": "2026-12-24"
+    },
+    {
+      "repo": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "lang": "C",
+      "stars": 1945,
+      "forks": 248,
+      "created": "2026-12-28"
     },
     {
       "repo": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
       "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "lang": "Swift",
-      "stars": 1591,
-      "forks": 287,
+      "stars": 1626,
+      "forks": 296,
       "created": "2026-12-25"
     },
     {
@@ -97,17 +115,17 @@
       "url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
       "lang": "Python",
-      "stars": 1520,
-      "forks": 262,
+      "stars": 1554,
+      "forks": 268,
       "created": "2026-12-23"
     },
     {
-      "repo": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "lang": "C",
-      "stars": 1308,
-      "forks": 170,
+      "repo": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "lang": "Kotlin",
+      "stars": 1351,
+      "forks": 126,
       "created": "2026-12-28"
     },
     {
@@ -115,7 +133,7 @@
       "url": "https://github.com/khang99kl/ai-pentest",
       "desc": "ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。",
       "lang": "Python",
-      "stars": 1308,
+      "stars": 1307,
       "forks": 65,
       "created": "2026-12-22"
     },
@@ -124,7 +142,7 @@
       "url": "https://github.com/adaptyteam/paywall-expert",
       "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
       "lang": "Python",
-      "stars": 1266,
+      "stars": 1269,
       "forks": 77,
       "created": "2026-12-24"
     },
@@ -133,8 +151,8 @@
       "url": "https://github.com/imetn/homelab-os",
       "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
       "lang": "Go",
-      "stars": 1180,
-      "forks": 119,
+      "stars": 1194,
+      "forks": 120,
       "created": "2026-12-23"
     },
     {
@@ -142,7 +160,7 @@
       "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
       "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
       "lang": "Python",
-      "stars": 1122,
+      "stars": 1129,
       "forks": 108,
       "created": "2026-12-25"
     },
@@ -151,8 +169,8 @@
       "url": "https://github.com/Revealer-team/Terminus",
       "desc": "",
       "lang": "Objective-C",
-      "stars": 1101,
-      "forks": 379,
+      "stars": 1118,
+      "forks": 386,
       "created": "2026-12-25"
     },
     {
@@ -160,62 +178,53 @@
       "url": "https://github.com/erfanzar/inferrax",
       "desc": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
       "lang": "Rust",
-      "stars": 1082,
-      "forks": 85,
+      "stars": 1098,
+      "forks": 90,
       "created": "2026-12-22"
-    },
-    {
-      "repo": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "lang": "TypeScript",
-      "stars": 1077,
-      "forks": 34,
-      "created": "2026-12-29"
-    },
-    {
-      "repo": "geliatikah/robrun",
-      "url": "https://github.com/geliatikah/robrun",
-      "desc": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
-      "lang": "CSS",
-      "stars": 1057,
-      "forks": 6,
-      "created": "2026-12-23"
     },
     {
       "repo": "AgentlyLabs/OpenFactory",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
       "lang": "JavaScript",
-      "stars": 1006,
-      "forks": 127,
+      "stars": 1093,
+      "forks": 139,
       "created": "2026-12-24"
-    },
-    {
-      "repo": "devzeroo/PacketTriage",
-      "url": "https://github.com/devzeroo/PacketTriage",
-      "desc": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, ",
-      "lang": "JavaScript",
-      "stars": 999,
-      "forks": 22,
-      "created": "2026-12-23"
     },
     {
       "repo": "andrewtdiz/anime-pilot",
       "url": "https://github.com/andrewtdiz/anime-pilot",
       "desc": "An anime character built from code in Clay Engine",
       "lang": "TypeScript",
-      "stars": 992,
-      "forks": 116,
+      "stars": 1052,
+      "forks": 117,
       "created": "2026-12-26"
+    },
+    {
+      "repo": "devzeroo/PacketTriage",
+      "url": "https://github.com/devzeroo/PacketTriage",
+      "desc": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, ",
+      "lang": "JavaScript",
+      "stars": 1050,
+      "forks": 27,
+      "created": "2026-12-23"
+    },
+    {
+      "repo": "ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+      "url": "https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "lang": "HTML",
+      "stars": 1001,
+      "forks": 0,
+      "created": "2026-12-29"
     },
     {
       "repo": "justinterviewed/interview-questions",
       "url": "https://github.com/justinterviewed/interview-questions",
       "desc": "Real interview questions by company, with report counts and dates",
       "lang": "Python",
-      "stars": 987,
-      "forks": 38,
+      "stars": 994,
+      "forks": 46,
       "created": "2026-12-22"
     },
     {
@@ -224,53 +233,44 @@
       "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
       "lang": "Python",
       "stars": 961,
-      "forks": 32,
+      "forks": 33,
       "created": "2026-12-23"
-    },
-    {
-      "repo": "NarYuki/Droidmony",
-      "url": "https://github.com/NarYuki/Droidmony",
-      "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-      "lang": "Kotlin",
-      "stars": 914,
-      "forks": 84,
-      "created": "2026-12-28"
-    },
-    {
-      "repo": "perfree/deskglaze",
-      "url": "https://github.com/perfree/deskglaze",
-      "desc": "",
-      "lang": "Rust",
-      "stars": 891,
-      "forks": 84,
-      "created": "2026-12-24"
     },
     {
       "repo": "gwevans/skills",
       "url": "https://github.com/gwevans/skills",
       "desc": "Skills for coding agents",
       "lang": "—",
-      "stars": 882,
-      "forks": 32,
+      "stars": 938,
+      "forks": 37,
       "created": "2026-12-22"
     },
     {
-      "repo": "Reukix/Reloc2",
-      "url": "https://github.com/Reukix/Reloc2",
-      "desc": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-      "lang": "Go",
-      "stars": 812,
-      "forks": 217,
-      "created": "2026-12-22"
+      "repo": "AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "lang": "Rust",
+      "stars": 934,
+      "forks": 145,
+      "created": "2026-12-25"
     },
     {
-      "repo": "ConnorAILaurent/PawMuse",
-      "url": "https://github.com/ConnorAILaurent/PawMuse",
-      "desc": "🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 & 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私）",
-      "lang": "—",
-      "stars": 811,
-      "forks": 41,
-      "created": "2026-12-22"
+      "repo": "perfree/deskglaze",
+      "url": "https://github.com/perfree/deskglaze",
+      "desc": "",
+      "lang": "Rust",
+      "stars": 919,
+      "forks": 86,
+      "created": "2026-12-24"
+    },
+    {
+      "repo": "EddizEge/nobody",
+      "url": "https://github.com/EddizEge/nobody",
+      "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "lang": "TypeScript",
+      "stars": 886,
+      "forks": 141,
+      "created": "2026-12-27"
     }
   ],
   "note": ""

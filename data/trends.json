@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 19:29:25",
+  "updated_at": "2026-12-31 02:13:55",
   "platforms": {
     "appstore": {
       "name": "App Store 美国区免费榜",
@@ -28,8 +28,8 @@
           "url": "https://apps.apple.com/us/app/tiktok-pro-events/id6741796873?uo=2",
           "category": "Entertainment",
           "rank": 3,
-          "signal": "up",
-          "delta": 1
+          "signal": "same",
+          "delta": 0
         },
         {
           "name": "Trump Accounts: Official App",
@@ -37,15 +37,6 @@
           "url": "https://apps.apple.com/us/app/trump-accounts-official-app/id6767364919?uo=2",
           "category": "Finance",
           "rank": 4,
-          "signal": "down",
-          "delta": 1
-        },
-        {
-          "name": "Vinted: Pre-loved marketplace",
-          "title": "Vinted: Pre-loved marketplace",
-          "url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380?uo=2",
-          "category": "Shopping",
-          "rank": 5,
           "signal": "same",
           "delta": 0
         },
@@ -54,26 +45,35 @@
           "title": "MyTSA PreCheck ID",
           "url": "https://apps.apple.com/us/app/mytsa-precheck-id/id6757905722?uo=2",
           "category": "Travel",
-          "rank": 6,
+          "rank": 5,
           "signal": "up",
           "delta": 1
         },
         {
-          "name": "Netflix Game Controller",
-          "title": "Netflix Game Controller",
-          "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581?uo=2",
-          "category": "Entertainment",
-          "rank": 7,
-          "signal": "up",
-          "delta": 4
+          "name": "Vinted: Pre-loved marketplace",
+          "title": "Vinted: Pre-loved marketplace",
+          "url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380?uo=2",
+          "category": "Shopping",
+          "rank": 6,
+          "signal": "down",
+          "delta": 1
         },
         {
           "name": "ChatGPT",
           "title": "ChatGPT",
           "url": "https://apps.apple.com/us/app/chatgpt/id6448311069?uo=2",
           "category": "Productivity",
+          "rank": 7,
+          "signal": "up",
+          "delta": 1
+        },
+        {
+          "name": "Claude by Anthropic",
+          "title": "Claude by Anthropic",
+          "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=2",
+          "category": "Productivity",
           "rank": 8,
-          "signal": "down",
+          "signal": "up",
           "delta": 2
         },
         {
@@ -86,13 +86,13 @@
           "delta": 0
         },
         {
-          "name": "Claude by Anthropic",
-          "title": "Claude by Anthropic",
-          "url": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684?uo=2",
-          "category": "Productivity",
+          "name": "Netflix Game Controller",
+          "title": "Netflix Game Controller",
+          "url": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581?uo=2",
+          "category": "Entertainment",
           "rank": 10,
           "signal": "down",
-          "delta": 2
+          "delta": 3
         },
         {
           "name": "BlinkDrama - HD Short Dramas",
@@ -100,8 +100,8 @@
           "url": "https://apps.apple.com/us/app/blinkdrama-hd-short-dramas/id6768593043?uo=2",
           "category": "Entertainment",
           "rank": 11,
-          "signal": "down",
-          "delta": 1
+          "signal": "same",
+          "delta": 0
         },
         {
           "name": "CapCut: Video & Photo Editor",
@@ -122,39 +122,48 @@
           "delta": 0
         },
         {
-          "name": "Whatnot: Shop, Sell, Connect",
-          "title": "Whatnot: Shop, Sell, Connect",
-          "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261?uo=2",
-          "category": "Shopping",
+          "name": "TikTok - Videos, Shop & LIVE",
+          "title": "TikTok - Videos, Shop & LIVE",
+          "url": "https://apps.apple.com/us/app/tiktok-videos-shop-live/id835599320?uo=2",
+          "category": "Entertainment",
           "rank": 14,
+          "signal": "new",
+          "delta": null
+        },
+        {
+          "name": "Gmail - Email by Google",
+          "title": "Gmail - Email by Google",
+          "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480?uo=2",
+          "category": "Productivity",
+          "rank": 15,
           "signal": "up",
-          "delta": 1
+          "delta": 7
         },
         {
           "name": "Google Gemini",
           "title": "Google Gemini",
           "url": "https://apps.apple.com/us/app/google-gemini/id6477489729?uo=2",
           "category": "Productivity",
-          "rank": 15,
-          "signal": "up",
+          "rank": 16,
+          "signal": "down",
           "delta": 1
         },
         {
-          "name": "NetShort - Popular Dramas & TV",
-          "title": "NetShort - Popular Dramas & TV",
-          "url": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169?uo=2",
-          "category": "Entertainment",
-          "rank": 16,
-          "signal": "down",
-          "delta": 2
+          "name": "WhatsApp",
+          "title": "WhatsApp",
+          "url": "https://apps.apple.com/us/app/whatsapp/id310633997?uo=2",
+          "category": "Social Networking",
+          "rank": 17,
+          "signal": "new",
+          "delta": null
         },
         {
-          "name": "DoorDash: Food, Grocery, More",
-          "title": "DoorDash: Food, Grocery, More",
-          "url": "https://apps.apple.com/us/app/doordash-food-grocery-more/id719972451?uo=2",
-          "category": "Food & Drink",
-          "rank": 17,
-          "signal": "up",
+          "name": "Whatnot: Shop, Sell, Connect",
+          "title": "Whatnot: Shop, Sell, Connect",
+          "url": "https://apps.apple.com/us/app/whatnot-shop-sell-connect/id1488269261?uo=2",
+          "category": "Shopping",
+          "rank": 18,
+          "signal": "down",
           "delta": 4
         },
         {
@@ -162,72 +171,63 @@
           "title": "Google",
           "url": "https://apps.apple.com/us/app/google/id284815942?uo=2",
           "category": "Utilities",
-          "rank": 18,
-          "signal": "same",
-          "delta": 0
+          "rank": 19,
+          "signal": "down",
+          "delta": 1
+        },
+        {
+          "name": "YouTube",
+          "title": "YouTube",
+          "url": "https://apps.apple.com/us/app/youtube/id544007664?uo=2",
+          "category": "Photo & Video",
+          "rank": 20,
+          "signal": "new",
+          "delta": null
+        },
+        {
+          "name": "NetShort - Popular Dramas & TV",
+          "title": "NetShort - Popular Dramas & TV",
+          "url": "https://apps.apple.com/us/app/netshort-popular-dramas-tv/id6504849169?uo=2",
+          "category": "Entertainment",
+          "rank": 21,
+          "signal": "down",
+          "delta": 5
+        },
+        {
+          "name": "Instagram",
+          "title": "Instagram",
+          "url": "https://apps.apple.com/us/app/instagram/id389801252?uo=2",
+          "category": "Photo & Video",
+          "rank": 22,
+          "signal": "new",
+          "delta": null
         },
         {
           "name": "X",
           "title": "X",
           "url": "https://apps.apple.com/us/app/x/id333903271?uo=2",
           "category": "News",
-          "rank": 19,
-          "signal": "new",
-          "delta": null
+          "rank": 23,
+          "signal": "down",
+          "delta": 4
         },
         {
           "name": "Threads",
           "title": "Threads",
           "url": "https://apps.apple.com/us/app/threads/id6446901002?uo=2",
           "category": "Social Networking",
-          "rank": 20,
-          "signal": "down",
-          "delta": 1
-        },
-        {
-          "name": "Shop: Track, Pay, Discover",
-          "title": "Shop: Track, Pay, Discover",
-          "url": "https://apps.apple.com/us/app/shop-track-pay-discover/id1223471316?uo=2",
-          "category": "Shopping",
-          "rank": 21,
+          "rank": 24,
           "signal": "down",
           "delta": 4
         },
         {
-          "name": "Gmail - Email by Google",
-          "title": "Gmail - Email by Google",
-          "url": "https://apps.apple.com/us/app/gmail-email-by-google/id422689480?uo=2",
-          "category": "Productivity",
-          "rank": 22,
-          "signal": "same",
-          "delta": 0
-        },
-        {
-          "name": "Depop - Buy & Sell Clothes",
-          "title": "Depop - Buy & Sell Clothes",
-          "url": "https://apps.apple.com/us/app/depop-buy-sell-clothes/id518684914?uo=2",
-          "category": "Shopping",
-          "rank": 23,
-          "signal": "new",
-          "delta": null
-        },
-        {
-          "name": "HBO Max: Stream Movies & TV",
-          "title": "HBO Max: Stream Movies & TV",
-          "url": "https://apps.apple.com/us/app/hbo-max-stream-movies-tv/id1666653815?uo=2",
-          "category": "Entertainment",
-          "rank": 24,
-          "signal": "new",
-          "delta": null
-        },
-        {
-          "name": "Life360: Family Safety & GPS",
-          "title": "Life360: Family Safety & GPS",
-          "url": "https://apps.apple.com/us/app/life360-family-safety-gps/id384830320?uo=2",
+          "name": "Facebook",
+          "title": "Facebook",
+          "url": "https://apps.apple.com/us/app/facebook/id284882215?uo=2",
           "category": "Social Networking",
           "rank": 25,
-          "signal": "same",
-          "delta": 0
+          "signal": "new",
+          "delta": null
         }
       ]
     },
@@ -239,68 +239,28 @@
           "title": "Молчание",
           "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
           "author": "没劲做饭",
-          "views": 2629573,
+          "views": 2906895,
           "rank": 1,
-          "signal": "up",
-          "delta": 1
+          "signal": "same",
+          "delta": 0
         },
         {
           "name": "BV1qo2LzGE4X",
           "title": "复联5这么拍！影院炸了我都夸它响！",
           "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
           "author": "特效小哥studio",
-          "views": 5467084,
+          "views": 5761634,
           "rank": 2,
-          "signal": "down",
-          "delta": 1
+          "signal": "same",
+          "delta": 0
         },
         {
           "name": "BV1QE1ZzLEP7",
           "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
           "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
           "author": "原神",
-          "views": 2246324,
+          "views": 2475319,
           "rank": 3,
-          "signal": "up",
-          "delta": 1
-        },
-        {
-          "name": "BV13RSjz5EmB",
-          "title": "普通人防呆指南",
-          "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
-          "author": "波比-新派观察",
-          "views": 3016529,
-          "rank": 4,
-          "signal": "down",
-          "delta": 1
-        },
-        {
-          "name": "BV1ct25z5Eo2",
-          "title": "贝利亚奥特曼：第一集",
-          "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
-          "author": "ZK旅丘",
-          "views": 2802956,
-          "rank": 5,
-          "signal": "same",
-          "delta": 0
-        },
-        {
-          "name": "BV1Fs2WzTEqC",
-          "title": "《医闹失败》",
-          "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
-          "author": "伤心欲茄222",
-          "views": 3316179,
-          "rank": 6,
-          "signal": "up",
-          "delta": 2
-        },
-        {
-          "name": "BV1Hh2EzoEXM",
-          "title": "灭霸，你无法回去，也没人会再叫你扎啤",
-          "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
-          "author": "ReeUsage",
-          "views": 1358463,
-          "rank": 7,
           "signal": "same",
           "delta": 0
         },
@@ -309,177 +269,217 @@
           "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
           "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
           "author": "Xavier_白昼",
-          "views": 1545900,
-          "rank": 8,
+          "views": 1968574,
+          "rank": 4,
           "signal": "up",
-          "delta": 15
+          "delta": 4
+        },
+        {
+          "name": "BV1Fs2WzTEqC",
+          "title": "《医闹失败》",
+          "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+          "author": "伤心欲茄222",
+          "views": 3614663,
+          "rank": 5,
+          "signal": "up",
+          "delta": 1
+        },
+        {
+          "name": "BV1Fr2rzJEni",
+          "title": "羊村第六季（1）",
+          "url": "https://www.bilibili.com/video/BV1Fr2rzJEni",
+          "author": "小潮院长",
+          "views": 1213832,
+          "rank": 6,
+          "signal": "new",
+          "delta": null
+        },
+        {
+          "name": "BV1Hh2EzoEXM",
+          "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+          "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+          "author": "ReeUsage",
+          "views": 1526498,
+          "rank": 7,
+          "signal": "same",
+          "delta": 0
+        },
+        {
+          "name": "BV13RSjz5EmB",
+          "title": "普通人防呆指南",
+          "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
+          "author": "波比-新派观察",
+          "views": 3145990,
+          "rank": 8,
+          "signal": "down",
+          "delta": 4
+        },
+        {
+          "name": "BV1ct25z5Eo2",
+          "title": "贝利亚奥特曼：第一集",
+          "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
+          "author": "ZK旅丘",
+          "views": 2979584,
+          "rank": 9,
+          "signal": "down",
+          "delta": 4
         },
         {
           "name": "BV1vr25zeEBR",
           "title": "利维坦：一场跨越十四年的深海重逢",
           "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
           "author": "-小大象-",
-          "views": 3208327,
-          "rank": 9,
-          "signal": "same",
-          "delta": 0
-        },
-        {
-          "name": "BV1GV1ZzUEDn",
-          "title": "我把千问大小姐做到了MC里",
-          "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
-          "author": "老丹Daniel",
-          "views": 2942532,
+          "views": 3463609,
           "rank": 10,
-          "signal": "same",
-          "delta": 0
-        },
-        {
-          "name": "BV1dG23zdEX7",
-          "title": "《鬼灭之刃：无限城篇·黎明倒计时篇》一人历时5天做出103分钟大结局完整版！【年度动画巡礼】",
-          "url": "https://www.bilibili.com/video/BV1dG23zdEX7",
-          "author": "AIGC焦千叶",
-          "views": 1196833,
-          "rank": 11,
-          "signal": "same",
-          "delta": 0
-        },
-        {
-          "name": "BV15gSjz5Eh5",
-          "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
-          "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
-          "author": "绝区零",
-          "views": 1578680,
-          "rank": 12,
-          "signal": "up",
-          "delta": 1
-        },
-        {
-          "name": "BV13X2EzkEmn",
-          "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
-          "url": "https://www.bilibili.com/video/BV13X2EzkEmn",
-          "author": "古事新谈ovo",
-          "views": 2685040,
-          "rank": 13,
-          "signal": "up",
-          "delta": 3
-        },
-        {
-          "name": "BV1b42FzmEsU",
-          "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
-          "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
-          "author": "苏星河牛通",
-          "views": 1170531,
-          "rank": 14,
-          "signal": "up",
-          "delta": 4
-        },
-        {
-          "name": "BV1cv1ZzeER8",
-          "title": "2026,你会如何描述这一年？",
-          "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
-          "author": "百万剪辑狮",
-          "views": 741843,
-          "rank": 15,
-          "signal": "new",
-          "delta": null
-        },
-        {
-          "name": "BV1Es1fzcEb7",
-          "title": "童年国漫大乱斗【年度动画巡礼】",
-          "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
-          "author": "AI小王子Jay",
-          "views": 798681,
-          "rank": 16,
-          "signal": "new",
-          "delta": null
-        },
-        {
-          "name": "BV1ay2Gz9Eb3",
-          "title": "一口气了解2026全球经济",
-          "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
-          "author": "小Lin说",
-          "views": 2013973,
-          "rank": 17,
           "signal": "down",
-          "delta": 3
+          "delta": 1
         },
         {
           "name": "BV1gE1ZzLE8B",
           "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
           "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
           "author": "六神磊磊",
-          "views": 1416727,
-          "rank": 18,
-          "signal": "new",
-          "delta": null
+          "views": 1925977,
+          "rank": 11,
+          "signal": "up",
+          "delta": 7
         },
         {
-          "name": "BV1QiSLzqEJK",
-          "title": "不该让奶奶看b站的",
-          "url": "https://www.bilibili.com/video/BV1QiSLzqEJK",
-          "author": "逗比的雀巢",
-          "views": 3230949,
-          "rank": 19,
+          "name": "BV1GV1ZzUEDn",
+          "title": "我把千问大小姐做到了MC里",
+          "url": "https://www.bilibili.com/video/BV1GV1ZzUEDn",
+          "author": "老丹Daniel",
+          "views": 3028108,
+          "rank": 12,
           "signal": "down",
-          "delta": 13
+          "delta": 2
         },
         {
-          "name": "BV1x92GzmE4A",
-          "title": "【绝区零】「艾尔妲，一起玩游戏吧！」",
-          "url": "https://www.bilibili.com/video/BV1x92GzmE4A",
-          "author": "Syoyo-",
-          "views": 569263,
-          "rank": 20,
+          "name": "BV1cv1ZzeER8",
+          "title": "2026,你会如何描述这一年？",
+          "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
+          "author": "百万剪辑狮",
+          "views": 880199,
+          "rank": 13,
+          "signal": "up",
+          "delta": 2
+        },
+        {
+          "name": "BV15gSjz5Eh5",
+          "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+          "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
+          "author": "绝区零",
+          "views": 1675631,
+          "rank": 14,
           "signal": "down",
-          "delta": 5
+          "delta": 2
         },
         {
-          "name": "BV1ZX2VzTEEf",
-          "title": "鲸 叫 合 集 1-11",
-          "url": "https://www.bilibili.com/video/BV1ZX2VzTEEf",
-          "author": "小诚xcheng",
-          "views": 1328586,
-          "rank": 21,
+          "name": "BV1b42FzmEsU",
+          "title": "【苏星河】一个国产软件里，究竟塞了多少功能？",
+          "url": "https://www.bilibili.com/video/BV1b42FzmEsU",
+          "author": "苏星河牛通",
+          "views": 1295386,
+          "rank": 15,
+          "signal": "down",
+          "delta": 1
+        },
+        {
+          "name": "BV1Es1fzcEb7",
+          "title": "童年国漫大乱斗【年度动画巡礼】",
+          "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
+          "author": "AI小王子Jay",
+          "views": 884674,
+          "rank": 16,
+          "signal": "same",
+          "delta": 0
+        },
+        {
+          "name": "BV13X2EzkEmn",
+          "title": "假如你成了古偶剧里被连累的九族【AI全民制作人】",
+          "url": "https://www.bilibili.com/video/BV13X2EzkEmn",
+          "author": "古事新谈ovo",
+          "views": 2742864,
+          "rank": 17,
           "signal": "down",
           "delta": 4
         },
         {
-          "name": "BV1Xa27zTEh9",
-          "title": "假如孔乙己是2026年的程序员",
-          "url": "https://www.bilibili.com/video/BV1Xa27zTEh9",
-          "author": "DdyIsThinking",
-          "views": 860945,
-          "rank": 22,
-          "signal": "down",
-          "delta": 1
+          "name": "BV1JU2wz3Exb",
+          "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+          "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
+          "author": "卡曼来福",
+          "views": 1204065,
+          "rank": 18,
+          "signal": "new",
+          "delta": null
         },
         {
           "name": "BV1eT2EzVEDT",
           "title": "隋坡的年度top10？！",
           "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
           "author": "特厨隋坡",
-          "views": 916522,
-          "rank": 23,
-          "signal": "down",
-          "delta": 3
+          "views": 953713,
+          "rank": 19,
+          "signal": "up",
+          "delta": 4
         },
         {
-          "name": "BV1qc2Ez7E53",
-          "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
-          "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
-          "author": "斯改",
-          "views": 1126020,
-          "rank": 24,
-          "signal": "same",
-          "delta": 0
+          "name": "BV1dG23zdEX7",
+          "title": "《鬼灭之刃：无限城篇·黎明倒计时篇》一人历时5天做出103分钟大结局完整版！【年度动画巡礼】",
+          "url": "https://www.bilibili.com/video/BV1dG23zdEX7",
+          "author": "AIGC焦千叶",
+          "views": 1272157,
+          "rank": 20,
+          "signal": "down",
+          "delta": 9
         },
         {
           "name": "BV17B2jz5EYC",
           "title": "高市早苗这下玩大了",
           "url": "https://www.bilibili.com/video/BV17B2jz5EYC",
           "author": "燕三嘤嘤嘤",
-          "views": 2258051,
+          "views": 2398356,
+          "rank": 21,
+          "signal": "up",
+          "delta": 4
+        },
+        {
+          "name": "BV1iP2EzLELm",
+          "title": "《小猴儿今天也想当一回齐天大圣》",
+          "url": "https://www.bilibili.com/video/BV1iP2EzLELm",
+          "author": "aaaaaaaud",
+          "views": 792881,
+          "rank": 22,
+          "signal": "new",
+          "delta": null
+        },
+        {
+          "name": "BV1B11ZzoErR",
+          "title": "番外篇：Lucius",
+          "url": "https://www.bilibili.com/video/BV1B11ZzoErR",
+          "author": "Foyege弗曳哥",
+          "views": 1617642,
+          "rank": 23,
+          "signal": "new",
+          "delta": null
+        },
+        {
+          "name": "BV17y1ZztEJF",
+          "title": "换了人间！中国将以怎样的姿态迎接2027？【2026年终回顾】｜存档2026",
+          "url": "https://www.bilibili.com/video/BV17y1ZztEJF",
+          "author": "麻薯波比呀",
+          "views": 923067,
+          "rank": 24,
+          "signal": "new",
+          "delta": null
+        },
+        {
+          "name": "BV1Ta2Fz5E74",
+          "title": "假如耄耋每次哈气智力翻倍",
+          "url": "https://www.bilibili.com/video/BV1Ta2Fz5E74",
+          "author": "百年基米_Official",
+          "views": 1913666,
           "rank": 25,
           "signal": "new",
           "delta": null
@@ -491,163 +491,163 @@
       "items": [
         {
           "rank": 1,
-          "title": "Unauthorized exfiltration from a testing environment",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-          "discuss": "https://news.ycombinator.com/item?id=51104011",
-          "points": 1680,
-          "comments": 848
-        },
-        {
-          "rank": 2,
           "title": "A 26-year-old glibc bug that gives you root without a password",
           "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
           "discuss": "https://news.ycombinator.com/item?id=51109070",
-          "points": 1163,
-          "comments": 497
+          "points": 1349,
+          "comments": 595
         },
         {
-          "rank": 3,
-          "title": "Europe's Electricity, Live",
-          "url": "https://380kv.eu/",
-          "discuss": "https://news.ycombinator.com/item?id=51106419",
-          "points": 765,
-          "comments": 341
-        },
-        {
-          "rank": 4,
-          "title": "Ask HN: Best short but information dense books?",
-          "url": "https://news.ycombinator.com/item?id=51109767",
-          "discuss": "https://news.ycombinator.com/item?id=51109767",
-          "points": 608,
-          "comments": 409
-        },
-        {
-          "rank": 5,
-          "title": "Why is everyone making the same game?",
-          "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
-          "discuss": "https://news.ycombinator.com/item?id=51110905",
-          "points": 593,
-          "comments": 400
-        },
-        {
-          "rank": 6,
+          "rank": 2,
           "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
           "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
           "discuss": "https://news.ycombinator.com/item?id=51114459",
-          "points": 587,
-          "comments": 241
+          "points": 1200,
+          "comments": 519
         },
         {
-          "rank": 7,
-          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-          "url": "https://github.com/simeronAI/marlin",
-          "discuss": "https://news.ycombinator.com/item?id=51105330",
-          "points": 542,
-          "comments": 135
-        },
-        {
-          "rank": 8,
-          "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-          "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
-          "discuss": "https://news.ycombinator.com/item?id=51106581",
-          "points": 324,
-          "comments": 46
-        },
-        {
-          "rank": 9,
+          "rank": 3,
           "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
           "url": "https://news.ycombinator.com/item?id=51090202",
           "discuss": "https://news.ycombinator.com/item?id=51090202",
-          "points": 319,
-          "comments": 229
+          "points": 909,
+          "comments": 625
         },
         {
-          "rank": 10,
-          "title": "The next wave of software innovation will come from removing layers",
-          "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-          "discuss": "https://news.ycombinator.com/item?id=51105149",
-          "points": 297,
-          "comments": 175
+          "rank": 4,
+          "title": "Europe's Electricity, Live",
+          "url": "https://380kv.eu/",
+          "discuss": "https://news.ycombinator.com/item?id=51106419",
+          "points": 862,
+          "comments": 398
         },
         {
-          "rank": 11,
+          "rank": 5,
+          "title": "Ask HN: Best short but information dense books?",
+          "url": "https://news.ycombinator.com/item?id=51109767",
+          "discuss": "https://news.ycombinator.com/item?id=51109767",
+          "points": 767,
+          "comments": 510
+        },
+        {
+          "rank": 6,
           "title": "Happy 17th Birthday to Krebsonsecurity.com",
           "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
           "discuss": "https://news.ycombinator.com/item?id=51111927",
-          "points": 293,
-          "comments": 24
+          "points": 360,
+          "comments": 32
         },
         {
-          "rank": 12,
-          "title": "Small, quirky, needy: building language models from scratch [video]",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "discuss": "https://news.ycombinator.com/item?id=51106023",
-          "points": 273,
-          "comments": 35
+          "rank": 7,
+          "title": "Ladybird is now available for Windows",
+          "url": "https://ladybird.org/posts/windows-alpha/",
+          "discuss": "https://news.ycombinator.com/item?id=51120999",
+          "points": 326,
+          "comments": 127
         },
         {
-          "rank": 13,
-          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-          "discuss": "https://news.ycombinator.com/item?id=51109304",
-          "points": 253,
-          "comments": 41
-        },
-        {
-          "rank": 14,
-          "title": "We have forgotten that privacy is a means, not a goal [video]",
-          "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
-          "discuss": "https://news.ycombinator.com/item?id=51108394",
-          "points": 229,
-          "comments": 121
-        },
-        {
-          "rank": 15,
-          "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-          "url": "https://pentester.ca/blog/troomi",
-          "discuss": "https://news.ycombinator.com/item?id=51108351",
-          "points": 215,
-          "comments": 72
-        },
-        {
-          "rank": 16,
-          "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-          "url": "https://john-leitch.github.io/win31.html",
-          "discuss": "https://news.ycombinator.com/item?id=51104864",
-          "points": 200,
-          "comments": 93
-        },
-        {
-          "rank": 17,
-          "title": "String operations are evil",
-          "url": "https://boppreh.com/strings",
-          "discuss": "https://news.ycombinator.com/item?id=51110347",
-          "points": 196,
-          "comments": 95
-        },
-        {
-          "rank": 18,
+          "rank": 8,
           "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
           "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
           "discuss": "https://news.ycombinator.com/item?id=51094394",
-          "points": 187,
-          "comments": 170
+          "points": 320,
+          "comments": 218
         },
         {
-          "rank": 19,
-          "title": "A £6 radar motion sensor that detects people through a closed door",
-          "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-          "discuss": "https://news.ycombinator.com/item?id=51098506",
-          "points": 163,
-          "comments": 35
+          "rank": 9,
+          "title": "Show HN: Websites that closed for the holidays for security reasons",
+          "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+          "discuss": "https://news.ycombinator.com/item?id=51117176",
+          "points": 293,
+          "comments": 179
         },
         {
-          "rank": 20,
+          "rank": 10,
+          "title": "'I'd like to speak to a human.' In California, that will soon be a right",
+          "url": "https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/",
+          "discuss": "https://news.ycombinator.com/item?id=51119124",
+          "points": 269,
+          "comments": 151
+        },
+        {
+          "rank": 11,
           "title": "Beating Neural Nets with Code",
           "url": "https://trinkle23897.github.io/beating-neural-nets/",
           "discuss": "https://news.ycombinator.com/item?id=51115249",
-          "points": 134,
-          "comments": 51
+          "points": 261,
+          "comments": 85
+        },
+        {
+          "rank": 12,
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "url": "https://arxiv.org/abs/2612.42643",
+          "discuss": "https://news.ycombinator.com/item?id=51115843",
+          "points": 175,
+          "comments": 57
+        },
+        {
+          "rank": 13,
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "discuss": "https://news.ycombinator.com/item?id=51120884",
+          "points": 166,
+          "comments": 23
+        },
+        {
+          "rank": 14,
+          "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+          "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+          "discuss": "https://news.ycombinator.com/item?id=51077779",
+          "points": 123,
+          "comments": 75
+        },
+        {
+          "rank": 15,
+          "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+          "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+          "discuss": "https://news.ycombinator.com/item?id=51118740",
+          "points": 122,
+          "comments": 32
+        },
+        {
+          "rank": 16,
+          "title": "Ttf.wtf – Lying with Ligatures",
+          "url": "https://ttf.wtf/",
+          "discuss": "https://news.ycombinator.com/item?id=51073518",
+          "points": 119,
+          "comments": 48
+        },
+        {
+          "rank": 17,
+          "title": "ARMing Java: digging into an obscure hardware JVM",
+          "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+          "discuss": "https://news.ycombinator.com/item?id=51076195",
+          "points": 115,
+          "comments": 34
+        },
+        {
+          "rank": 18,
+          "title": "Anansi: Infinitely extensible web browser, keyboard+mouse-driven, hackable Lisp",
+          "url": "https://github.com/jjba23/anansi",
+          "discuss": "https://news.ycombinator.com/item?id=51096515",
+          "points": 73,
+          "comments": 10
+        },
+        {
+          "rank": 19,
+          "title": "Debunking the cats vs. snakes response time myth",
+          "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+          "discuss": "https://news.ycombinator.com/item?id=51119282",
+          "points": 72,
+          "comments": 49
+        },
+        {
+          "rank": 20,
+          "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+          "url": "https://github.com/xorvoid/sectorc",
+          "discuss": "https://news.ycombinator.com/item?id=51104448",
+          "points": 70,
+          "comments": 6
         }
       ]
     },
@@ -659,7 +659,7 @@
     "youtube": {
       "name": "YouTube Trending（实验性自动源）",
       "items": [],
-      "error": "RuntimeError: no video renderer found (invidious: ConnectTimeout: HTTPSConnectionPool(host='iv.ggtyler.dev', port=443): Max retries ex"
+      "error": "RuntimeError: no video renderer found (invidious: ConnectionError: HTTPSConnectionPool(host='iv.ggtyler.dev', port=443): Max retries e"
     }
   },
   "editorial": {}

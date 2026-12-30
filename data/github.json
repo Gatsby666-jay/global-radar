@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 19:29:25",
+  "updated_at": "2026-12-31 02:13:55",
   "window_days": 7,
   "repos": [
     {
@@ -7,8 +7,8 @@
       "url": "https://github.com/fursonek/smooth",
       "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "lang": "Rust",
-      "stars": 12702,
-      "forks": 1394,
+      "stars": 13033,
+      "forks": 1427,
       "created": "2026-12-24"
     },
     {
@@ -16,8 +16,8 @@
       "url": "https://github.com/yetone/alma",
       "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "lang": "Go",
-      "stars": 8190,
-      "forks": 1310,
+      "stars": 8254,
+      "forks": 1317,
       "created": "2026-12-24"
     },
     {
@@ -25,8 +25,8 @@
       "url": "https://github.com/anomalyco/bloodshot",
       "desc": "A code-first film studio written in Blood",
       "lang": "C",
-      "stars": 7287,
-      "forks": 426,
+      "stars": 7516,
+      "forks": 447,
       "created": "2026-12-25"
     },
     {
@@ -34,35 +34,35 @@
       "url": "https://github.com/context-dot-dev/blood-browser",
       "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "lang": "JavaScript",
-      "stars": 5201,
-      "forks": 389,
+      "stars": 5409,
+      "forks": 418,
       "created": "2026-12-25"
+    },
+    {
+      "repo": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "lang": "Rust",
+      "stars": 3463,
+      "forks": 392,
+      "created": "2026-12-28"
     },
     {
       "repo": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
       "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "lang": "JavaScript",
-      "stars": 3254,
-      "forks": 316,
+      "stars": 3322,
+      "forks": 322,
       "created": "2026-12-23"
-    },
-    {
-      "repo": "zhinea/tinydroid",
-      "url": "https://github.com/zhinea/tinydroid",
-      "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
-      "lang": "C",
-      "stars": 3068,
-      "forks": 353,
-      "created": "2026-12-28"
     },
     {
       "repo": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
       "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "lang": "C++",
-      "stars": 2868,
-      "forks": 184,
+      "stars": 3205,
+      "forks": 199,
       "created": "2026-12-26"
     },
     {
@@ -70,17 +70,17 @@
       "url": "https://github.com/NarYuki/Droidmony",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "lang": "Kotlin",
-      "stars": 2193,
-      "forks": 201,
+      "stars": 2570,
+      "forks": 238,
       "created": "2026-12-28"
     },
     {
-      "repo": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "lang": "TypeScript",
-      "stars": 2126,
-      "forks": 56,
+      "repo": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "desc": "",
+      "lang": "Lean",
+      "stars": 2276,
+      "forks": 440,
       "created": "2026-12-29"
     },
     {
@@ -88,17 +88,17 @@
       "url": "https://github.com/rysana-os/ftlc",
       "desc": "FTLC is a C and C++ compiler",
       "lang": "C++",
-      "stars": 2103,
-      "forks": 133,
+      "stars": 2127,
+      "forks": 137,
       "created": "2026-12-25"
     },
     {
-      "repo": "constantterm/gln",
-      "url": "https://github.com/constantterm/gln",
-      "desc": "",
-      "lang": "Lean",
-      "stars": 1967,
-      "forks": 360,
+      "repo": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "lang": "TypeScript",
+      "stars": 2122,
+      "forks": 58,
       "created": "2026-12-29"
     },
     {
@@ -115,8 +115,8 @@
       "url": "https://github.com/brocketdesign/cat-cursor",
       "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "lang": "Swift",
-      "stars": 1706,
-      "forks": 306,
+      "stars": 1729,
+      "forks": 311,
       "created": "2026-12-25"
     },
     {
@@ -124,71 +124,80 @@
       "url": "https://github.com/cihataykas/talktofit-3d-exercises",
       "desc": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
       "lang": "Python",
-      "stars": 1662,
-      "forks": 295,
+      "stars": 1698,
+      "forks": 305,
       "created": "2026-12-23"
-    },
-    {
-      "repo": "adaptyteam/paywall-expert",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "lang": "Python",
-      "stars": 1272,
-      "forks": 77,
-      "created": "2026-12-24"
     },
     {
       "repo": "AgentlyLabs/OpenFactory",
       "url": "https://github.com/AgentlyLabs/OpenFactory",
       "desc": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
       "lang": "JavaScript",
-      "stars": 1260,
-      "forks": 168,
+      "stars": 1307,
+      "forks": 176,
       "created": "2026-12-24"
     },
     {
-      "repo": "imetn/homelab-os",
-      "url": "https://github.com/imetn/homelab-os",
-      "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
-      "lang": "Go",
-      "stars": 1218,
-      "forks": 128,
-      "created": "2026-12-23"
-    },
-    {
-      "repo": "andrewtdiz/anime-pilot",
-      "url": "https://github.com/andrewtdiz/anime-pilot",
-      "desc": "An anime character built from code in Clay Engine",
-      "lang": "TypeScript",
-      "stars": 1193,
-      "forks": 130,
-      "created": "2026-12-26"
+      "repo": "adaptyteam/paywall-expert",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "desc": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "lang": "Python",
+      "stars": 1277,
+      "forks": 77,
+      "created": "2026-12-24"
     },
     {
       "repo": "AliSharjeell/BUADive",
       "url": "https://github.com/AliSharjeell/BUADive",
       "desc": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
       "lang": "Rust",
-      "stars": 1155,
-      "forks": 176,
+      "stars": 1254,
+      "forks": 189,
       "created": "2026-12-25"
+    },
+    {
+      "repo": "andrewtdiz/anime-pilot",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "desc": "An anime character built from code in Clay Engine",
+      "lang": "TypeScript",
+      "stars": 1240,
+      "forks": 140,
+      "created": "2026-12-26"
+    },
+    {
+      "repo": "imetn/homelab-os",
+      "url": "https://github.com/imetn/homelab-os",
+      "desc": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
+      "lang": "Go",
+      "stars": 1224,
+      "forks": 129,
+      "created": "2026-12-23"
     },
     {
       "repo": "Revealer-team/Terminus",
       "url": "https://github.com/Revealer-team/Terminus",
       "desc": "",
       "lang": "Objective-C",
-      "stars": 1149,
-      "forks": 392,
+      "stars": 1169,
+      "forks": 395,
       "created": "2026-12-25"
+    },
+    {
+      "repo": "Shadowolattract/Lossless-Scaling-Desktop",
+      "url": "https://github.com/Shadowolattract/Lossless-Scaling-Desktop",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "lang": "HTML",
+      "stars": 1155,
+      "forks": 0,
+      "created": "2026-12-30"
     },
     {
       "repo": "Symbolia-Assurance/hybrid-cls-v2",
       "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
       "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
       "lang": "Python",
-      "stars": 1138,
-      "forks": 108,
+      "stars": 1145,
+      "forks": 109,
       "created": "2026-12-25"
     },
     {
@@ -196,8 +205,8 @@
       "url": "https://github.com/EddizEge/nobody",
       "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
       "lang": "TypeScript",
-      "stars": 1065,
-      "forks": 178,
+      "stars": 1109,
+      "forks": 181,
       "created": "2026-12-27"
     },
     {
@@ -205,8 +214,8 @@
       "url": "https://github.com/devzeroo/PacketTriage",
       "desc": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, ",
       "lang": "JavaScript",
-      "stars": 1065,
-      "forks": 31,
+      "stars": 1078,
+      "forks": 33,
       "created": "2026-12-23"
     },
     {
@@ -214,35 +223,26 @@
       "url": "https://github.com/perfree/deskglaze",
       "desc": "DeskGlaze 琉璃桌面 · 为 Windows 10/11 添加可定制的 Dock 和顶栏，支持灵动岛、桌面小组件、主题和插件，可保留系统任务栏。 | A customizable Dock and top bar for Windows 10/11, built with Rust and Win32.",
       "lang": "Rust",
-      "stars": 976,
-      "forks": 89,
+      "stars": 1000,
+      "forks": 90,
       "created": "2026-12-24"
+    },
+    {
+      "repo": "WindySha/WinDroid",
+      "url": "https://github.com/WindySha/WinDroid",
+      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
+      "lang": "C++",
+      "stars": 993,
+      "forks": 54,
+      "created": "2026-12-28"
     },
     {
       "repo": "zeeekh35k/deepseek-pojia",
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
       "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
       "lang": "Python",
-      "stars": 968,
+      "stars": 969,
       "forks": 33,
-      "created": "2026-12-23"
-    },
-    {
-      "repo": "Ping-2o/lara-f2",
-      "url": "https://github.com/Ping-2o/lara-f2",
-      "desc": "lara customization toolbox ported to the ANE kernel R/W exploit.",
-      "lang": "Objective-C",
-      "stars": 849,
-      "forks": 143,
-      "created": "2026-12-26"
-    },
-    {
-      "repo": "sherwinvishesh/bungee",
-      "url": "https://github.com/sherwinvishesh/bungee",
-      "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
-      "lang": "TypeScript",
-      "stars": 840,
-      "forks": 114,
       "created": "2026-12-23"
     },
     {
@@ -250,27 +250,27 @@
       "url": "https://github.com/kklemon/gpucc",
       "desc": "An experimental fully GPU-based C compiler",
       "lang": "Cuda",
-      "stars": 836,
-      "forks": 54,
+      "stars": 930,
+      "forks": 64,
       "created": "2026-12-25"
     },
     {
-      "repo": "WindySha/WinDroid",
-      "url": "https://github.com/WindySha/WinDroid",
-      "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
-      "lang": "C++",
-      "stars": 834,
-      "forks": 43,
-      "created": "2026-12-28"
+      "repo": "Ping-2o/lara-f2",
+      "url": "https://github.com/Ping-2o/lara-f2",
+      "desc": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+      "lang": "Objective-C",
+      "stars": 870,
+      "forks": 151,
+      "created": "2026-12-26"
     },
     {
-      "repo": "ashhart/HKV",
-      "url": "https://github.com/ashhart/HKV",
-      "desc": "HorizonKV",
-      "lang": "Python",
-      "stars": 824,
-      "forks": 84,
-      "created": "2026-12-26"
+      "repo": "sherwinvishesh/bungee",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "desc": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "lang": "TypeScript",
+      "stars": 856,
+      "forks": 114,
+      "created": "2026-12-23"
     }
   ],
   "note": ""

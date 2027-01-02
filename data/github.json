@@ -1,59 +1,41 @@
 {
-  "updated_at": "2027-01-02 02:41:43",
+  "updated_at": "2027-01-02 11:05:00",
   "window_days": 7,
   "repos": [
-    {
-      "repo": "anomalyco/bloodshot",
-      "url": "https://github.com/anomalyco/bloodshot",
-      "desc": "A code-first film studio written in Blood",
-      "lang": "C",
-      "stars": 8940,
-      "forks": 573,
-      "created": "2026-12-25"
-    },
-    {
-      "repo": "context-dot-dev/blood-browser",
-      "url": "https://github.com/context-dot-dev/blood-browser",
-      "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
-      "lang": "JavaScript",
-      "stars": 6252,
-      "forks": 522,
-      "created": "2026-12-25"
-    },
     {
       "repo": "zhinea/tinydroid",
       "url": "https://github.com/zhinea/tinydroid",
       "desc": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
       "lang": "Rust",
-      "stars": 5189,
-      "forks": 536,
+      "stars": 5489,
+      "forks": 562,
       "created": "2026-12-28"
-    },
-    {
-      "repo": "everettjf/PocketNT",
-      "url": "https://github.com/everettjf/PocketNT",
-      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "lang": "C++",
-      "stars": 5089,
-      "forks": 380,
-      "created": "2026-12-26"
     },
     {
       "repo": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
       "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "lang": "Python",
-      "stars": 5010,
-      "forks": 263,
+      "stars": 5360,
+      "forks": 272,
       "created": "2026-12-30"
+    },
+    {
+      "repo": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "desc": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "lang": "C++",
+      "stars": 5330,
+      "forks": 399,
+      "created": "2026-12-26"
     },
     {
       "repo": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
       "desc": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "lang": "Kotlin",
-      "stars": 3600,
-      "forks": 330,
+      "stars": 3658,
+      "forks": 340,
       "created": "2026-12-28"
     },
     {
@@ -61,8 +43,8 @@
       "url": "https://github.com/constantterm/gln",
       "desc": "",
       "lang": "Lean",
-      "stars": 3117,
-      "forks": 650,
+      "stars": 3152,
+      "forks": 659,
       "created": "2026-12-29"
     },
     {
@@ -70,26 +52,8 @@
       "url": "https://github.com/mino-minomushi/NatuPy",
       "desc": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
       "lang": "Python",
-      "stars": 2395,
-      "forks": 226,
-      "created": "2026-12-29"
-    },
-    {
-      "repo": "rysana-os/ftlc",
-      "url": "https://github.com/rysana-os/ftlc",
-      "desc": "FTLC is a C and C++ compiler",
-      "lang": "C++",
-      "stars": 2316,
-      "forks": 160,
-      "created": "2026-12-25"
-    },
-    {
-      "repo": "andrew-babo/gflow4ai",
-      "url": "https://github.com/andrew-babo/gflow4ai",
-      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
-      "lang": "TypeScript",
-      "stars": 2171,
-      "forks": 68,
+      "stars": 2571,
+      "forks": 248,
       "created": "2026-12-29"
     },
     {
@@ -97,44 +61,44 @@
       "url": "https://github.com/colombo-77/Trapman",
       "desc": "Endless honeypot maze for AI attack agents",
       "lang": "JavaScript",
-      "stars": 2064,
-      "forks": 281,
+      "stars": 2525,
+      "forks": 347,
       "created": "2026-12-28"
+    },
+    {
+      "repo": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "lang": "TypeScript",
+      "stars": 2177,
+      "forks": 69,
+      "created": "2026-12-29"
     },
     {
       "repo": "anomalyco/bleed",
       "url": "https://github.com/anomalyco/bleed",
       "desc": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
       "lang": "—",
-      "stars": 1910,
-      "forks": 107,
+      "stars": 2145,
+      "forks": 121,
       "created": "2026-12-29"
-    },
-    {
-      "repo": "brocketdesign/cat-cursor",
-      "url": "https://github.com/brocketdesign/cat-cursor",
-      "desc": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "lang": "Swift",
-      "stars": 1889,
-      "forks": 337,
-      "created": "2026-12-25"
-    },
-    {
-      "repo": "AliSharjeell/BUADive",
-      "url": "https://github.com/AliSharjeell/BUADive",
-      "desc": "an Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
-      "lang": "Rust",
-      "stars": 1623,
-      "forks": 249,
-      "created": "2026-12-25"
     },
     {
       "repo": "WindySha/WinDroid",
       "url": "https://github.com/WindySha/WinDroid",
       "desc": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
       "lang": "C++",
-      "stars": 1451,
-      "forks": 90,
+      "stars": 1491,
+      "forks": 94,
+      "created": "2026-12-28"
+    },
+    {
+      "repo": "anomalyco/switchblade",
+      "url": "https://github.com/anomalyco/switchblade",
+      "desc": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
+      "lang": "C",
+      "stars": 1433,
+      "forks": 121,
       "created": "2026-12-28"
     },
     {
@@ -142,107 +106,89 @@
       "url": "https://github.com/andrewtdiz/anime-pilot",
       "desc": "An anime character built from code in Clay Engine",
       "lang": "TypeScript",
-      "stars": 1411,
+      "stars": 1426,
       "forks": 156,
       "created": "2026-12-26"
-    },
-    {
-      "repo": "anomalyco/switchblade",
-      "url": "https://github.com/anomalyco/switchblade",
-      "desc": "A native keyboard launcher for macOS, Windows, and Linux, written in Blood.",
-      "lang": "C",
-      "stars": 1351,
-      "forks": 112,
-      "created": "2026-12-28"
-    },
-    {
-      "repo": "EddizEge/nobody",
-      "url": "https://github.com/EddizEge/nobody",
-      "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-      "lang": "TypeScript",
-      "stars": 1292,
-      "forks": 218,
-      "created": "2026-12-27"
-    },
-    {
-      "repo": "SenmuuuuW/dsh-Grind",
-      "url": "https://github.com/SenmuuuuW/dsh-Grind",
-      "desc": "DSH-Grind：DeepSeek Harness 的白板导师。没懂的地方圈住就能问，听完换你讲一遍。",
-      "lang": "TypeScript",
-      "stars": 1238,
-      "forks": 86,
-      "created": "2026-12-25"
     },
     {
       "repo": "34306/jinsb",
       "url": "https://github.com/34306/jinsb",
       "desc": "a random injection tool for sb and apps",
       "lang": "Assembly",
-      "stars": 1234,
-      "forks": 129,
+      "stars": 1331,
+      "forks": 137,
       "created": "2026-12-30"
     },
     {
-      "repo": "Revealer-team/Terminus",
-      "url": "https://github.com/Revealer-team/Terminus",
-      "desc": "",
-      "lang": "Objective-C",
-      "stars": 1231,
-      "forks": 403,
-      "created": "2026-12-25"
+      "repo": "EddizEge/nobody",
+      "url": "https://github.com/EddizEge/nobody",
+      "desc": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "lang": "TypeScript",
+      "stars": 1303,
+      "forks": 222,
+      "created": "2026-12-27"
     },
     {
       "repo": "AffPapa/Kaban",
       "url": "https://github.com/AffPapa/Kaban",
       "desc": "Kaban: Browser & Workspace — a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
       "lang": "Swift",
-      "stars": 1214,
+      "stars": 1245,
       "forks": 10,
       "created": "2026-12-30"
     },
     {
-      "repo": "kklemon/gpucc",
-      "url": "https://github.com/kklemon/gpucc",
-      "desc": "An experimental fully GPU-based C compiler",
-      "lang": "Cuda",
-      "stars": 1204,
-      "forks": 90,
-      "created": "2026-12-25"
+      "repo": "yasirnoori/unslop-dashboard",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "desc": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "lang": "CSS",
+      "stars": 1244,
+      "forks": 69,
+      "created": "2026-12-31"
     },
     {
       "repo": "farrashaykar/not-just-x",
       "url": "https://github.com/farrashaykar/not-just-x",
       "desc": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
       "lang": "JavaScript",
-      "stars": 1195,
-      "forks": 203,
+      "stars": 1206,
+      "forks": 199,
       "created": "2026-12-28"
-    },
-    {
-      "repo": "Spynovastaple/Lossless-Scaling-Desktop",
-      "url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
-      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "lang": "HTML",
-      "stars": 1157,
-      "forks": 0,
-      "created": "2026-12-30"
-    },
-    {
-      "repo": "Symbolia-Assurance/hybrid-cls-v2",
-      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-      "desc": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-      "lang": "Python",
-      "stars": 1153,
-      "forks": 111,
-      "created": "2026-12-25"
     },
     {
       "repo": "xraymemory/shrooms.md",
       "url": "https://github.com/xraymemory/shrooms.md",
       "desc": "LOG IN, TURN ON, FREAK OUT",
       "lang": "—",
-      "stars": 1139,
-      "forks": 41,
+      "stars": 1159,
+      "forks": 44,
+      "created": "2026-12-30"
+    },
+    {
+      "repo": "Momentumicompact/Lossless-Scaling-Desktop",
+      "url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+      "desc": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "lang": "HTML",
+      "stars": 1150,
+      "forks": 0,
+      "created": "2027-01-01"
+    },
+    {
+      "repo": "iagoesteevezz/toysRust",
+      "url": "https://github.com/iagoesteevezz/toysRust",
+      "desc": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "lang": "Rust",
+      "stars": 1150,
+      "forks": 39,
+      "created": "2026-12-27"
+    },
+    {
+      "repo": "Accio-org/SkyCUA",
+      "url": "https://github.com/Accio-org/SkyCUA",
+      "desc": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "lang": "Python",
+      "stars": 1145,
+      "forks": 77,
       "created": "2026-12-30"
     },
     {
@@ -250,8 +196,8 @@
       "url": "https://github.com/Dafenxz0/blooddesk",
       "desc": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS bro",
       "lang": "C",
-      "stars": 1048,
-      "forks": 58,
+      "stars": 1145,
+      "forks": 68,
       "created": "2026-12-26"
     },
     {
@@ -259,8 +205,8 @@
       "url": "https://github.com/stlin256/paper-broadside",
       "desc": "岸舰导弹-向海军论文开炮！ | Paper Broadside · Open research evidence registry",
       "lang": "JavaScript",
-      "stars": 1043,
-      "forks": 151,
+      "stars": 1057,
+      "forks": 154,
       "created": "2026-12-29"
     },
     {
@@ -268,9 +214,63 @@
       "url": "https://github.com/destacalestari56/wan-motion-review",
       "desc": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
       "lang": "—",
-      "stars": 978,
+      "stars": 979,
       "forks": 1,
       "created": "2026-12-31"
+    },
+    {
+      "repo": "Ping-2o/lara-f2",
+      "url": "https://github.com/Ping-2o/lara-f2",
+      "desc": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+      "lang": "Objective-C",
+      "stars": 957,
+      "forks": 170,
+      "created": "2026-12-26"
+    },
+    {
+      "repo": "Zefan-Cai/LastKV",
+      "url": "https://github.com/Zefan-Cai/LastKV",
+      "desc": "",
+      "lang": "Python",
+      "stars": 933,
+      "forks": 117,
+      "created": "2026-12-30"
+    },
+    {
+      "repo": "ashhart/HKV",
+      "url": "https://github.com/ashhart/HKV",
+      "desc": "HorizonKV",
+      "lang": "Python",
+      "stars": 900,
+      "forks": 95,
+      "created": "2026-12-26"
+    },
+    {
+      "repo": "achimala/superdream",
+      "url": "https://github.com/achimala/superdream",
+      "desc": "An iOS emulator that gives classic games modern graphics.",
+      "lang": "Swift",
+      "stars": 898,
+      "forks": 228,
+      "created": "2027-01-01"
+    },
+    {
+      "repo": "indahcajames65/wan-video-cost-comparison",
+      "url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "desc": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "lang": "HTML",
+      "stars": 857,
+      "forks": 3,
+      "created": "2026-12-31"
+    },
+    {
+      "repo": "thumanggors/cancut",
+      "url": "https://github.com/thumanggors/cancut",
+      "desc": "Editor video open source untuk Windows dan Android, tanpa watermark | Free video editor in Rust",
+      "lang": "Rust",
+      "stars": 852,
+      "forks": 138,
+      "created": "2026-12-28"
     }
   ],
   "note": ""
